@@ -1,0 +1,136 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+
+class "[[StructureDefinition-TDDUIMLProjetPersonnalise.html ProjetPersonnalise]]" as ProjetPersonnalise #LightYellow {
+    idProjetPersonnalise : Identifier [1..1]
+    titreProjetPersonnalise : string [1..1]
+    descriptionProjetPersonnalise : string [0..1]
+    typeProjetPersonnalise : Coding [0..1]
+    modaliteProjetPersonnalise : string [0..1]
+    accordUsagerProjetPersonnalise : Accord [0..*]
+    accordStructureProjetPersonnalise : Accord [1..*]
+    dateDebutMiseEnOeuvreProjetPersonnalise : date [0..1]
+    dateFinMiseEnOeuvreProjetPersonnalise : date [0..1]
+    entrantProjetPersonnalise : base64Binary [0..*]
+}
+
+class "[[StructureDefinition-TDDUIMLBilan.html Bilan]]" as Bilan #LightYellow {
+    idBilan : Identifier [1..1]
+    dateBilan : dateTime [1..1]
+    categorieBilan : CodeableConcept [0..1]
+    perimetreBilan : string [0..1]
+    problematiqueGlobaleUsager : string [0..1]
+    syntheseBilan : string [0..1]
+    inviteBilan : string [0..1]
+    dateProchainBilan : dateTime [0..1]
+    pieceJointeBilan : base64Binary [0..*]
+}
+
+class "[[StructureDefinition-TDDUIMLSynthesePreparationBilan.html SynthesePreparationBilan]]" as SynthesePreparationBilan #LightYellow {
+    corps : string [1..1]
+    auteur[x] : Professionnel | Usager | Contact | PersonnePhysique [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLPrestationProjetPersonnalise.html PrestationProjetPersonnalise]]" as PrestationProjetPersonnalise #LightYellow {
+    idPrestation : Identifier [1..1]
+    titrePrestation : string [1..1]
+    descriptionPrestation : string [0..1]
+    typePrestation : Coding [0..*]
+    dateDebutPrestation : dateTime [0..1]
+    dateFinPrestation : dateTime [0..1]
+    pieceJointePrestation : base64Binary [0..*]
+}
+
+class "[[StructureDefinition-TDDUIMLAttente.html Attente]]" as Attente #LightYellow {
+    idAttente : Identifier [1..1]
+    origineAttente : string [1..1]
+    descriptionAttente : string [1..1]
+    commentaireAttente : string [0..*]
+}
+
+class "[[StructureDefinition-TDDUIMLObjectif.html Objectif]]" as Objectif #LightYellow {
+    idObjectif : Identifier [1..1]
+    titreObjectif : string [1..1]
+    descriptionObjectif : string [1..1]
+    domaineObjectif : CodeableConcept [0..*]
+    dateDebutObjectif : date [0..1]
+    dateFinObjectif : date [0..1]
+    avisUsagerObjectif : string [0..1]
+    resultatAttenduObjectif : string [0..1]
+    strategieMiseEnOeuvreObjectif : string [0..1]
+    referentObjectif : TDDUIMLProfessionnel [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLBesoin.html Besoin]]" as Besoin #LightYellow {
+    idBesoin : Identifier [1..1]
+    typeBesoin : CodeableConcept [0..1]
+    descriptionBesoin : string [1..1]
+    analyseProfessionnelBesoin : string [0..*]
+    commentaireBesoin : string [0..*]
+    pieceJointeBesoin : base64Binary [0..*]
+}
+
+class "[[StructureDefinition-TDDUIMLMoyenRessource.html MoyenRessource]]" as MoyenRessource #LightYellow {
+    idMoyenRessource : Identifier [1..1]
+    titreMoyenRessource : string [1..1]
+    descriptionMoyenRessource : string [0..1]
+    typeMoyenRessource : string [0..1]
+    dateDebutMoyenRessource : dateTime [0..1]
+    dateFinMoyenRessource : dateTime [0..1]
+    pieceJointeMoyenRessource : base64Binary [0..*]
+}
+
+class "[[StructureDefinition-TDDUIMLAction.html Action]]" as Action #LightYellow {
+    descriptionAction : string [0..1]
+    titreAction : string [1..1]
+    avisUsagerAction : string [0..1]
+    dateDebutAction : dateTime [0..1]
+    dateFinAction : dateTime [0..1]
+    pieceJointeMoyenRessource : base64Binary [0..*]
+    resultatAttenduAction : string [0..1]
+    referentAction : TDDUIMLProfessionnel [0..1]
+    pieceJointeAction : base64Binary [0..*]
+}
+
+class "[[StructureDefinition-TDDUIMLEvaluation.html Evaluation]]" as Evaluation #LightGray
+
+class "[[StructureDefinition-TDDUIMLDetailEvaluation.html DetailEvaluation]]" as DetailEvaluation #LightGray
+
+class "[[StructureDefinition-TDDUIMLStatut.html Statut]]" as Statut #Snow {
+    statut : Coding [1..1]
+    motifNonRealisation : Coding [0..1]
+    dateStatut : dateTime [0..1]
+    auteur : Professionnel [0..1]
+}
+
+Usager "1" -- "*" Evaluation
+ProjetPersonnalise "*" -u- "1" Usager
+ProjetPersonnalise "1" -l- "*" Attente
+ProjetPersonnalise "1" -r- "*" Bilan
+ProjetPersonnalise "1" -r- "*" PrestationProjetPersonnalise
+ProjetPersonnalise "1" -- "*" Objectif
+ProjetPersonnalise "1" -- "*" Besoin
+ProjetPersonnalise "1" -- "*" MoyenRessource
+ProjetPersonnalise "1" -- "1" Statut
+ProjetPersonnalise "1" -- "1" Action
+Bilan "1" -r- "*" SynthesePreparationBilan
+PrestationProjetPersonnalise "1" -- "0..1" Evaluation
+PrestationProjetPersonnalise "1" -- "1" Statut
+PrestationProjetPersonnalise "*" -- "0..1" Action
+Objectif "*" -- "*" Besoin
+Objectif "1" -- "0..1" Evaluation
+Objectif "1" -- "1" Statut
+Objectif "*" -- "*" Action
+MoyenRessource "1" -- "0..1" Evaluation
+MoyenRessource "*" -- "*" Action
+Evaluation "0..1" -- "*" DetailEvaluation
+Evaluation "1" -- "*" Statut
+Action "1" -- "1" Statut
+Action "0" -- "*" Evaluation
+
+Besoin -[hidden]- Evaluation
+
+@enduml

@@ -1,0 +1,34 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+
+class "[[StructureDefinition-TDDUIMLRepas.html Repas]]" as Repas #LightGray {
+    idRepas : Identifier [1..1]
+    dateRepas : dateTime [1..1]
+    typeRepas : Coding [1..1]
+    usagerPresent : boolean [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLPresenceAbsence.html PresenceAbsence]]" as PresenceAbsence #LightGray {
+    idPresenceAbsenceUsager : Identifier [1..1]
+    typePresenceAbsence : Coding [1..1]
+    dateDebutPresenceAbsence : dateTime [1..1]
+    dateFinPresenceAbsence : dateTime [1..1]
+    motifAbsence : Coding [0..1]
+    absencePrevue : boolean [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLStatut.html Statut]]" as Statut #Snow {
+    statut : Coding [1..1]
+    motifNonRealisation : Coding [0..1]
+    dateStatut : dateTime [0..1]
+    auteur : Professionnel [0..1]
+}
+
+Usager "1" -- "*" PresenceAbsence
+Usager "1" -- "*" Repas
+PresenceAbsence "1" -- "0..1" Statut
+
+@enduml

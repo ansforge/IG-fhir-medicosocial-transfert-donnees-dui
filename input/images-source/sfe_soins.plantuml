@@ -1,0 +1,62 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLVaccination.html Vaccination]]" as Vaccination #Lavender {
+    typeVaccination : Code [1..1]
+    dateVaccination : DateHeure [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLSujetSante.html SujetSante]]" as SujetSante #Lavender {
+    dateDebutSujetSante : DateHeure [1..1]
+    dateFinSujetSante : DateHeure [1..1]
+    sujetSante : Code [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLTransmission.html Transmission]]" as Transmission #Lavender {
+    lieuTransmission : Code [0..1]
+    horsEtablissement : Indicateur [0..1]
+    dateTransmission : DateHeure [1..1]
+    typeTransmission : Code [1..1]
+    motifTransmission : Code [0..1]
+    descriptionTransmission : Texte [0..1]
+    consequenceTransmission : Code [0..*]
+    auteurTransmission : Professionnel [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLDeclarationEvenementIndesirable.html DeclarationEvenementIndesirable]]" as DeclarationEvenementIndesirable #Lavender {
+    typeEvenementIndesirable : Code [1..1]
+    dateDeclarationEvenementIndesirable : DateHeure [1..1]
+    qualificationEvenementIndesirable : Code [0..1]
+    auteurDeclarationEvenementIndesirable : Professionnel [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLMesure.html Mesure]]" as Mesure #Lavender {
+    categorie : CodeableConcept [0..1]
+    datePertinence : dateTime [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLResultatMesure.html ResultatMesure]]" as ResultatMesure #Lavender {
+    type : CodeableConcept [1..1]
+    valeur : Quantity [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+
+class "[[https://ansforge.github.io/interop-IG-modele-objets-sante/main/ig/StructureDefinition-Observation.html Observation]]" as Observation #LightGreen
+
+class "[[https://ansforge.github.io/interop-IG-modele-objets-sante/main/ig/StructureDefinition-ResultatObservation.html ResultatObservation]]" as ResultatObservation #LightGreen
+
+Observation <|-- Mesure
+ResultatObservation <|-- ResultatMesure
+
+Mesure "*" -- "1" Usager
+Mesure "1" -- "1..*" ResultatMesure
+
+Vaccination "*" -l- "1" Usager
+SujetSante "*" -- "1" Usager
+Transmission "*" -u- "1" Usager
+DeclarationEvenementIndesirable "*" -- "1" Usager
+
+SujetSante -[hidden]- Vaccination
+@enduml

@@ -1,0 +1,61 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLContact.html Contact]]" as Contact #paleTurquoise {
+    description : string [0..1]
+    role : Coding [0..1]
+    relation : Coding [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLMesureProtection.html MesureProtection]]" as MesureProtection #paleTurquoise {
+    typeMesureProtection : Coding [0..1]
+    adresseMesureProtection : Adresse [0..1]
+    telecommunicationMesureProtection : Telecommunication [0..*]
+    dateFin : dateTime [0..1]
+    commentaire : string [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+
+class "[[StructureDefinition-TDDUIMLPersonnePhysique.html PersonnePhysique]]" as PersonnePhysique #paleTurquoise {
+    civilite : Coding [0..1]
+    nomFamille : string [0..1]
+    prenom : string [0..*]
+    sexeAdministratif : Coding [0..1]
+    dateNaissance : date [0..1]
+    paysNationalite : Coding [0..1]
+    identifiantPP : Identifier [1..1]
+    commentaire : string [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLPermisConduire.html PermisConduire]]" as PermisConduire #paleTurquoise {
+    numPermisConduire : Identifier [0..1]
+    categorie : Coding [0..1]
+    dateObtention : date [0..1]
+    dateValidite : date [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLMobiliteUsager.html MobiliteUsager]]" as MobiliteUsager #paleTurquoise {
+    type : Coding [0..1]
+    observationAmenagement : string [0..1]
+}
+
+class "[[https://ansforge.github.io/interop-IG-modele-objets-sante/main/ig/StructureDefinition-Contact.html Contact]]" as mos_Contact #LightGreen
+
+class "[[https://ansforge.github.io/interop-IG-modele-objets-sante/main/ig/StructureDefinition-MesureProtection.html MesureProtection]]" as mos_MesureProtection #LightGreen
+
+class "[[https://ansforge.github.io/interop-IG-modele-objets-sante/main/ig/StructureDefinition-PersonnePhysique.html PersonnePhysique]]" as mos_PersonnePhysique #LightGreen
+
+mos_Contact <|-- Contact
+mos_MesureProtection <|-- MesureProtection
+mos_PersonnePhysique <|-- PersonnePhysique
+
+Contact "1" -- "1" PersonnePhysique
+Contact "*" -- "1" Usager
+Contact "*" -- MesureProtection
+MesureProtection "*" -- "1" Usager
+Usager "1" -- "*" MobiliteUsager
+Usager "1" -- "*" PermisConduire
+
+@enduml

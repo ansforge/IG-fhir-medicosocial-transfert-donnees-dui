@@ -1,0 +1,83 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLDemandeOrientation.html DemandeOrientation]]" as DemandeOrientation #LightYellow {
+    idDemandeOrientation : Identifier [1..1]
+    typeDemande : Coding [0..1]
+    natureDemande : Coding [0..1]
+    demandeOrientation : base64Binary [0..*]
+    depotPoste : base64Binary [0..1]
+    dateEnvoiDemande : date [0..1]
+    reponseOrientation : base64Binary [0..1]
+    dateReponseOrientation : date [0..1]
+    pieceComplementaire : base64Binary [0..*]
+}
+
+class "[[StructureDefinition-TDDUIMLDecisionML.html Decision]]" as Decision #LightYellow {
+    idDecision : Identifier [1..1]
+    numeroEnregistrement : Identifier [0..1]
+    typeDecision : Coding [1..1]
+    dateEffetCloture : date [0..1]
+    idDecisionMAJ : Identifier [0..*]
+    idNat-Decision : Identifier [0..1]
+    dateDecision : date [0..1]
+    motivation : Coding [0..*]
+    motivationLocale : string [0..*]
+    commentaire : string [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+
+class "[[StructureDefinition-TDDUIMLDroitPrestation.html DroitPrestation]]" as DroitPrestation #LightYellow {
+    numeroAllocataire : Identifier [0..1]
+    categorieDroitPrestation : Coding [1..1]
+    typeDroitPrestation : Coding [1..1]
+    natureDroitPrestation : Coding [1..1]
+    dateOuverture : date [1..1]
+    dateEcheance : date [1..1]
+    existencePAG : boolean [1..1]
+    motifFinPAG : Coding [0..1]
+    creton : boolean [0..1]
+    taux : Quantity [0..1]
+    typeCompensation : Coding [0..1]
+    commentaire : string [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLDetailPrestation.html DetailPrestation]]" as DetailPrestation #LightYellow {
+    temporaliteAccueil : Coding [0..1]
+    precisionOrientation : CodeableConcept [0..1]
+    accueilSequentiel : boolean [0..1]
+    formation : string [0..1]
+    frequence : Quantity [0..1]
+    montantAttribue : Money [0..1]
+    qualificationOrientation : Coding [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLStructureAccueil.html StructureAccueil]]" as StructureAccueil #LightYellow
+
+class "[[StructureDefinition-TDDUIMLPriseCharge.html PriseCharge]]" as PriseCharge #LightYellow {
+    modePriseCharge : Coding [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLQuantification.html Quantification]]" as Quantification #LightYellow {
+    valeurPriseCharge : integer [0..1]
+    UnitePriseCharge : Quantity [0..1]
+    frequencePriseCharge : Coding [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLEntiteJuridique.html EntiteJuridique]]" as EntiteJuridique #LightYellow
+
+EntiteJuridique <|-- StructureAccueil
+
+DemandeOrientation "0..1" -- "*" Decision
+DemandeOrientation "*" -- "1" Usager
+Decision "1" -- "0..1" DroitPrestation
+Decision "*" -- "1" Usager
+Usager -- "0..1" DroitPrestation
+DroitPrestation "1" -- "0..1" DetailPrestation
+DetailPrestation "1" -- "*" PriseCharge
+DetailPrestation "1" -- "*" StructureAccueil
+PriseCharge "1" -- "0..1" Quantification
+
+@enduml
