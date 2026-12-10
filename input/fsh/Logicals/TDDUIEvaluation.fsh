@@ -26,6 +26,10 @@ Le resultat est à renseigner uniquement lorsqu'il s'agit d'une Evaluation AGGIR
 * auteurEvaluation 0..1 TDDUIMLProfessionnel "Personne ayant rédigé l'évaluation mais ne l'ayant pas réalisée et ne pouvant pas en assumer la responsabilité (ex : secrétaire médical)."
 * porteurEvaluation 0..1 TDDUIMLEntiteJuridique "Personne morale porteuse de l'évaluation de l'usager." "Personne morale porteuse de l'évaluation de l'usager."
 
+* idEvaluation ^mustSupport = true
+* typeEvaluation ^mustSupport = true
+* dateEvaluation ^mustSupport = true
+* resultatEvaluation[x] ^mustSupport = true
 * modaliteEvaluation ^mustSupport = true
 * pieceJointeEvaluation ^mustSupport = true
 * commentaireEvaluation ^mustSupport = true

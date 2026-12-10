@@ -11,3 +11,7 @@ Description: "Ligne de prescription rattachée à une prescription. Ce modèle e
 * dateFinPrescription 1..1 dateTime "Date de fin de la prescription." "Date de fin de la prescription."
 
 * prescription 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPrescription "Lien vers la classe Prescription" "Lien vers la classe Prescription"
+
+* medicament ^mustSupport = true
+* dateDebutPrescription ^mustSupport = true
+* dateFinPrescription ^mustSupport = true
