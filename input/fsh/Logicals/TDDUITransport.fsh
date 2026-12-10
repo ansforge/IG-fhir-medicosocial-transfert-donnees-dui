@@ -7,7 +7,7 @@ Description: "Classe générique socle décrivant le transport d’une personne 
 
 * idTrajet 1..1 Identifier "Identifiant technique du transport." "Identifiant technique du transport."
 * typeTransport 0..1 Coding "Type de transport. publié sur annexe-vocabulaire-et-jeux-de-valeurs" "Type de transport. publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs)"
-* typeMotorisation 0..1 Coding "Type de motorisation associée au véhicule utilisé lors du transport.  Jeu(x) de valeur(s) associé(s) : JDV_TypeMotorisation_CISIS avec l'OID 1.2.250.1.213.1.1.5.801 publié sur annexe-vocabulaire-et-jeux-de-valeurs " """Type de motorisation associée au véhicule utilisé lors du transport. 
+* typeMotorisation 0..1 Coding "Type de motorisation associée au véhicule utilisé lors du transport.  Jeu(x) de valeur(s) associé(s) : JDV_TypeMotorisation_CISIS avec l'OID 1.2.250.1.213.1.1.5.801 publié sur annexe-vocabulaire-et-jeux-de-valeurs." """Type de motorisation associée au véhicule utilisé lors du transport. 
 Jeu(x) de valeur(s) associé(s) : JDV_TypeMotorisation_CISIS avec l'OID 1.2.250.1.213.1.1.5.801 publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs)"""
 * transporteur 0..1 TDDUIMLEntiteJuridique "Structure juridique définissant le transporteur." "Structure juridique définissant le transporteur."
 * adresseDepart 0..1 Adresse "Adresse de départ du transport." "Adresse de départ du transport."

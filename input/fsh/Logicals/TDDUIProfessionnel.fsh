@@ -5,7 +5,7 @@ Title: "TDDUIMLProfessionnel"
 Characteristics: #can-be-target
 Description: """Données d'identification pérennes d’une personne physique, qui travaille en tant que professionnel (professionnel enregistré dans RPPS), personnel autorisé ou personnel d’établissement, dans les domaines sanitaire, médico-social et social.
 *Remarque:* 
-Certaines professions du médico-social n'ont pas de correspondance directe dans les référentiels du CI-SIS. L'annexe [Professions du médico-social](file:///C:/Users/mthebault/Documents/GitHub/IG-fhir-medicosocial-transfert-donnees-dui/output/fr/annexes_codes_professions_roles_modes_exercices.html) donne la correspondance entre la profession du médico-social et le triptyque \"profession/rôle/mode d'exercice\" référencé dans les jeux de valeurs du CI-SIS.
+Certaines professions du médico-social n'ont pas de correspondance directe dans les référentiels du CI-SIS. L'annexe [Professions du médico-social](https://interop.esante.gouv.fr/ig/fhir/tddui/fr/annexes_codes_professions_roles_modes_exercices.html) donne la correspondance entre la profession du médico-social et le triptyque \"profession/rôle/mode d'exercice\" référencé dans les jeux de valeurs du CI-SIS.
 Cet objet provient du MOS, il a été profilé pour ce volet.
 """
 

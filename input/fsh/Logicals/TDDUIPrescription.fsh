@@ -5,8 +5,8 @@ Description: "Prescription de l'usager. Ce modèle est inspiré du modèle logiq
 * . ^short = "Prescription de l'usager. Ce modèle est inspiré du modèle logique FR LM Medication Prescription de l'IG FR Core Document (modèle métier)"
 * . ^definition = "Prescription de l'usager."
 
-* datePrescription 1..1 dateTime "Type d'événement indésirable. Nomenclature : Patient, Omission, Médicament, Surdose, Sous-dose, Modalités, Moment et duree d'administration " "Type d'événement indésirable."
-* auteurPrescription 0..1 TDDUIMLProfessionnel "Date de déclaration de l'événement indésirable." "Date de déclaration de l'événement indésirable."
+* datePrescription 1..1 dateTime "Date de la prescription." "Date de la prescription."
+* auteurPrescription 0..1 TDDUIMLProfessionnel "Auteur de la prescription." "Auteur de la prescription."
  
 * datePrescription ^mustSupport = true
 * auteurPrescription ^mustSupport = true
