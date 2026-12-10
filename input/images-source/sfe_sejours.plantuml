@@ -1,0 +1,43 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLSejour.html Sejour]]" as Sejour #Plum {
+    idSejour : Identifier [1..1]
+    numeroDossierAdministratifSejour : Identifier [0..1]
+    ESSMSAccueil : EntiteJuridique [1..1]
+    SMTI : boolean [0..1]
+    dateAdmission : dateTime [0..1]
+    dateEntreePrevisionnelle : dateTime [0..1]
+    dateEntree : dateTime [0..1]
+    modaliteEntree : Coding [0..1]
+    libelleModeEntree : string [0..1]
+    dateSortiePrevisionnelle : dateTime [0..1]
+    dateSortie : dateTime [0..1]
+    modaliteSortie : Coding [0..1]
+    libelleModeSortie : string [0..1]
+    origineDemande : string [0..1]
+    modaliteAccueil : Coding [0..1]
+    commentaire : string [0..1]
+    provenanceDomicile : boolean [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLSejourProvenance.html SejourProvenance]]" as SejourProvenance #Plum {
+    typeProvenance : Coding [0..1]
+    numeroDossierESSMSProvenance : Identifier [0..1]
+    ESSMSProvenance : EntiteJuridique [0..1]
+    dateEntreeESSMSProvenance : dateTime [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLEvenement.html Evenement]]" as Evenement #LightGray
+
+class "[[StructureDefinition-TDDUIMLDecision.html Decision]]" as Decision #LightGray
+
+class "[[StructureDefinition-TDDUIMLDroitPrestation.html DroitPrestation]]" as DroitPrestation #LightGray
+
+Sejour "0..1" -- "*" Evenement
+Sejour "*" -- "0..1" DroitPrestation
+Sejour "1" -- "0..1" SejourProvenance
+Decision "1" -- "0..1" DroitPrestation
+
+@enduml

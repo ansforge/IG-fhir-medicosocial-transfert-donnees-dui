@@ -1,0 +1,30 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLPrescription.html Prescription]]" as Prescription #Lavender {
+    datePrescription : dateTime [1..1]
+    auteurPrescription : Professionnel [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLLignePrescription.html LignePrescription]]" as LignePrescription #Lavender {
+    medicament : Coding [1..1]
+    dateDebutPrescription : dateTime [1..1]
+    dateFinPrescription : dateTime [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLSuiviEtatUsager.html SuiviEtatUsager]]" as SuiviEtatUsager #Lavender {
+    dateSuiviEtatUsager : dateTime [1..1]
+    categorieSuiviEtatUsager : Coding [1..1]
+    typeBilanEtatUsager : Coding [0..1]
+    auteurSuiviEtatUsager : Professionnel [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+
+Prescription "*" -- "1" Usager
+Prescription "0..1" -- "0..1" SuiviEtatUsager
+Prescription -- "1..*" LignePrescription
+SuiviEtatUsager "*" -- "1" Usager
+
+@enduml

@@ -4,7 +4,7 @@ object "**TDDUIServiceRequestDemandeOrientation**" as DemandeOrientation #fdb462
     DemandeOrientation
 }
 
-map "**Decision : TDDUIBasicDecision**" as Decision #8dd3c7 {
+map "**TDDUIMLDecision : TDDUIBasicDecision**" as Decision #8dd3c7 {
     Decision.dateEffetCloture => <&plus> TDDUIDecision.extension:decision.extension:dateEffetCloture
     Decision.dateDecision => <&plus> TDDUIDecision.extension:decision.extension:dateDecision
     Decision.motivation => <&plus> TDDUIDecision.extension:decision.extension:motivation
@@ -18,7 +18,7 @@ map "**Decision : TDDUIBasicDecision**" as Decision #8dd3c7 {
     DroitPrestation.numeroAllocataire => <&layers> identifier:numeroAllocataire
     }
 
-map "**DroitPrestation : TDDUIDecision.extension:decision.extension:droitPrestation**" as DroitPrestation #8dd3c7 {
+map "**TDDUIMLDroitPrestation : TDDUIDecision.extension:decision.extension:droitPrestation**" as DroitPrestation #8dd3c7 {
 
     DroitPrestation.dateOuverture => <&plus> extension:dateOuverture
     DroitPrestation.dateEcheance => <&plus> extension:dateEcheance
@@ -33,7 +33,7 @@ map "**DroitPrestation : TDDUIDecision.extension:decision.extension:droitPrestat
     DroitPrestation.commentaire => <&plus> extension:commentaire
 }
     
-map "**DetailPrestation : TDDUIDecision.extension:decision.extension:droitPrestation.extension:detailPrestation**" as DetailPrestation #8dd3c7 {
+map "**TDDUIMLDetailPrestation : TDDUIDecision.extension:decision.extension:droitPrestation.extension:detailPrestation**" as DetailPrestation #8dd3c7 {
     DetailPrestation.temporaliteAccueil => <&plus> extension:temporaliteAccueil
     DetailPrestation.accueilSequentiel => <&plus> extension:accueilSequentiel
     DetailPrestation.formation => <&plus> extension:formation
@@ -44,10 +44,10 @@ map "**DetailPrestation : TDDUIDecision.extension:decision.extension:droitPresta
     DetailPrestation.qualificationOrientation => <&plus> extension:qualificationOrientation
 }
 
-map "**PriseCharge : TDDUIDecision.extension:decision.extension:droitPrestation.extension:detailPrestation.extension:priseCharge**" as PriseCharge #8dd3c7 {
+map "**TDDUIMLPriseCharge : TDDUIDecision.extension:decision.extension:droitPrestation.extension:detailPrestation.extension:priseCharge**" as PriseCharge #8dd3c7 {
     PriseCharge.modePriseCharge => <&plus> extension:modePriseCharge
 }
-map "**Quantification : TDDUIDecision.extension:decision.extension:droitPrestation.extension:detailPrestation.extension:priseCharge.extension:quantification**" as Quantification #8dd3c7 {
+map "**TDDUIMLQuantification : TDDUIDecision.extension:decision.extension:droitPrestation.extension:detailPrestation.extension:priseCharge.extension:quantification**" as Quantification #8dd3c7 {
     Quantification.valeurPriseCharge => <&plus> extension:valeurPriseCharge
     Quantification.UnitePriseCharge => <&plus> extension:unitePriseCharge
     Quantification.frequencePriseCharge => <&plus> extension:frequencePriseCharge

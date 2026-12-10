@@ -1,0 +1,42 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLDetailEvaluation.html DetailEvaluation]]" as DetailEvaluation #LightYellow {
+    champsEvalue : CodeableConcept [1..1]
+    resultatChampsEvalue[x] : boolean | integer | Coding | string [1..1]
+    commentaire : string [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLEvaluation.html Evaluation]]" as Evaluation #LightYellow {
+    idEvaluation : Identifier [1..1]
+    typeEvaluation : Coding [1..1]
+    dateEvaluation : dateTime [0..1]
+    resultatEvaluation[x] : boolean | integer | Coding | string [0..1]
+    modaliteEvaluation : string [0..1]
+    commentaireEvaluation : string [0..1]
+    pieceJointeEvaluation : base64Binary [0..*]
+    evaluateur[x] : Professionnel | Usager [0..1]
+    responsableEvaluation : Professionnel [0..1]
+    auteurEvaluation : Professionnel [0..1]
+    porteurEvaluation : EntiteJuridique [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+
+class "[[StructureDefinition-TDDUIMLStatut.html Statut]]" as Statut #Snow {
+    statut : Coding [1..1]
+    motifNonRealisation : Coding [0..1]
+    dateStatut : dateTime [0..1]
+    auteur : Professionnel [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLEvenement.html Evenement]]" as Evenement #LightGray
+
+DetailEvaluation "*" -- "0..1" Evaluation
+Evaluation "*" -- "1" Usager
+Evaluation "1" -- "*" Statut
+Evaluation "0..1" -- "0..1" Evenement
+Statut "1" -- "1" Evenement
+
+@enduml

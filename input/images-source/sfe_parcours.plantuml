@@ -1,0 +1,40 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLProjetVie.html ProjetVie]]" as ProjetVie #LightYellow {
+    idProjetVie : Identifier [1..1]
+    titreProjetVie : string [1..1]
+    dateDebutProjetVie : date [0..1]
+    dateFinProjetVie : date [0..1]
+    aspirationSouhait : string [0..*]
+}
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+
+class "[[StructureDefinition-TDDUIMLPeriodeScolaire.html PeriodeScolaire]]" as PeriodeScolaire #LightYellow {
+    idPeriodeScolaire : Identifier [1..1]
+    dateDebutPeriodeScolaire : date [0..1]
+    dateFinPeriodeScolaire : date [0..1]
+    niveauScolaireReel : CodeableConcept [0..1]
+    niveauScolaireSuivi : CodeableConcept [0..1]
+    typeEnseignementSpecialise : CodeableConcept [0..*]
+    diplome : CodeableConcept [0..*]
+    volumeScolarisation : integer [0..1]
+    commentaireAnneeScolaire : string [0..1]
+    referentScolaire : PersonnePhysique [1..1]
+    ecole : EntiteGeographique [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLStatut.html Statut]]" as Statut #Snow {
+    statut : Coding [1..1]
+    motifNonRealisation : Coding [0..1]
+    dateStatut : dateTime [0..1]
+    auteur : Professionnel [0..1]
+}
+
+ProjetVie "*" -l- "1" Usager
+ProjetVie "1" -- "1" Statut
+Usager "1" -- "*" PeriodeScolaire
+
+@enduml

@@ -1,0 +1,78 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink {
+    matriculeINS : Identifier [0..1]
+    numSecuriteSociale : Identifier [0..1]
+    identifiantUsagerESSMS : Identifier [0..1]
+    numeroIndividuInitial : Identifier [0..1]
+    nomNaissance : string [1..1]
+    nomUsage : string [0..1]
+    prenom : string [0..1]
+    premierPrenomActeNaissance : string [0..1]
+    prenomUtilise : string [0..1]
+    sexe : Coding [0..1]
+    civilite : Coding [0..1]
+    dateNaissance : date [0..1]
+    ordreNaissanceEtatCivil : integer [0..1]
+    communeNaissance : Coding [0..1]
+    departementNaissance : Coding [0..1]
+    paysNaissance : Coding [0..1]
+    situationFamiliale : Coding [0..1]
+    compositionFoyer : Coding [0..*]
+    descriptionCompositionFoyer : string [0..1]
+    paysNationalite : Coding [0..*]
+    langueParlee : Coding [0..*]
+    dateDeces : dateTime [0..1]
+    causeMortalite : Coding [0..*]
+    communeDeces : Coding [0..1]
+    departementDeces : Coding [0..1]
+    paysDeces : Coding [0..1]
+    photo : base64Binary [0..*]
+    commentaire : string [0..1]
+    directivesAnticipees : boolean [0..1]
+    suiviProfessionnel : Professionnel [0..1]
+    Decision : DecisionML [0..*]
+}
+
+class "[[StructureDefinition-TDDUIMLCourrier.html Courrier]]" as Courrier #seashell {
+    typeCourrier : Coding [0..1]
+    libelleDestinataire : string [0..1]
+    organismeDomiciliation : string [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLTelecommunication.html Telecommunication]]" as Telecommunication #seashell {
+    canal : Coding [1..1]
+    adresseTelecom : string [1..1]
+    typeMessagerie : Coding [0..1]
+    utilisationTelecommunication : Coding [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLAdresse.html Adresse]]" as Adresse #seashell {
+    complementPointGeographique : string [0..1]
+    numeroVoie : string [0..1]
+    libelleVoie : string [0..1]
+    mentionDistribution : string [0..1]
+    codePostal : Coding [0..1]
+    localite : string [0..1]
+    type : Coding [0..1]
+    pays : Coding [0..1]
+    commentaire : string [0..1]
+    identiqueParent : boolean [0..1]
+    adresseReference : boolean [0..1]
+}
+
+class "[[https://ansforge.github.io/interop-IG-modele-objets-sante/main/ig/StructureDefinition-Telecommunication.html Telecommunication]]" as mos_Telecommunication #LightGreen
+
+class "[[https://ansforge.github.io/interop-IG-modele-objets-sante/main/ig/StructureDefinition-Adresse.html Adresse]]" as mos_Adresse #LightGreen
+
+mos_Telecommunication <|-- Telecommunication
+mos_Adresse <|-- Adresse
+
+Usager "1" -- "*" Courrier
+Usager "1" -- "*" Telecommunication
+Usager "1" -- "*" Adresse
+Courrier "0..1" -- "1" Adresse
+
+@enduml
