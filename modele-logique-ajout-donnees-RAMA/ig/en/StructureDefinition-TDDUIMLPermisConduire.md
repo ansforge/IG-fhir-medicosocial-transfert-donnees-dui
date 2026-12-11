@@ -1,0 +1,128 @@
+# TDDUIMLPermisConduire - Médicosocial - Transfert de données DUI v2.4.0
+
+## Logical Model: TDDUIMLPermisConduire 
+
+**Usages:**
+
+* Use this Logical Model: [TDDUIMLUsager](StructureDefinition-TDDUIMLUsager.md)
+
+You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ans.fhir.fr.tddui|current/StructureDefinition/StructureDefinition-TDDUIMLPermisConduire.json)
+
+### Formal Views of Profile Content
+
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+
+ 
+
+Other representations of profile: [CSV](../StructureDefinition-TDDUIMLPermisConduire.csv), [Excel](../StructureDefinition-TDDUIMLPermisConduire.xlsx) 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "StructureDefinition",
+  "id" : "TDDUIMLPermisConduire",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPermisConduire",
+  "version" : "2.4.0",
+  "name" : "TDDUIMLPermisConduire",
+  "title" : "TDDUIMLPermisConduire",
+  "status" : "active",
+  "date" : "2026-12-10T14:09:42+00:00",
+  "publisher" : "ANS",
+  "contact" : [{
+    "name" : "ANS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://esante.gouv.fr"
+    }]
+  }],
+  "description" : "Permis de conduire de l’usager.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "fhirVersion" : "4.0.1",
+  "kind" : "logical",
+  "abstract" : false,
+  "type" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPermisConduire",
+  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Base",
+  "derivation" : "specialization",
+  "differential" : {
+    "element" : [{
+      "id" : "TDDUIMLPermisConduire",
+      "path" : "TDDUIMLPermisConduire",
+      "short" : "Permis de conduire de l’usager.",
+      "definition" : "Permis de conduire de l’usager."
+    },
+    {
+      "id" : "TDDUIMLPermisConduire.numPermisConduire",
+      "path" : "TDDUIMLPermisConduire.numPermisConduire",
+      "short" : "Numéro du permis de conduire de l'usager.",
+      "definition" : "Numéro du permis de conduire de l'usager.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Identifier"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLPermisConduire.categorie",
+      "path" : "TDDUIMLPermisConduire.categorie",
+      "short" : "Catégorie du permis de conduire.",
+      "definition" : "Catégorie du permis de conduire.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Coding"
+      }],
+      "mustSupport" : true,
+      "binding" : {
+        "strength" : "preferred",
+        "valueSet" : "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j410-categorie-permis-conduire-ms/$expand"
+      }
+    },
+    {
+      "id" : "TDDUIMLPermisConduire.dateObtention",
+      "path" : "TDDUIMLPermisConduire.dateObtention",
+      "short" : "Date d’obtention du permis de conduire.",
+      "definition" : "Date d’obtention du permis de conduire.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "date"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLPermisConduire.dateValidite",
+      "path" : "TDDUIMLPermisConduire.dateValidite",
+      "short" : "Date limite de validité du permis de conduire.",
+      "definition" : "Date limite de validité du permis de conduire.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "date"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLPermisConduire.usager",
+      "path" : "TDDUIMLPermisConduire.usager",
+      "short" : "Lien vers la classe Usager",
+      "definition" : "Lien vers la classe Usager",
+      "min" : 1,
+      "max" : "1",
+      "type" : [{
+        "code" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager"
+      }]
+    }]
+  }
+}
+
+```

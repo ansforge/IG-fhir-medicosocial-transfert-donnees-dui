@@ -1,0 +1,1384 @@
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>TDDUIMLPeriodeScolaire - Médicosocial - Transfert de données DUI v2.4.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+        <link rel="stylesheet" href="assets/css/style-ans.css"/>
+    <link rel="stylesheet" href="assets/css/style-add-ans.css"/>
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"9.30"}
+    h3,h4,h5,h6{--heading-prefix:"9.30"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+<div id="family-nav">
+    <a id="hl7-search-lnk" data-no-external="true" href="http://hl7.org/fhir"><img height="50" alt="Visit the FHIR website" src="assets/images/fhir-logo-www.png"/> </a>
+  </div>
+  <div id="ans-nav" style="line-height: 50px; float: left; margin-top: 4px; margin-bottom: 8px; color: #808080; ">
+    <a id="hl7-logo" data-no-external="true" href="https://esante.gouv.fr/"><img height="50" alt="ANS Logo" src="assets/images/logo-ANS.svg"/></a>
+    <a id="hl7-search-lnk" data-no-external="true" href="searchform.html"><img alt="Search FHIR" src="assets/images/search.png"/></a>
+  </div>
+
+  <div id="ig-search">
+ </div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Médicosocial - Transfert de données DUI</span>
+            <br/>
+            <span style="display:inline-block;">2.4.0 - trial-use
+
+
+
+
+
+  <img alt="France (la) flag" src="../assets/images/fra.svg" height="16" title="France (la)"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Accueil</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Volume 1 - Etude fonctionnelle
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="sfe_cas_usage.html">Cas d&apos;usage</a>
+      </li>
+      <li>
+        <a href="sfe_organisation_contexte_metier.html">Organisation du contexte métier</a>
+      </li>
+      <li>
+        <a href="sfe_transfert_des_donnees_a_un_tiers.html">Transfert des données à un tiers</a>
+      </li>
+      <li>
+        <a href="sfe_modelisation_contenu.html">Modélisation du contenu du DUI</a>
+      </li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Volume 2 - Détail des transactions
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="description_flux_synthese.html">Synthèse des flux</a>
+      </li>
+      <li>
+        <a href="description_flux_1_transmission_donnees_dui.html">Flux 1 - Transmission de données DUI</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="artifacts.html">Ressources de conformité</a>
+  </li>
+  <li>
+    <a href="tests.html">Tests</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Annexes
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="mapping_fonctionnel_FHIR.html">Mapping FHIR du modèle de contenu DUI</a>
+      </li>
+      <li>
+        <a href="annexes_documents_reference.html">Documents de référence</a>
+      </li>
+      <li>
+        <a href="annexes_acronymes.html">Acronymes</a>
+      </li>
+      <li>
+        <a href="annexes_codes_professions_roles_modes_exercices.html">Professions du médico-social</a>
+      </li>
+      <li>
+        <a href="securite.html">Sécurité</a>
+      </li>
+      <li>
+        <a href="downloads.html">Téléchargements et usage</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="problematiques_connues.html">Problématiques connues</a>
+  </li>
+  <li>
+    <a href="changes.html">Historique</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+
+<div style="float: var(--ig-right);padding: 8px 0px;" id="language">
+  <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
+  </div>
+  <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
+ 	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
+    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+
+    <div><a href="../fr/StructureDefinition-TDDUIMLPeriodeScolaire.html"><img class="flag" src="assets/images/lang-fr.png" alt="flag fr"/>Français</a></div>
+
+  </div>
+</div>
+
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>TDDUIMLPeriodeScolaire</b></li>
+
+          <span style="float: var(--ig-right);">
+
+            <a href="StructureDefinition-TDDUIMLParticipant.profile.ttl.html">&lt; prev</a> | 
+
+            <a href="#bottom">bottom</a>
+
+          | <a href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html">next &gt;</a>
+
+          </span>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-profile -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Médicosocial - Transfert de données DUI - Local Development build (v2.4.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://interop.esante.gouv.fr/ig/fhir/tddui/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Content</a>
+  </li>
+
+
+
+  <li>
+    <a href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html">Detailed Descriptions</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="StructureDefinition-TDDUIMLPeriodeScolaire-mappings.html">Mappings</a>
+    </li>
+  
+
+
+
+
+
+
+
+  
+    <li>
+      <a href="StructureDefinition-TDDUIMLPeriodeScolaire.profile.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="StructureDefinition-TDDUIMLPeriodeScolaire.profile.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="StructureDefinition-TDDUIMLPeriodeScolaire.profile.ttl.html">TTL</a>
+    </li>
+  
+
+
+</ul>
+
+
+  <a name="root"> </a>
+
+  <h2 id="root">Logical Model:
+
+TDDUIMLPeriodeScolaire
+
+
+
+
+
+  </h2>
+
+  <table class="colsi" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPeriodeScolaire<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPeriodeScolaire"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">2.4.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPeriodeScolaire|2.4.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="5">
+        
+          Active
+          
+
+            as of 
+2026-12-10
+
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">TDDUIMLPeriodeScolaire</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+<div data-fhir="generated">
+<p>La période scolaire représente un temps de scolarisation pour l’usager ainsi que les caractéristiques de cette période. L’ensemble des périodes scolaires constitue le parcours scolaire de la personne. La classe EntiteGeographique est issue du MOS et est profilée pour ce volet.</p>
+
+</div>
+
+
+<!-- insert intro if present -->
+
+
+
+
+<p><b>Usages:</b></p>
+<ul>
+ <li>Use this Logical Model: <a href="StructureDefinition-TDDUIMLUsager.html">TDDUIMLUsager</a></li>
+</ul>
+<p>You can also check for <a href="https://packages2.fhir.org/xig/resource/ans.fhir.fr.tddui|current/StructureDefinition/StructureDefinition-TDDUIMLPeriodeScolaire.json">usages in the FHIR IG Statistics</a></p>
+
+
+  <!-- no uri -->
+  <a name="profile"> </a>
+  <h3 id="profile">Formal Views of Profile Content</h3>
+  <p>
+    <a href="http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions">Description Differentials, Snapshots, and other representations</a>.
+  </p>
+  <div id="tabs">
+    <ul>
+
+      <li>
+        <a href="#tabs-diff">Differential Table</a>
+      </li>
+      <li>
+        <a href="#tabs-snap">Snapshot Table</a>
+      </li>
+
+
+
+
+<!--      <li>
+        <a href="#tabs-xml">Pseudo XML</a>
+      </li>-->
+
+
+<!--      <li>
+        <a href="#tabs-json">Pseudo JSON</a>
+      </li>-->
+
+
+      <!--<li>
+        <a href="#tabs-ttl">Pseudo TTL</a>
+      </li>-->
+
+      <li>
+        <a href="#tabs-summ">Statistics/References</a>
+      </li>
+      <li>
+        <a href="#tabs-all">All</a>
+      </li>
+    </ul>
+
+    <a name="tabs-diff"> </a>
+    <div id="tabs-diff">
+      <div id="tbl-diff">
+        <p>This structure is derived from 
+  <a href="http://build.fhir.org/types.html#Base">Base</a>
+</p>
+        <div id="tbl-diff-inner">
+          <table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="TDDUIMLPeriodeScolaireD" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="The logical name of the element" data-no-external="true">Name</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Information about the use of the element" data-no-external="true">Flags</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Minimum and Maximum # of times the element can appear in the instance" data-no-external="true">Card.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Reference to the type of the element" data-no-external="true">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Additional information about the element" data-no-external="true">Description &amp; Constraints</a>&nbsp;&nbsp;&nbsp;&nbsp;<span style="font-weight: normal">Filter: <input size="10" name="filter" style="border: 1px #F0F0F0 solid; background-color: rgb(254, 254, 231);" onInput="filterTree(document.getElementById('TDDUIMLPeriodeScolaireD'), event.target.value)" type="text" aria-label="Filter"/> <button onClick="showPanel(this, document.getElementById('TDDUIMLPeriodeScolaireD'), document.getElementById('ppTDDUIMLPeriodeScolaireD'))" aria-controls="ppTDDUIMLPeriodeScolaireD" style="background: none; border: 0; padding: 0; margin: 0; cursor: pointer" type="button" title="Filters" aria-label="Filters"><img src="tree-filter.png" alt=""/></button><div style="display: none; position: fixed; opacity : 1.0; background-color: rgb(254, 254, 231); border: 1px solid #ccc; padding: 10px; boxShadow: 0 2px 5px rgba(0,0,0,0.2); zIndex: 1000; borderRadius: 4px" id="ppTDDUIMLPeriodeScolaireD"><label>Bindings <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireD'), 'binding',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireD'))" size="1" name="binding" checked="true" id="cbTDDUIMLPeriodeScolaireD-binding" type="checkbox" aria-label="binding"/></label><br/><label>Constraints <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireD'), 'constraint',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireD'))" size="1" name="constraint" checked="true" id="cbTDDUIMLPeriodeScolaireD-constraint" type="checkbox" aria-label="constraint"/></label><br/><label>Obligations <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireD'), 'obligation',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireD'))" size="1" name="obligation" checked="true" id="cbTDDUIMLPeriodeScolaireD-obligation" type="checkbox" aria-label="obligation"/></label><br/></div></span><span style="float: right"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format" data-no-external="true"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: white; background-color: inherit" title="Element" class="hierarchy"/> <a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire" title="La période scolaire représente un temps de scolarisation pour l'usager ainsi que les caractéristiques de cette période. L'ensemble des périodes scolaires constitue le parcours scolaire de la personne. La classe EntiteGeographique est issue du MOS et est profilée pour ce volet." data-no-external="true">TDDUIMLPeriodeScolaire</a><a name="TDDUIMLPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://build.fhir.org/types.html#Base">Base</a></td>
+<td style="" class="hierarchy xhtCellBorder0">La période scolaire représente un temps de scolarisation pour l'usager ainsi que les caractéristiques de cette période. L'ensemble des périodes scolaires constitue le parcours scolaire de la personne. La classe EntiteGeographique est issue du MOS et est profilée pour ce volet.</td></tr>
+<tr fhir="generated-heirarchy" id="aa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.idPeriodeScolaire" title="Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères &quot;PSCO&quot; et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire" data-no-external="true">idPeriodeScolaire</a><a name="TDDUIMLPeriodeScolaire.idPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Identifier">Identifier</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères "PSCO" et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire</td></tr>
+<tr fhir="generated-heirarchy" id="ab" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.dateDebutPeriodeScolaire" title="Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle." data-no-external="true">dateDebutPeriodeScolaire</a><a name="TDDUIMLPeriodeScolaire.dateDebutPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle.</td></tr>
+<tr fhir="generated-heirarchy" id="ac" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.dateFinPeriodeScolaire" title="Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle." data-no-external="true">dateFinPeriodeScolaire</a><a name="TDDUIMLPeriodeScolaire.dateFinPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle.</td></tr>
+<tr fhir="generated-heirarchy" id="ad" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.niveauScolaireReel" title="Situation scolaire réelle de l'usager." data-no-external="true">niveauScolaireReel</a><a name="TDDUIMLPeriodeScolaire.niveauScolaireReel"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Situation scolaire réelle de l'usager. Jeu(x) de valeur(s) associé(s) : en cours de création NOS</td></tr>
+<tr fhir="generated-heirarchy" id="ae" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.niveauScolaireSuivi" title="Situation scolaire suivie de l'usager." data-no-external="true">niveauScolaireSuivi</a><a name="TDDUIMLPeriodeScolaire.niveauScolaireSuivi"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Situation scolaire suivie de l'usager.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j411-niveau-scolaire-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j411-niveau-scolaire-ms" class="binding">Jdv J411 Niveau Scolaire Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span></td></tr>
+<tr fhir="generated-heirarchy" id="af" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.typeEnseignementSpecialise" title="Type enseignement spécialisé." data-no-external="true">typeEnseignementSpecialise</a><a name="TDDUIMLPeriodeScolaire.typeEnseignementSpecialise"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..*</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Type enseignement spécialisé.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j386-type-enseignement-specialise-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j386-type-enseignement-specialise-ms" class="binding">Jdv J386 Type Enseignement Specialise Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span><br/></td></tr>
+<tr fhir="generated-heirarchy" id="ag" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.diplome" title="Diplôme obtenu au cours de la période scolaire." data-no-external="true">diplome</a><a name="TDDUIMLPeriodeScolaire.diplome"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..*</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Diplôme obtenu au cours de la période scolaire.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j391-niveau-diplome-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j391-niveau-diplome-ms" class="binding">Jdv J391 Niveau Diplome Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span><br/></td></tr>
+<tr fhir="generated-heirarchy" id="ah" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.volumeScolarisation" title="Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée." data-no-external="true">volumeScolarisation</a><a name="TDDUIMLPeriodeScolaire.volumeScolarisation"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#integer">integer</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée.</td></tr>
+<tr fhir="generated-heirarchy" id="ai" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.commentaireAnneeScolaire" title="Commentaire sur l'année scolaire." data-no-external="true">commentaireAnneeScolaire</a><a name="TDDUIMLPeriodeScolaire.commentaireAnneeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Commentaire sur l'année scolaire.</td></tr>
+<tr fhir="generated-heirarchy" id="aj" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.referentScolaire" title="La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé." data-no-external="true">referentScolaire</a><a name="TDDUIMLPeriodeScolaire.referentScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLPersonnePhysique.html">TDDUIMLPersonnePhysique</a></td>
+<td style="" class="hierarchy xhtCellBorder0">La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé.</td></tr>
+<tr fhir="generated-heirarchy" id="ak" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.ecole" title="Structure dans laquelle la période scolaire de l'usager se déroule." data-no-external="true">ecole</a><a name="TDDUIMLPeriodeScolaire.ecole"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLEntiteGeographique.html">TDDUIMLEntiteGeographique</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Structure dans laquelle la période scolaire de l'usager se déroule.</td></tr>
+<tr fhir="generated-heirarchy" id="al" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.usager" title="Lien vers la classe Usager" data-no-external="true">usager</a><a name="TDDUIMLPeriodeScolaire.usager"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLUsager.html">TDDUIMLUsager</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Lien vers la classe Usager</td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 169b40b0-98d4-4149-9c25-8a06eb9ca5e7
+document.getElementById('cbTDDUIMLPeriodeScolaireD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireD'), 'binding', document.getElementById('cbTDDUIMLPeriodeScolaireD-binding').checked, document.getElementById('ppTDDUIMLPeriodeScolaireD'));
+document.getElementById('cbTDDUIMLPeriodeScolaireD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireD'), 'constraint', document.getElementById('cbTDDUIMLPeriodeScolaireD-constraint').checked, document.getElementById('ppTDDUIMLPeriodeScolaireD'));
+document.getElementById('cbTDDUIMLPeriodeScolaireD-obligation').checked = 'false' != localStorage.getItem('ht-table-states-obligation');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireD'), 'obligation', document.getElementById('cbTDDUIMLPeriodeScolaireD-obligation').checked, document.getElementById('ppTDDUIMLPeriodeScolaireD'));
+</script></table>
+
+
+        
+          <a name="tx"> </a>
+          <!--Terminology Bindings heading in the fragment -->
+          <h4>Terminology Bindings (Differential)</h4>
+<table class="list" data-fhir="generated-heirarchy">
+  <tr>
+    <td>
+      <b>Path</b>
+    </td>
+    <td>
+      <b>Status</b>
+    </td>
+    <td>
+      <b>Usage</b>
+    </td>
+    <td>
+      <b>ValueSet</b>
+    </td>
+    <td>
+      <b>Version</b>
+    </td>
+    <td>
+      <b>Source</b>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​niveauScolaireSuivi</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j411-niveau-scolaire-ms.html">Jdv J411 Niveau Scolaire Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j411-niveau-scolaire-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260601120000, the version found through the package references">&#x1F4E6;20260601120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​typeEnseignementSpecialise</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j386-type-enseignement-specialise-ms.html">Jdv J386 Type Enseignement Specialise Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j386-type-enseignement-specialise-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260202120000, the version found through the package references">&#x1F4E6;20260202120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​diplome</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j391-niveau-diplome-ms.html">Jdv J391 Niveau Diplome Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j391-niveau-diplome-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260601120000, the version found through the package references">&#x1F4E6;20260601120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+</table>
+
+        
+          
+          <!-- 218 is size of empty table -->
+          
+        </div>
+      </div>
+    </div>
+    <a name="tabs-snap"> </a>
+    <div id="tabs-snap">
+      <div id="tbl-snap">
+        <div id="tbl-snap-inner">
+          <table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="TDDUIMLPeriodeScolaireS" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="The logical name of the element" data-no-external="true">Name</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Information about the use of the element" data-no-external="true">Flags</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Minimum and Maximum # of times the element can appear in the instance" data-no-external="true">Card.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Reference to the type of the element" data-no-external="true">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Additional information about the element" data-no-external="true">Description &amp; Constraints</a>&nbsp;&nbsp;&nbsp;&nbsp;<span style="font-weight: normal">Filter: <input size="10" name="filter" style="border: 1px #F0F0F0 solid; background-color: rgb(254, 254, 231);" onInput="filterTree(document.getElementById('TDDUIMLPeriodeScolaireS'), event.target.value)" type="text" aria-label="Filter"/> <button onClick="showPanel(this, document.getElementById('TDDUIMLPeriodeScolaireS'), document.getElementById('ppTDDUIMLPeriodeScolaireS'))" aria-controls="ppTDDUIMLPeriodeScolaireS" style="background: none; border: 0; padding: 0; margin: 0; cursor: pointer" type="button" title="Filters" aria-label="Filters"><img src="tree-filter.png" alt=""/></button><div style="display: none; position: fixed; opacity : 1.0; background-color: rgb(254, 254, 231); border: 1px solid #ccc; padding: 10px; boxShadow: 0 2px 5px rgba(0,0,0,0.2); zIndex: 1000; borderRadius: 4px" id="ppTDDUIMLPeriodeScolaireS"><label>Bindings <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireS'), 'binding',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireS'))" size="1" name="binding" checked="true" id="cbTDDUIMLPeriodeScolaireS-binding" type="checkbox" aria-label="binding"/></label><br/><label>Constraints <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireS'), 'constraint',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireS'))" size="1" name="constraint" checked="true" id="cbTDDUIMLPeriodeScolaireS-constraint" type="checkbox" aria-label="constraint"/></label><br/><label>Obligations <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireS'), 'obligation',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireS'))" size="1" name="obligation" checked="true" id="cbTDDUIMLPeriodeScolaireS-obligation" type="checkbox" aria-label="obligation"/></label><br/></div></span><span style="float: right"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format" data-no-external="true"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="s-a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: white; background-color: inherit" title="Element" class="hierarchy"/> <a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire" title="La période scolaire représente un temps de scolarisation pour l'usager ainsi que les caractéristiques de cette période. L'ensemble des périodes scolaires constitue le parcours scolaire de la personne. La classe EntiteGeographique est issue du MOS et est profilée pour ce volet." data-no-external="true">TDDUIMLPeriodeScolaire</a><a name="s-TDDUIMLPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://build.fhir.org/types.html#Base">Base</a></td>
+<td style="" class="hierarchy xhtCellBorder0">La période scolaire représente un temps de scolarisation pour l'usager ainsi que les caractéristiques de cette période. L'ensemble des périodes scolaires constitue le parcours scolaire de la personne. La classe EntiteGeographique est issue du MOS et est profilée pour ce volet.<br/></td></tr>
+<tr fhir="generated-heirarchy" id="s-aa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.idPeriodeScolaire" title="Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères &quot;PSCO&quot; et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire" data-no-external="true">idPeriodeScolaire</a><a name="s-TDDUIMLPeriodeScolaire.idPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Identifier">Identifier</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères "PSCO" et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire</td></tr>
+<tr fhir="generated-heirarchy" id="s-ab" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.dateDebutPeriodeScolaire" title="Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle." data-no-external="true">dateDebutPeriodeScolaire</a><a name="s-TDDUIMLPeriodeScolaire.dateDebutPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle.</td></tr>
+<tr fhir="generated-heirarchy" id="s-ac" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.dateFinPeriodeScolaire" title="Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle." data-no-external="true">dateFinPeriodeScolaire</a><a name="s-TDDUIMLPeriodeScolaire.dateFinPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle.</td></tr>
+<tr fhir="generated-heirarchy" id="s-ad" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.niveauScolaireReel" title="Situation scolaire réelle de l'usager." data-no-external="true">niveauScolaireReel</a><a name="s-TDDUIMLPeriodeScolaire.niveauScolaireReel"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Situation scolaire réelle de l'usager. Jeu(x) de valeur(s) associé(s) : en cours de création NOS</td></tr>
+<tr fhir="generated-heirarchy" id="s-ae" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.niveauScolaireSuivi" title="Situation scolaire suivie de l'usager." data-no-external="true">niveauScolaireSuivi</a><a name="s-TDDUIMLPeriodeScolaire.niveauScolaireSuivi"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Situation scolaire suivie de l'usager.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j411-niveau-scolaire-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j411-niveau-scolaire-ms" class="binding">Jdv J411 Niveau Scolaire Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span></td></tr>
+<tr fhir="generated-heirarchy" id="s-af" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.typeEnseignementSpecialise" title="Type enseignement spécialisé." data-no-external="true">typeEnseignementSpecialise</a><a name="s-TDDUIMLPeriodeScolaire.typeEnseignementSpecialise"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..*</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Type enseignement spécialisé.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j386-type-enseignement-specialise-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j386-type-enseignement-specialise-ms" class="binding">Jdv J386 Type Enseignement Specialise Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span><br/></td></tr>
+<tr fhir="generated-heirarchy" id="s-ag" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.diplome" title="Diplôme obtenu au cours de la période scolaire." data-no-external="true">diplome</a><a name="s-TDDUIMLPeriodeScolaire.diplome"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..*</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Diplôme obtenu au cours de la période scolaire.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j391-niveau-diplome-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j391-niveau-diplome-ms" class="binding">Jdv J391 Niveau Diplome Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span><br/></td></tr>
+<tr fhir="generated-heirarchy" id="s-ah" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.volumeScolarisation" title="Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée." data-no-external="true">volumeScolarisation</a><a name="s-TDDUIMLPeriodeScolaire.volumeScolarisation"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#integer">integer</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée.</td></tr>
+<tr fhir="generated-heirarchy" id="s-ai" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.commentaireAnneeScolaire" title="Commentaire sur l'année scolaire." data-no-external="true">commentaireAnneeScolaire</a><a name="s-TDDUIMLPeriodeScolaire.commentaireAnneeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Commentaire sur l'année scolaire.</td></tr>
+<tr fhir="generated-heirarchy" id="s-aj" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.referentScolaire" title="La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé." data-no-external="true">referentScolaire</a><a name="s-TDDUIMLPeriodeScolaire.referentScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLPersonnePhysique.html">TDDUIMLPersonnePhysique</a></td>
+<td style="" class="hierarchy xhtCellBorder0">La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé.</td></tr>
+<tr fhir="generated-heirarchy" id="s-ak" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.ecole" title="Structure dans laquelle la période scolaire de l'usager se déroule." data-no-external="true">ecole</a><a name="s-TDDUIMLPeriodeScolaire.ecole"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLEntiteGeographique.html">TDDUIMLEntiteGeographique</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Structure dans laquelle la période scolaire de l'usager se déroule.</td></tr>
+<tr fhir="generated-heirarchy" id="s-al" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.usager" title="Lien vers la classe Usager" data-no-external="true">usager</a><a name="s-TDDUIMLPeriodeScolaire.usager"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLUsager.html">TDDUIMLUsager</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Lien vers la classe Usager</td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 169b40b0-98d4-4149-9c25-8a06eb9ca5e7
+document.getElementById('cbTDDUIMLPeriodeScolaireS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireS'), 'binding', document.getElementById('cbTDDUIMLPeriodeScolaireS-binding').checked, document.getElementById('ppTDDUIMLPeriodeScolaireS'));
+document.getElementById('cbTDDUIMLPeriodeScolaireS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireS'), 'constraint', document.getElementById('cbTDDUIMLPeriodeScolaireS-constraint').checked, document.getElementById('ppTDDUIMLPeriodeScolaireS'));
+document.getElementById('cbTDDUIMLPeriodeScolaireS-obligation').checked = 'false' != localStorage.getItem('ht-table-states-obligation');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireS'), 'obligation', document.getElementById('cbTDDUIMLPeriodeScolaireS-obligation').checked, document.getElementById('ppTDDUIMLPeriodeScolaireS'));
+</script></table>
+
+
+        
+          <!--Terminology Bindings heading in the fragment -->
+          <h4>Terminology Bindings</h4>
+<table class="list" data-fhir="generated-heirarchy">
+  <tr>
+    <td>
+      <b>Path</b>
+    </td>
+    <td>
+      <b>Status</b>
+    </td>
+    <td>
+      <b>Usage</b>
+    </td>
+    <td>
+      <b>ValueSet</b>
+    </td>
+    <td>
+      <b>Version</b>
+    </td>
+    <td>
+      <b>Source</b>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​niveauScolaireSuivi</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j411-niveau-scolaire-ms.html">Jdv J411 Niveau Scolaire Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j411-niveau-scolaire-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260601120000, the version found through the package references">&#x1F4E6;20260601120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​typeEnseignementSpecialise</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j386-type-enseignement-specialise-ms.html">Jdv J386 Type Enseignement Specialise Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j386-type-enseignement-specialise-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260202120000, the version found through the package references">&#x1F4E6;20260202120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​diplome</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j391-niveau-diplome-ms.html">Jdv J391 Niveau Diplome Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j391-niveau-diplome-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260601120000, the version found through the package references">&#x1F4E6;20260601120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+</table>
+
+        
+          
+          <!-- 218 is size of empty table -->
+          
+        </div>
+      </div>
+    </div>
+
+
+
+
+<!--    <a name="tabs-xml"> </a>
+    <div id="tabs-xml">
+      <div id="xml">
+        <div id="xml-inner">
+          <p><span style="color: maroon; font-weight: bold">yet to be done: Xml template</span></p>
+
+        </div>
+      </div>
+    </div>-->
+
+
+<!--    <a name="tabs-json"> </a>
+    <div id="tabs-json">
+      <div id="json">
+        <div id="json-inner">
+           // <span style="color: navy; opacity: 0.8">TDDUIMLPeriodeScolaire</span>
+ {
+// from Element: <a href="http://hl7.org/fhir/R4/extensibility.html">extension</a>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.idPeriodeScolaire" title="Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères &quot;PSCO&quot; et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire (this element must be supported)" class="dict"><span style="text-decoration: underline">idPeriodeScolaire</span></a>" : {<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#Identifier">Identifier</a></span>}, <span style="color: Gray">//</span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères &quot;PSCO&quot; et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.dateDebutPeriodeScolaire" title="Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle (this element must be supported)" class="dict"><span style="text-decoration: underline">dateDebutPeriodeScolaire</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.dateFinPeriodeScolaire" title="Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle (this element must be supported)" class="dict"><span style="text-decoration: underline">dateFinPeriodeScolaire</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.niveauScolaireReel" title="Situation scolaire réelle de l'usager (this element must be supported)" class="dict"><span style="text-decoration: underline">niveauScolaireReel</span></a>" : {<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></span>}, <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Situation scolaire réelle de l'usager. Jeu(x) de valeur(s) associé(s) : en cours de création NOS</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.niveauScolaireSuivi" title="Situation scolaire suivie de l'usager (this element must be supported)" class="dict"><span style="text-decoration: underline">niveauScolaireSuivi</span></a>" : {<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></span>}, <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8"><a href="http://hl7.org/fhir/R4/null.html" style="color: navy">Situation scolaire suivie de l'usager.</a></span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.typeEnseignementSpecialise" title="Type enseignement spécialisé (this element must be supported)" class="dict"><span style="text-decoration: underline">typeEnseignementSpecialise</span></a>" : [{<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></span>}], <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8"><a href="http://hl7.org/fhir/R4/null.html" style="color: navy">Type enseignement spécialisé.</a></span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.diplome" title="Diplôme obtenu au cours de la période scolaire (this element must be supported)" class="dict"><span style="text-decoration: underline">diplome</span></a>" : [{<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></span>}], <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8"><a href="http://hl7.org/fhir/R4/null.html" style="color: navy">Diplôme obtenu au cours de la période scolaire.</a></span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.volumeScolarisation" title="Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée (this element must be supported)" class="dict"><span style="text-decoration: underline">volumeScolarisation</span></a>" : &lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#integer">integer</a></span>&gt;, <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.commentaireAnneeScolaire" title="Commentaire sur l'année scolaire (this element must be supported)" class="dict"><span style="text-decoration: underline">commentaireAnneeScolaire</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Commentaire sur l'année scolaire.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.referentScolaire" title="La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé (this element must be supported)" class="dict"><span style="text-decoration: underline">referentScolaire</span></a>" : {<span style="color: darkgreen"><a href="StructureDefinition-TDDUIMLPersonnePhysique.html#https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPersonnePhysique">https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPersonnePhysique</a></span>}, <span style="color: Gray">//</span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.ecole" title="Structure dans laquelle la période scolaire de l'usager se déroule (this element must be supported)" class="dict"><span style="text-decoration: underline">ecole</span></a>" : {<span style="color: darkgreen"><a href="StructureDefinition-TDDUIMLEntiteGeographique.html#https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEntiteGeographique">https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEntiteGeographique</a></span>}, <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Structure dans laquelle la période scolaire de l'usager se déroule.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.usager" title="Lien vers la classe Usager" class="dict"><span style="text-decoration: underline">usager</span></a>" : {<span style="color: darkgreen"><a href="StructureDefinition-TDDUIMLUsager.html#https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager">https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager</a></span>} <span style="color: Gray">//</span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Lien vers la classe Usager</span>
+  }
+
+        </div>
+      </div>
+    </div>-->
+
+
+    <!--<a name="tabs-ttl"> </a>
+    <div id="tabs-ttl">
+      <div id="ttl">
+        <div id="ttl-inner">
+          <p><span style="color: maroon; font-weight: bold">yet to be done: Turtle template</span></p>
+
+        </div>
+      </div>
+    </div>-->
+
+    <a name="tabs-summ"> </a>
+    <div id="tabs-summ">
+      <div id="tbl-summ">
+        <p>This structure is derived from 
+  <a href="http://build.fhir.org/types.html#Base">Base</a>
+</p>
+        <div id="tbl-summ-inner">
+          <a name="summary"> </a>
+          <div data-fhir="generated"><a name="s-summary"> </a>
+<p><b>
+Summary
+</b></p>
+<p>Mandatory: 0 element(3 nested mandatory elements)<br/> Must-Support: 11 elements</p></div>
+        </div>
+      </div>
+    </div>
+    <a name="tabs-all"> </a>
+    <div id="tabs-all">
+
+      <div id="all-tbl-diff">
+        <p>
+          <b>Differential View</b>
+        </p>
+        <p>This structure is derived from 
+  <a href="http://build.fhir.org/types.html#Base">Base</a>
+</p>
+        <div id="all-tbl-diff-inner">
+          <table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="TDDUIMLPeriodeScolaireDA" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="The logical name of the element" data-no-external="true">Name</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Information about the use of the element" data-no-external="true">Flags</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Minimum and Maximum # of times the element can appear in the instance" data-no-external="true">Card.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Reference to the type of the element" data-no-external="true">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Additional information about the element" data-no-external="true">Description &amp; Constraints</a>&nbsp;&nbsp;&nbsp;&nbsp;<span style="font-weight: normal">Filter: <input size="10" name="filter" style="border: 1px #F0F0F0 solid; background-color: rgb(254, 254, 231);" onInput="filterTree(document.getElementById('TDDUIMLPeriodeScolaireDA'), event.target.value)" type="text" aria-label="Filter"/> <button onClick="showPanel(this, document.getElementById('TDDUIMLPeriodeScolaireDA'), document.getElementById('ppTDDUIMLPeriodeScolaireDA'))" aria-controls="ppTDDUIMLPeriodeScolaireDA" style="background: none; border: 0; padding: 0; margin: 0; cursor: pointer" type="button" title="Filters" aria-label="Filters"><img src="tree-filter.png" alt=""/></button><div style="display: none; position: fixed; opacity : 1.0; background-color: rgb(254, 254, 231); border: 1px solid #ccc; padding: 10px; boxShadow: 0 2px 5px rgba(0,0,0,0.2); zIndex: 1000; borderRadius: 4px" id="ppTDDUIMLPeriodeScolaireDA"><label>Bindings <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireDA'), 'binding',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireDA'))" size="1" name="binding" checked="true" id="cbTDDUIMLPeriodeScolaireDA-binding" type="checkbox" aria-label="binding"/></label><br/><label>Constraints <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireDA'), 'constraint',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireDA'))" size="1" name="constraint" checked="true" id="cbTDDUIMLPeriodeScolaireDA-constraint" type="checkbox" aria-label="constraint"/></label><br/><label>Obligations <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireDA'), 'obligation',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireDA'))" size="1" name="obligation" checked="true" id="cbTDDUIMLPeriodeScolaireDA-obligation" type="checkbox" aria-label="obligation"/></label><br/></div></span><span style="float: right"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format" data-no-external="true"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="a-a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: white; background-color: inherit" title="Element" class="hierarchy"/> <a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire" title="La période scolaire représente un temps de scolarisation pour l'usager ainsi que les caractéristiques de cette période. L'ensemble des périodes scolaires constitue le parcours scolaire de la personne. La classe EntiteGeographique est issue du MOS et est profilée pour ce volet." data-no-external="true">TDDUIMLPeriodeScolaire</a><a name="a-TDDUIMLPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://build.fhir.org/types.html#Base">Base</a></td>
+<td style="" class="hierarchy xhtCellBorder0">La période scolaire représente un temps de scolarisation pour l'usager ainsi que les caractéristiques de cette période. L'ensemble des périodes scolaires constitue le parcours scolaire de la personne. La classe EntiteGeographique est issue du MOS et est profilée pour ce volet.</td></tr>
+<tr fhir="generated-heirarchy" id="a-aa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.idPeriodeScolaire" title="Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères &quot;PSCO&quot; et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire" data-no-external="true">idPeriodeScolaire</a><a name="a-TDDUIMLPeriodeScolaire.idPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Identifier">Identifier</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères "PSCO" et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire</td></tr>
+<tr fhir="generated-heirarchy" id="a-ab" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.dateDebutPeriodeScolaire" title="Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle." data-no-external="true">dateDebutPeriodeScolaire</a><a name="a-TDDUIMLPeriodeScolaire.dateDebutPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle.</td></tr>
+<tr fhir="generated-heirarchy" id="a-ac" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.dateFinPeriodeScolaire" title="Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle." data-no-external="true">dateFinPeriodeScolaire</a><a name="a-TDDUIMLPeriodeScolaire.dateFinPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle.</td></tr>
+<tr fhir="generated-heirarchy" id="a-ad" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.niveauScolaireReel" title="Situation scolaire réelle de l'usager." data-no-external="true">niveauScolaireReel</a><a name="a-TDDUIMLPeriodeScolaire.niveauScolaireReel"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Situation scolaire réelle de l'usager. Jeu(x) de valeur(s) associé(s) : en cours de création NOS</td></tr>
+<tr fhir="generated-heirarchy" id="a-ae" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.niveauScolaireSuivi" title="Situation scolaire suivie de l'usager." data-no-external="true">niveauScolaireSuivi</a><a name="a-TDDUIMLPeriodeScolaire.niveauScolaireSuivi"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Situation scolaire suivie de l'usager.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j411-niveau-scolaire-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j411-niveau-scolaire-ms" class="binding">Jdv J411 Niveau Scolaire Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span></td></tr>
+<tr fhir="generated-heirarchy" id="a-af" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.typeEnseignementSpecialise" title="Type enseignement spécialisé." data-no-external="true">typeEnseignementSpecialise</a><a name="a-TDDUIMLPeriodeScolaire.typeEnseignementSpecialise"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..*</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Type enseignement spécialisé.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j386-type-enseignement-specialise-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j386-type-enseignement-specialise-ms" class="binding">Jdv J386 Type Enseignement Specialise Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span><br/></td></tr>
+<tr fhir="generated-heirarchy" id="a-ag" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.diplome" title="Diplôme obtenu au cours de la période scolaire." data-no-external="true">diplome</a><a name="a-TDDUIMLPeriodeScolaire.diplome"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..*</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Diplôme obtenu au cours de la période scolaire.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j391-niveau-diplome-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j391-niveau-diplome-ms" class="binding">Jdv J391 Niveau Diplome Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span><br/></td></tr>
+<tr fhir="generated-heirarchy" id="a-ah" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.volumeScolarisation" title="Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée." data-no-external="true">volumeScolarisation</a><a name="a-TDDUIMLPeriodeScolaire.volumeScolarisation"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#integer">integer</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée.</td></tr>
+<tr fhir="generated-heirarchy" id="a-ai" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.commentaireAnneeScolaire" title="Commentaire sur l'année scolaire." data-no-external="true">commentaireAnneeScolaire</a><a name="a-TDDUIMLPeriodeScolaire.commentaireAnneeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Commentaire sur l'année scolaire.</td></tr>
+<tr fhir="generated-heirarchy" id="a-aj" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.referentScolaire" title="La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé." data-no-external="true">referentScolaire</a><a name="a-TDDUIMLPeriodeScolaire.referentScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLPersonnePhysique.html">TDDUIMLPersonnePhysique</a></td>
+<td style="" class="hierarchy xhtCellBorder0">La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé.</td></tr>
+<tr fhir="generated-heirarchy" id="a-ak" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.ecole" title="Structure dans laquelle la période scolaire de l'usager se déroule." data-no-external="true">ecole</a><a name="a-TDDUIMLPeriodeScolaire.ecole"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLEntiteGeographique.html">TDDUIMLEntiteGeographique</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Structure dans laquelle la période scolaire de l'usager se déroule.</td></tr>
+<tr fhir="generated-heirarchy" id="a-al" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.usager" title="Lien vers la classe Usager" data-no-external="true">usager</a><a name="a-TDDUIMLPeriodeScolaire.usager"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLUsager.html">TDDUIMLUsager</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Lien vers la classe Usager</td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 169b40b0-98d4-4149-9c25-8a06eb9ca5e7
+document.getElementById('cbTDDUIMLPeriodeScolaireDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireDA'), 'binding', document.getElementById('cbTDDUIMLPeriodeScolaireDA-binding').checked, document.getElementById('ppTDDUIMLPeriodeScolaireDA'));
+document.getElementById('cbTDDUIMLPeriodeScolaireDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireDA'), 'constraint', document.getElementById('cbTDDUIMLPeriodeScolaireDA-constraint').checked, document.getElementById('ppTDDUIMLPeriodeScolaireDA'));
+document.getElementById('cbTDDUIMLPeriodeScolaireDA-obligation').checked = 'false' != localStorage.getItem('ht-table-states-obligation');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireDA'), 'obligation', document.getElementById('cbTDDUIMLPeriodeScolaireDA-obligation').checked, document.getElementById('ppTDDUIMLPeriodeScolaireDA'));
+</script></table>
+
+          <!--Terminology Bindings heading in the fragment -->
+          <h4>Terminology Bindings (Differential)</h4>
+<table class="list" data-fhir="generated-heirarchy">
+  <tr>
+    <td>
+      <b>Path</b>
+    </td>
+    <td>
+      <b>Status</b>
+    </td>
+    <td>
+      <b>Usage</b>
+    </td>
+    <td>
+      <b>ValueSet</b>
+    </td>
+    <td>
+      <b>Version</b>
+    </td>
+    <td>
+      <b>Source</b>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​niveauScolaireSuivi</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j411-niveau-scolaire-ms.html">Jdv J411 Niveau Scolaire Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j411-niveau-scolaire-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260601120000, the version found through the package references">&#x1F4E6;20260601120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​typeEnseignementSpecialise</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j386-type-enseignement-specialise-ms.html">Jdv J386 Type Enseignement Specialise Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j386-type-enseignement-specialise-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260202120000, the version found through the package references">&#x1F4E6;20260202120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​diplome</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j391-niveau-diplome-ms.html">Jdv J391 Niveau Diplome Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j391-niveau-diplome-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260601120000, the version found through the package references">&#x1F4E6;20260601120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+</table>
+
+        
+          
+          <!-- 218 is size of empty table -->
+          
+        </div>
+      </div>
+      <div id="all-tbl-snap">
+        <p>
+          <b>Snapshot ViewView</b>
+        </p>
+        <div id="all-tbl-snap-inner">
+          <table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="TDDUIMLPeriodeScolaireSA" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="The logical name of the element" data-no-external="true">Name</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Information about the use of the element" data-no-external="true">Flags</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Minimum and Maximum # of times the element can appear in the instance" data-no-external="true">Card.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Reference to the type of the element" data-no-external="true">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Additional information about the element" data-no-external="true">Description &amp; Constraints</a>&nbsp;&nbsp;&nbsp;&nbsp;<span style="font-weight: normal">Filter: <input size="10" name="filter" style="border: 1px #F0F0F0 solid; background-color: rgb(254, 254, 231);" onInput="filterTree(document.getElementById('TDDUIMLPeriodeScolaireSA'), event.target.value)" type="text" aria-label="Filter"/> <button onClick="showPanel(this, document.getElementById('TDDUIMLPeriodeScolaireSA'), document.getElementById('ppTDDUIMLPeriodeScolaireSA'))" aria-controls="ppTDDUIMLPeriodeScolaireSA" style="background: none; border: 0; padding: 0; margin: 0; cursor: pointer" type="button" title="Filters" aria-label="Filters"><img src="tree-filter.png" alt=""/></button><div style="display: none; position: fixed; opacity : 1.0; background-color: rgb(254, 254, 231); border: 1px solid #ccc; padding: 10px; boxShadow: 0 2px 5px rgba(0,0,0,0.2); zIndex: 1000; borderRadius: 4px" id="ppTDDUIMLPeriodeScolaireSA"><label>Bindings <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireSA'), 'binding',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireSA'))" size="1" name="binding" checked="true" id="cbTDDUIMLPeriodeScolaireSA-binding" type="checkbox" aria-label="binding"/></label><br/><label>Constraints <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireSA'), 'constraint',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireSA'))" size="1" name="constraint" checked="true" id="cbTDDUIMLPeriodeScolaireSA-constraint" type="checkbox" aria-label="constraint"/></label><br/><label>Obligations <input onClick="filterDesc(document.getElementById('TDDUIMLPeriodeScolaireSA'), 'obligation',event.target.checked, document.getElementById('ppTDDUIMLPeriodeScolaireSA'))" size="1" name="obligation" checked="true" id="cbTDDUIMLPeriodeScolaireSA-obligation" type="checkbox" aria-label="obligation"/></label><br/></div></span><span style="float: right"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format" data-no-external="true"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="sa-a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: white; background-color: inherit" title="Element" class="hierarchy"/> <a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire" title="La période scolaire représente un temps de scolarisation pour l'usager ainsi que les caractéristiques de cette période. L'ensemble des périodes scolaires constitue le parcours scolaire de la personne. La classe EntiteGeographique est issue du MOS et est profilée pour ce volet." data-no-external="true">TDDUIMLPeriodeScolaire</a><a name="sa-TDDUIMLPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://build.fhir.org/types.html#Base">Base</a></td>
+<td style="" class="hierarchy xhtCellBorder0">La période scolaire représente un temps de scolarisation pour l'usager ainsi que les caractéristiques de cette période. L'ensemble des périodes scolaires constitue le parcours scolaire de la personne. La classe EntiteGeographique est issue du MOS et est profilée pour ce volet.<br/></td></tr>
+<tr fhir="generated-heirarchy" id="sa-aa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.idPeriodeScolaire" title="Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères &quot;PSCO&quot; et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire" data-no-external="true">idPeriodeScolaire</a><a name="sa-TDDUIMLPeriodeScolaire.idPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Identifier">Identifier</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères "PSCO" et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire</td></tr>
+<tr fhir="generated-heirarchy" id="sa-ab" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.dateDebutPeriodeScolaire" title="Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle." data-no-external="true">dateDebutPeriodeScolaire</a><a name="sa-TDDUIMLPeriodeScolaire.dateDebutPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle.</td></tr>
+<tr fhir="generated-heirarchy" id="sa-ac" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.dateFinPeriodeScolaire" title="Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle." data-no-external="true">dateFinPeriodeScolaire</a><a name="sa-TDDUIMLPeriodeScolaire.dateFinPeriodeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle.</td></tr>
+<tr fhir="generated-heirarchy" id="sa-ad" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.niveauScolaireReel" title="Situation scolaire réelle de l'usager." data-no-external="true">niveauScolaireReel</a><a name="sa-TDDUIMLPeriodeScolaire.niveauScolaireReel"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Situation scolaire réelle de l'usager. Jeu(x) de valeur(s) associé(s) : en cours de création NOS</td></tr>
+<tr fhir="generated-heirarchy" id="sa-ae" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.niveauScolaireSuivi" title="Situation scolaire suivie de l'usager." data-no-external="true">niveauScolaireSuivi</a><a name="sa-TDDUIMLPeriodeScolaire.niveauScolaireSuivi"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Situation scolaire suivie de l'usager.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j411-niveau-scolaire-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j411-niveau-scolaire-ms" class="binding">Jdv J411 Niveau Scolaire Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span></td></tr>
+<tr fhir="generated-heirarchy" id="sa-af" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.typeEnseignementSpecialise" title="Type enseignement spécialisé." data-no-external="true">typeEnseignementSpecialise</a><a name="sa-TDDUIMLPeriodeScolaire.typeEnseignementSpecialise"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..*</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Type enseignement spécialisé.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j386-type-enseignement-specialise-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j386-type-enseignement-specialise-ms" class="binding">Jdv J386 Type Enseignement Specialise Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span><br/></td></tr>
+<tr fhir="generated-heirarchy" id="sa-ag" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.diplome" title="Diplôme obtenu au cours de la période scolaire." data-no-external="true">diplome</a><a name="sa-TDDUIMLPeriodeScolaire.diplome"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..*</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Diplôme obtenu au cours de la période scolaire.<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j391-niveau-diplome-ms.html" title="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j391-niveau-diplome-ms" class="binding">Jdv J391 Niveau Diplome Ms</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span><br/></td></tr>
+<tr fhir="generated-heirarchy" id="sa-ah" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.volumeScolarisation" title="Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée." data-no-external="true">volumeScolarisation</a><a name="sa-TDDUIMLPeriodeScolaire.volumeScolarisation"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#integer">integer</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée.</td></tr>
+<tr fhir="generated-heirarchy" id="sa-ai" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.commentaireAnneeScolaire" title="Commentaire sur l'année scolaire." data-no-external="true">commentaireAnneeScolaire</a><a name="sa-TDDUIMLPeriodeScolaire.commentaireAnneeScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Commentaire sur l'année scolaire.</td></tr>
+<tr fhir="generated-heirarchy" id="sa-aj" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.referentScolaire" title="La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé." data-no-external="true">referentScolaire</a><a name="sa-TDDUIMLPeriodeScolaire.referentScolaire"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLPersonnePhysique.html">TDDUIMLPersonnePhysique</a></td>
+<td style="" class="hierarchy xhtCellBorder0">La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé.</td></tr>
+<tr fhir="generated-heirarchy" id="sa-ak" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.ecole" title="Structure dans laquelle la période scolaire de l'usager se déroule." data-no-external="true">ecole</a><a name="sa-TDDUIMLPeriodeScolaire.ecole"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLEntiteGeographique.html">TDDUIMLEntiteGeographique</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Structure dans laquelle la période scolaire de l'usager se déroule.</td></tr>
+<tr fhir="generated-heirarchy" id="sa-al" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLPeriodeScolaire.</span><a no-external="true" href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html#TDDUIMLPeriodeScolaire.usager" title="Lien vers la classe Usager" data-no-external="true">usager</a><a name="sa-TDDUIMLPeriodeScolaire.usager"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0">1..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLUsager.html">TDDUIMLUsager</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Lien vers la classe Usager</td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 169b40b0-98d4-4149-9c25-8a06eb9ca5e7
+document.getElementById('cbTDDUIMLPeriodeScolaireSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireSA'), 'binding', document.getElementById('cbTDDUIMLPeriodeScolaireSA-binding').checked, document.getElementById('ppTDDUIMLPeriodeScolaireSA'));
+document.getElementById('cbTDDUIMLPeriodeScolaireSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireSA'), 'constraint', document.getElementById('cbTDDUIMLPeriodeScolaireSA-constraint').checked, document.getElementById('ppTDDUIMLPeriodeScolaireSA'));
+document.getElementById('cbTDDUIMLPeriodeScolaireSA-obligation').checked = 'false' != localStorage.getItem('ht-table-states-obligation');
+filterDesc(document.getElementById('TDDUIMLPeriodeScolaireSA'), 'obligation', document.getElementById('cbTDDUIMLPeriodeScolaireSA-obligation').checked, document.getElementById('ppTDDUIMLPeriodeScolaireSA'));
+</script></table>
+
+          <!--Terminology Bindings heading in the fragment -->
+          <h4>Terminology Bindings</h4>
+<table class="list" data-fhir="generated-heirarchy">
+  <tr>
+    <td>
+      <b>Path</b>
+    </td>
+    <td>
+      <b>Status</b>
+    </td>
+    <td>
+      <b>Usage</b>
+    </td>
+    <td>
+      <b>ValueSet</b>
+    </td>
+    <td>
+      <b>Version</b>
+    </td>
+    <td>
+      <b>Source</b>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​niveauScolaireSuivi</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j411-niveau-scolaire-ms.html">Jdv J411 Niveau Scolaire Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j411-niveau-scolaire-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260601120000, the version found through the package references">&#x1F4E6;20260601120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​typeEnseignementSpecialise</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j386-type-enseignement-specialise-ms.html">Jdv J386 Type Enseignement Specialise Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j386-type-enseignement-specialise-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260202120000, the version found through the package references">&#x1F4E6;20260202120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+  <tr>
+    <td>TDDUIMLPeriodeScolaire.​diplome</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[preferred]">preferred</a>
+    </td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0/ValueSet-jdv-j391-niveau-diplome-ms.html">Jdv J391 Niveau Diplome Ms</a>
+      <button data-clipboard-text="https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j391-niveau-diplome-ms" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 20260601120000, the version found through the package references">&#x1F4E6;20260601120000</td>
+    <td>
+      <a href="https://interop.esante.gouv.fr/terminologies/1.15.0">Terminologies  de Santé v1.15</a>
+    </td>
+  </tr>
+</table>
+
+        
+          
+          <!-- 218 is size of empty table -->
+          
+        </div>
+      </div>
+
+
+
+
+      <!--<div id="all-xml">
+        <p>
+          <b>XML Template</b>
+        </p>
+        <div id="all-xml-inner">
+          <p><span style="color: maroon; font-weight: bold">yet to be done: Xml template</span></p>
+
+        </div>
+      </div>-->
+
+
+      <!--<div id="all-json">
+        <p>
+          <b>JSON Template</b>
+        </p>
+        <div id="all-json-inner">
+           // <span style="color: navy; opacity: 0.8">TDDUIMLPeriodeScolaire</span>
+ {
+// from Element: <a href="http://hl7.org/fhir/R4/extensibility.html">extension</a>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.idPeriodeScolaire" title="Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères &quot;PSCO&quot; et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire (this element must be supported)" class="dict"><span style="text-decoration: underline">idPeriodeScolaire</span></a>" : {<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#Identifier">Identifier</a></span>}, <span style="color: Gray">//</span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Identifiant technique unique de la période scolaire obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères &quot;PSCO&quot; et du numéro de la période scolaire dans le DUI (numPeriodeScolaire) : idPeriodeScolaire = 3+FINESS/identifiantLocalUsagerESSMS-PSCO-numPeriodeScolaire</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.dateDebutPeriodeScolaire" title="Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle (this element must be supported)" class="dict"><span style="text-decoration: underline">dateDebutPeriodeScolaire</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.dateFinPeriodeScolaire" title="Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle (this element must be supported)" class="dict"><span style="text-decoration: underline">dateFinPeriodeScolaire</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.niveauScolaireReel" title="Situation scolaire réelle de l'usager (this element must be supported)" class="dict"><span style="text-decoration: underline">niveauScolaireReel</span></a>" : {<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></span>}, <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Situation scolaire réelle de l'usager. Jeu(x) de valeur(s) associé(s) : en cours de création NOS</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.niveauScolaireSuivi" title="Situation scolaire suivie de l'usager (this element must be supported)" class="dict"><span style="text-decoration: underline">niveauScolaireSuivi</span></a>" : {<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></span>}, <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8"><a href="http://hl7.org/fhir/R4/null.html" style="color: navy">Situation scolaire suivie de l'usager.</a></span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.typeEnseignementSpecialise" title="Type enseignement spécialisé (this element must be supported)" class="dict"><span style="text-decoration: underline">typeEnseignementSpecialise</span></a>" : [{<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></span>}], <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8"><a href="http://hl7.org/fhir/R4/null.html" style="color: navy">Type enseignement spécialisé.</a></span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.diplome" title="Diplôme obtenu au cours de la période scolaire (this element must be supported)" class="dict"><span style="text-decoration: underline">diplome</span></a>" : [{<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></span>}], <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8"><a href="http://hl7.org/fhir/R4/null.html" style="color: navy">Diplôme obtenu au cours de la période scolaire.</a></span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.volumeScolarisation" title="Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée (this element must be supported)" class="dict"><span style="text-decoration: underline">volumeScolarisation</span></a>" : &lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#integer">integer</a></span>&gt;, <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Volume horaire de scolarisation de l'usager sur la période de scolarité. L'unité correspond ici à la demi-journée.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.commentaireAnneeScolaire" title="Commentaire sur l'année scolaire (this element must be supported)" class="dict"><span style="text-decoration: underline">commentaireAnneeScolaire</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Commentaire sur l'année scolaire.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.referentScolaire" title="La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé (this element must be supported)" class="dict"><span style="text-decoration: underline">referentScolaire</span></a>" : {<span style="color: darkgreen"><a href="StructureDefinition-TDDUIMLPersonnePhysique.html#https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPersonnePhysique">https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPersonnePhysique</a></span>}, <span style="color: Gray">//</span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">La loi place l’enseignant référent comme l’acteur central des actions conduites en direction des élèves handicapés. Il est l’interlocuteur privilégié des parents et des différents acteurs autour de la scolarisation d’un enfant, qu’il soit scolarisé en école ordinaire ou bien dans le milieu spécialisé.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.ecole" title="Structure dans laquelle la période scolaire de l'usager se déroule (this element must be supported)" class="dict"><span style="text-decoration: underline">ecole</span></a>" : {<span style="color: darkgreen"><a href="StructureDefinition-TDDUIMLEntiteGeographique.html#https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEntiteGeographique">https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEntiteGeographique</a></span>}, <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Structure dans laquelle la période scolaire de l'usager se déroule.</span>
+    "<a href="StructureDefinition-TDDUIMLPeriodeScolaire.html#TDDUIMLPeriodeScolaire.usager" title="Lien vers la classe Usager" class="dict"><span style="text-decoration: underline">usager</span></a>" : {<span style="color: darkgreen"><a href="StructureDefinition-TDDUIMLUsager.html#https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager">https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager</a></span>} <span style="color: Gray">//</span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Lien vers la classe Usager</span>
+  }
+
+        </div>
+      </div>-->
+
+
+      <!--<div id="all-ttl">
+        <p>
+          <b>TTL Template</b>
+        </p>
+        <div id="all-ttl-inner">
+          <p><span style="color: maroon; font-weight: bold">yet to be done: Turtle template</span></p>
+
+        </div>
+      </div>-->
+
+      <div id="all-summ">
+        <p>This structure is derived from 
+  <a href="http://build.fhir.org/types.html#Base">Base</a>
+</p>
+        <div id="all-summ-inner">
+          <div data-fhir="generated"><a name="a-summary"> </a>
+<p><b>
+Summary
+</b></p>
+<p>Mandatory: 0 element(3 nested mandatory elements)<br/> Must-Support: 11 elements</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p>&#160;</p>
+  <p>Other representations of profile: <a href="../StructureDefinition-TDDUIMLPeriodeScolaire.csv">CSV</a>, <a href="../StructureDefinition-TDDUIMLPeriodeScolaire.xlsx">Excel</a> 
+  </p>
+
+  
+
+<!-- insert notes if present -->
+
+
+
+
+</div>
+
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/tabs.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div style="background-color:var(--footer-nav-bg-color)">
+        <table style="width:100%">
+          <tbody>
+            <tr>
+              <td style="text-align:var(--ig-left);">&#xA0;
+
+                <a href="StructureDefinition-TDDUIMLParticipant.profile.ttl.html">&lt; prev</a>
+
+              </td>
+              <td style="text-align:center">
+                <a href="#top">top</a>
+              </td>
+              <td style="text-align:var(--ig-right);">&#xA0;
+
+                <a href="StructureDefinition-TDDUIMLPeriodeScolaire-definitions.html">next ></a>
+
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2023+ <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">ANS</a>.  
+          Package ans.fhir.fr.tddui#2.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-10 14:09:00 +0000">
+    2026-12-10
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+            Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+<a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+<a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://interop.esante.gouv.fr/ig/fhir/tddui/history.html">Historique des versions</a>
+<a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://interop.esante.gouv.fr/ig/documentation">Documentation</a>
+ | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/ansforge/IG-fhir-medicosocial-transfert-donnees-dui/issues/new">New Issue</a>
+
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+
+  <!-- Ajout ANS -->
+  <script src="assets/js/app.js" type="text/javascript"> </script>
+  <script src="assets/js/vendor.js" type="text/javascript"> </script>
+  <!-- Fin ajout ANS -->
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  <!-- AJOUT ANS -->
+
+<footer class="footer footer-principal" role="contentinfo">
+  <div class="footer__region1">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <div class="logos">        
+            <div class="logo logo--0">
+              <a href="https://solidarites-sante.gouv.fr" title="Ministère des Solidarités et de la Santé (nouvelle fenêtre)" target="_blank" rel="nofollow">
+                
+                <img src="assets/images/logo-ministere.svg" alt="Ministère des Solidarités et de la Santé" width="133" height="77" loading="lazy" />
+                
+              </a>
+            </div>
+        
+            <div class="logo logo--1">
+              <a href="https://esante.gouv.fr/" title="Agence du numérique en santé (nouvelle fenêtre)" target="_blank" rel="nofollow">
+                
+                <img src="assets/images/logo-ANS-footer.svg" alt="Agence du numérique en santé" width="106" height="74" loading="lazy" />
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <p class="footer__title">Agence du Numérique en Santé</p>
+          <p>2-10 Rue d'Oradour-sur-Glane 75015 Paris</p>
+
+          <!-- <div class="m-social">
+            <ul class="m-social__list">        
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.linkedin.com/company/agence-du-numerique-en-sante/" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-linkedin" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#linkedin"></use></svg>
+                  </div>
+                  <span class="sr-only">linkedin</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://twitter.com/esante_gouv_fr" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-twitter" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#twitter"></use></svg>
+                  </div>
+                  <span class="sr-only">twitter</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.youtube.com/channel/UCd1zuSaU5cE1lRCpwv_HSMA" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-youtube" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#youtube"></use></svg>
+                  </div>
+                  <span class="sr-only">youtube</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://esante.gouv.fr/rss.xml" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-rss" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#rss"></use></svg>
+                  </div>
+                  <span class="sr-only">rss</span>
+                </a>
+              </li>
+            </ul>
+          </div> -->
+        </div>
+        
+        <div class="col-6 col-lg-4">
+          <ul class="footer-list">
+            <li class="footer-list__item footer-list__item--hasIcon">
+              <a href="mailto:ci-sis@esante.gouv.fr" class="mailto-link">
+                <svg class="svg-icon svg-angle-right" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#angle-right"></use></svg>Contact</a>
+              </li>
+              <!-- <li class="footer-list__item">
+                <a href="https://interop-pprod.esante.gouv.fr/ci-sis-specifications/wp-content/uploads/CGU_espace_de_tests_v1.1.pdf" class="file-link">Mentions légales</a>
+              </li>
+               -->
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    
+    <!-- <div class="footer__region2">
+      <div class="container">
+        <div class="footer-contentinfo">
+          <ul class="footer-list footer-list--inline">
+
+          </ul>
+        </div>
+      </div>
+    </div> -->
+  </footer>
+  </body>
+</html>
+

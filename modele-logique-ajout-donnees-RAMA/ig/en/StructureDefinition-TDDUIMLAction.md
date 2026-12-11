@@ -1,0 +1,238 @@
+# TDDUIMLAction - Médicosocial - Transfert de données DUI v2.4.0
+
+## Logical Model: TDDUIMLAction 
+
+**Usages:**
+
+* Use this Logical Model: [TDDUIMLMoyenRessource](StructureDefinition-TDDUIMLMoyenRessource.md), [TDDUIMLObjectif](StructureDefinition-TDDUIMLObjectif.md), [TDDUIMLPrestationProjetPersonnalise](StructureDefinition-TDDUIMLPrestationProjetPersonnalise.md) and [TDDUIMLProjetPersonnalise](StructureDefinition-TDDUIMLProjetPersonnalise.md)
+
+You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ans.fhir.fr.tddui|current/StructureDefinition/StructureDefinition-TDDUIMLAction.json)
+
+### Formal Views of Profile Content
+
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+
+ 
+
+Other representations of profile: [CSV](../StructureDefinition-TDDUIMLAction.csv), [Excel](../StructureDefinition-TDDUIMLAction.xlsx) 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "StructureDefinition",
+  "id" : "TDDUIMLAction",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLAction",
+  "version" : "2.4.0",
+  "name" : "TDDUIMLAction",
+  "title" : "TDDUIMLAction",
+  "status" : "active",
+  "date" : "2026-12-10T14:09:42+00:00",
+  "publisher" : "ANS",
+  "contact" : [{
+    "name" : "ANS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://esante.gouv.fr"
+    }]
+  }],
+  "description" : "L'action est un acte mené dans le cadre du projet personnalisé. Elle peut être ratachée à un ou plusieurs objectifs.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "fhirVersion" : "4.0.1",
+  "kind" : "logical",
+  "abstract" : false,
+  "type" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLAction",
+  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Base",
+  "derivation" : "specialization",
+  "differential" : {
+    "element" : [{
+      "id" : "TDDUIMLAction",
+      "path" : "TDDUIMLAction",
+      "short" : "L'action est un acte mené dans le cadre du projet personnalisé. Elle peut être ratachée à un ou plusieurs objectifs.",
+      "definition" : "L'action est un acte mené dans le cadre du projet personnalisé. Elle peut être ratachée à un ou plusieurs objectifs."
+    },
+    {
+      "id" : "TDDUIMLAction.idAction",
+      "path" : "TDDUIMLAction.idAction",
+      "short" : "Identifiant technique de l'action obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \"ACTI\" et de l'identifiant de l'action dans le DUI (numAction) : idAction = 3+FINESS/identifiantLocalUsagerESSMS-ACTI-numAction",
+      "definition" : "Identifiant technique de l'action obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \\\"ACTI\\\" et de l'identifiant de l'action dans le DUI (numAction) : idAction = 3+FINESS/identifiantLocalUsagerESSMS-ACTI-numAction",
+      "min" : 1,
+      "max" : "1",
+      "type" : [{
+        "code" : "Identifier"
+      }]
+    },
+    {
+      "id" : "TDDUIMLAction.titreAction",
+      "path" : "TDDUIMLAction.titreAction",
+      "short" : "Titre de l'action à mener.",
+      "definition" : "Titre de l'action à mener.",
+      "min" : 1,
+      "max" : "1",
+      "type" : [{
+        "code" : "string"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLAction.descriptionAction",
+      "path" : "TDDUIMLAction.descriptionAction",
+      "short" : "Description de l'action à mener.",
+      "definition" : "Description de l'action à mener.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "string"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLAction.dateDebutAction",
+      "path" : "TDDUIMLAction.dateDebutAction",
+      "short" : "Date de début de l'action à mener.",
+      "definition" : "Date de début de l'action à mener.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "dateTime"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLAction.dateFinAction",
+      "path" : "TDDUIMLAction.dateFinAction",
+      "short" : "Date de fin de l'action à mener.",
+      "definition" : "Date de fin de l'action à mener.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "dateTime"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLAction.avisUsagerAction",
+      "path" : "TDDUIMLAction.avisUsagerAction",
+      "short" : "Avis de l'usager sur l'action.",
+      "definition" : "Avis de l'usager sur l'action.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "string"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLAction.resultatAttenduAction",
+      "path" : "TDDUIMLAction.resultatAttenduAction",
+      "short" : "Résultat attendu de l'action.",
+      "definition" : "Résultat attendu de l'action.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "string"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLAction.referentAction",
+      "path" : "TDDUIMLAction.referentAction",
+      "short" : "Référent de l'action.",
+      "definition" : "Référent de l'action.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProfessionnel"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLAction.pieceJointeAction",
+      "path" : "TDDUIMLAction.pieceJointeAction",
+      "short" : "Pièce(s) jointe(s) de l'action.",
+      "definition" : "Pièce(s) jointe(s) de l'action.",
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "base64Binary"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLAction.projetPersonnalise",
+      "path" : "TDDUIMLAction.projetPersonnalise",
+      "short" : "Lien vers la classe ProjetPersonnalise",
+      "definition" : "Lien vers la classe ProjetPersonnalise",
+      "min" : 1,
+      "max" : "1",
+      "type" : [{
+        "code" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProjetPersonnalise"
+      }]
+    },
+    {
+      "id" : "TDDUIMLAction.objectif",
+      "path" : "TDDUIMLAction.objectif",
+      "short" : "Lien vers la classe Objectif",
+      "definition" : "Lien vers la classe Objectif",
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLObjectif"
+      }]
+    },
+    {
+      "id" : "TDDUIMLAction.moyenRessource",
+      "path" : "TDDUIMLAction.moyenRessource",
+      "short" : "Lien vers la classe MoyenRessource",
+      "definition" : "Lien vers la classe MoyenRessource",
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLMoyenRessource"
+      }]
+    },
+    {
+      "id" : "TDDUIMLAction.evaluation",
+      "path" : "TDDUIMLAction.evaluation",
+      "short" : "Lien vers la classe Evaluation",
+      "definition" : "Lien vers la classe Evaluation",
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation"
+      }]
+    },
+    {
+      "id" : "TDDUIMLAction.prestationProjetPersonnalise",
+      "path" : "TDDUIMLAction.prestationProjetPersonnalise",
+      "short" : "Lien vers la classe PrestationProjetPersonnalise",
+      "definition" : "Lien vers la classe PrestationProjetPersonnalise",
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPrestationProjetPersonnalise"
+      }]
+    },
+    {
+      "id" : "TDDUIMLAction.statut",
+      "path" : "TDDUIMLAction.statut",
+      "short" : "Lien vers la classe Statut",
+      "definition" : "Lien vers la classe Statut",
+      "min" : 1,
+      "max" : "1",
+      "type" : [{
+        "code" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut"
+      }]
+    }]
+  }
+}
+
+```

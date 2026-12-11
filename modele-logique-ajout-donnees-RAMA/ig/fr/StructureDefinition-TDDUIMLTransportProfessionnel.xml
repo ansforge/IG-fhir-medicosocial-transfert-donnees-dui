@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<StructureDefinition xmlns="http://hl7.org/fhir">
+  <id value="TDDUIMLTransportProfessionnel"/>
+  <language value="fr"/>
+  <text>
+    <status value="extensions"/><div xml:lang="fr" lang="fr"><hr/><p><b>French</b></p><hr/><p class="res-header-id"><b>Narratif généré : DéfinitionStructure TDDUIMLTransportProfessionnel</b></p><table border="0" cellpadding="0" cellspacing="0" class="xhtTableBorder0"><tr class="xhtRowBorder1"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Le nom logique de l'élément">Nom</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Informations sur l'utilisation de l'élément">Drapeaux</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Nombre minimum et maximum de fois que l'élément peut apparaître dans l'instance">Card.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Référence au type de l'élément">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Informations supplémentaires sur l'élément">Description et contraintes</a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit"/></a></span></th></tr><tr class="xhtRowBorder0 xhtRowEven"><td style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: white; background-color: inherit" title="Element" class="hierarchy"/> <a href="StructureDefinition-TDDUIMLTransportProfessionnel-definitions.html#TDDUIMLTransportProfessionnel" title="Cette classe regroupe les items pouvant caractériser le transport du professionnel lors de l'évènement. L'identifiant technique du transport est obtenu dans ce contexte par par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de cinq caractères 'TPPro' et du numéro de transport du professionnel dans le DUI (idTransport) : idTrajet = 3+FINESS/identifiantLocalUsagerESSMS-TPPro-idTransport">TDDUIMLTransportProfessionnel</a><a name="TDDUIMLTransportProfessionnel"> </a></td><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLTransport.html">TDDUIMLTransport</a></td><td style="" class="hierarchy xhtCellBorder0">Cette classe regroupe les items pouvant caractériser le transport du professionnel lors de l'évènement. L'identifiant technique du transport est obtenu dans ce contexte par par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de cinq caractères 'TPPro' et du numéro de transport du professionnel dans le DUI (idTransport) : idTrajet = 3+FINESS/identifiantLocalUsagerESSMS-TPPro-idTransport<br/><br/>Éléments définis dans les ancêtres :<a href="StructureDefinition-TDDUIMLTransport.html" title="Identifiant technique du transport.">idTrajet</a>, <a href="StructureDefinition-TDDUIMLTransport.html" title="Type de transport. publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs)">typeTransport</a>, <a href="StructureDefinition-TDDUIMLTransport.html" title="Type de motorisation associée au véhicule utilisé lors du transport. 
+Jeu(x) de valeur(s) associé(s) : JDV_TypeMotorisation_CISIS avec l'OID 1.2.250.1.213.1.1.5.801 publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs)">typeMotorisation</a>, <a href="StructureDefinition-TDDUIMLTransport.html" title="Structure juridique définissant le transporteur.">transporteur</a>, <a href="StructureDefinition-TDDUIMLTransport.html" title="Adresse de départ du transport.">adresseDepart</a>, <a href="StructureDefinition-TDDUIMLTransport.html" title="Adresse de destination du transport.">adresseDestination</a>, <a href="StructureDefinition-TDDUIMLTransport.html" title="Budget prévisionnel pour assurer le transport de la personne physique.">budgetPrevisionnel</a>, <a href="StructureDefinition-TDDUIMLTransport.html" title="Budget réel pour assurer le transport de la personne physique.">budgetReel</a>, <a href="StructureDefinition-TDDUIMLTransport.html" title="Distance du transport de la personne physique.">distance</a>, <a href="StructureDefinition-TDDUIMLTransport.html" title="Durée théorique du transport de la personne physique.">dureeTheorique</a>, <a href="StructureDefinition-TDDUIMLTransport.html" title="Date de début du transport de la personne physique.">dateDebutTransport</a>, <a href="StructureDefinition-TDDUIMLTransport.html" title="Date de fin du transport de la personne physique.">dateFinTransport</a></td></tr>
+<tr class="xhtRowBorder0 xhtRowOdd"><td style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Ressource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">TDDUIMLTransportProfessionnel.</span><a href="StructureDefinition-TDDUIMLTransportProfessionnel-definitions.html#TDDUIMLTransportProfessionnel.professionnel" title="Lien vers la classe Professionnel">professionnel</a><a name="TDDUIMLTransportProfessionnel.professionnel"> </a></td><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0">1..1</td><td style="" class="hierarchy xhtCellBorder0"><a href="StructureDefinition-TDDUIMLProfessionnel.html">TDDUIMLProfessionnel</a></td><td style="" class="hierarchy xhtCellBorder0">Lien vers la classe Professionnel</td></tr>
+<tr><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Légende pour ce format"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit"/> Documentation pour ce format</a></td></tr></table></div>
+  </text>
+  <url value="https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLTransportProfessionnel"/>
+  <version value="2.4.0"/>
+  <name value="TDDUIMLTransportProfessionnel"/>
+  <title value="TDDUIMLTransportProfessionnel"/>
+  <status value="active"/>
+  <date value="2026-12-10T14:09:42+00:00"/>
+  <publisher value="ANS"/>
+  <contact>
+    <name value="ANS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://esante.gouv.fr"/>
+    </telecom>
+  </contact>
+  <description value="Cette classe regroupe les items pouvant caractériser le transport du professionnel lors de l'évènement. L'identifiant technique du transport est obtenu dans ce contexte par par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de cinq caractères 'TPPro' et du numéro de transport du professionnel dans le DUI (idTransport) : idTrajet = 3+FINESS/identifiantLocalUsagerESSMS-TPPro-idTransport"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="FR"/>
+      <display value="France (la)"/>
+    </coding>
+  </jurisdiction>
+  <fhirVersion value="4.0.1"/>
+  <kind value="logical"/>
+  <abstract value="false"/>
+  <type value="https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLTransportProfessionnel"/>
+  <baseDefinition value="https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLTransport"/>
+  <derivation value="specialization"/>
+  <snapshot>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version">
+      <valueString value="2.4.0"/>
+    </extension>
+    <element id="TDDUIMLTransportProfessionnel">
+      <path value="TDDUIMLTransportProfessionnel"/>
+      <short value="Cette classe regroupe les items pouvant caractériser le transport du professionnel lors de l'évènement. L'identifiant technique du transport est obtenu dans ce contexte par par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de cinq caractères 'TPPro' et du numéro de transport du professionnel dans le DUI (idTransport) : idTrajet = 3+FINESS/identifiantLocalUsagerESSMS-TPPro-idTransport"/>
+      <definition value="Cette classe regroupe les items pouvant caractériser le transport du professionnel lors de l'évènement. L'identifiant technique du transport est obtenu dans ce contexte par par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de cinq caractères 'TPPro' et du numéro de transport du professionnel dans le DUI (idTransport) : idTrajet = 3+FINESS/identifiantLocalUsagerESSMS-TPPro-idTransport"/>
+      <min value="0"/>
+      <max value="*"/>
+      <base>
+        <path value="Base"/>
+        <min value="0"/>
+        <max value="*"/>
+      </base>
+      <isModifier value="false"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.idTrajet">
+      <path value="TDDUIMLTransportProfessionnel.idTrajet"/>
+      <short value="Identifiant technique du transport."/>
+      <definition value="Identifiant technique du transport."/>
+      <min value="1"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.idTrajet"/>
+        <min value="1"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="Identifier"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.typeTransport">
+      <path value="TDDUIMLTransportProfessionnel.typeTransport"/>
+      <short value="Type de transport. publié sur annexe-vocabulaire-et-jeux-de-valeurs"/>
+      <definition value="Type de transport. publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs)"/>
+      <min value="0"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.typeTransport"/>
+        <min value="0"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="Coding"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.typeMotorisation">
+      <path value="TDDUIMLTransportProfessionnel.typeMotorisation"/>
+      <short value="Type de motorisation associée au véhicule utilisé lors du transport.  Jeu(x) de valeur(s) associé(s) : JDV_TypeMotorisation_CISIS avec l'OID 1.2.250.1.213.1.1.5.801 publié sur annexe-vocabulaire-et-jeux-de-valeurs."/>
+      <definition value="Type de motorisation associée au véhicule utilisé lors du transport. &#xA;Jeu(x) de valeur(s) associé(s) : JDV_TypeMotorisation_CISIS avec l'OID 1.2.250.1.213.1.1.5.801 publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs)"/>
+      <min value="0"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.typeMotorisation"/>
+        <min value="0"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="Coding"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.transporteur">
+      <path value="TDDUIMLTransportProfessionnel.transporteur"/>
+      <short value="Structure juridique définissant le transporteur."/>
+      <definition value="Structure juridique définissant le transporteur."/>
+      <min value="0"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.transporteur"/>
+        <min value="0"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEntiteJuridique"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.adresseDepart">
+      <path value="TDDUIMLTransportProfessionnel.adresseDepart"/>
+      <short value="Adresse de départ du transport."/>
+      <definition value="Adresse de départ du transport."/>
+      <min value="0"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.adresseDepart"/>
+        <min value="0"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="https://interop.esante.gouv.fr/ig/mos/StructureDefinition/Adresse"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.adresseDestination">
+      <path value="TDDUIMLTransportProfessionnel.adresseDestination"/>
+      <short value="Adresse de destination du transport."/>
+      <definition value="Adresse de destination du transport."/>
+      <min value="0"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.adresseDestination"/>
+        <min value="0"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="https://interop.esante.gouv.fr/ig/mos/StructureDefinition/Adresse"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.budgetPrevisionnel">
+      <path value="TDDUIMLTransportProfessionnel.budgetPrevisionnel"/>
+      <short value="Budget prévisionnel pour assurer le transport de la personne physique."/>
+      <definition value="Budget prévisionnel pour assurer le transport de la personne physique."/>
+      <min value="0"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.budgetPrevisionnel"/>
+        <min value="0"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="Money"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.budgetReel">
+      <path value="TDDUIMLTransportProfessionnel.budgetReel"/>
+      <short value="Budget réel pour assurer le transport de la personne physique."/>
+      <definition value="Budget réel pour assurer le transport de la personne physique."/>
+      <min value="0"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.budgetReel"/>
+        <min value="0"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="Money"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.distance">
+      <path value="TDDUIMLTransportProfessionnel.distance"/>
+      <short value="Distance du transport de la personne physique."/>
+      <definition value="Distance du transport de la personne physique."/>
+      <min value="0"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.distance"/>
+        <min value="0"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="Quantity"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.dureeTheorique">
+      <path value="TDDUIMLTransportProfessionnel.dureeTheorique"/>
+      <short value="Durée théorique du transport de la personne physique."/>
+      <definition value="Durée théorique du transport de la personne physique."/>
+      <min value="0"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.dureeTheorique"/>
+        <min value="0"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="Quantity"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.dateDebutTransport">
+      <path value="TDDUIMLTransportProfessionnel.dateDebutTransport"/>
+      <short value="Date de début du transport de la personne physique."/>
+      <definition value="Date de début du transport de la personne physique."/>
+      <min value="1"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.dateDebutTransport"/>
+        <min value="1"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="dateTime"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.dateFinTransport">
+      <path value="TDDUIMLTransportProfessionnel.dateFinTransport"/>
+      <short value="Date de fin du transport de la personne physique."/>
+      <definition value="Date de fin du transport de la personne physique."/>
+      <min value="1"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransport.dateFinTransport"/>
+        <min value="1"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="dateTime"/>
+      </type>
+      <mustSupport value="true"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.professionnel">
+      <path value="TDDUIMLTransportProfessionnel.professionnel"/>
+      <short value="Lien vers la classe Professionnel"/>
+      <definition value="Lien vers la classe Professionnel"/>
+      <min value="1"/>
+      <max value="1"/>
+      <base>
+        <path value="TDDUIMLTransportProfessionnel.professionnel"/>
+        <min value="1"/>
+        <max value="1"/>
+      </base>
+      <type>
+        <code value="https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProfessionnel"/>
+      </type>
+    </element>
+  </snapshot>
+  <differential>
+    <element id="TDDUIMLTransportProfessionnel">
+      <path value="TDDUIMLTransportProfessionnel"/>
+      <short value="Cette classe regroupe les items pouvant caractériser le transport du professionnel lors de l'évènement. L'identifiant technique du transport est obtenu dans ce contexte par par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de cinq caractères 'TPPro' et du numéro de transport du professionnel dans le DUI (idTransport) : idTrajet = 3+FINESS/identifiantLocalUsagerESSMS-TPPro-idTransport"/>
+      <definition value="Cette classe regroupe les items pouvant caractériser le transport du professionnel lors de l'évènement. L'identifiant technique du transport est obtenu dans ce contexte par par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de cinq caractères 'TPPro' et du numéro de transport du professionnel dans le DUI (idTransport) : idTrajet = 3+FINESS/identifiantLocalUsagerESSMS-TPPro-idTransport"/>
+    </element>
+    <element id="TDDUIMLTransportProfessionnel.professionnel">
+      <path value="TDDUIMLTransportProfessionnel.professionnel"/>
+      <short value="Lien vers la classe Professionnel"/>
+      <definition value="Lien vers la classe Professionnel"/>
+      <min value="1"/>
+      <max value="1"/>
+      <type>
+        <code value="https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProfessionnel"/>
+      </type>
+    </element>
+  </differential>
+</StructureDefinition>

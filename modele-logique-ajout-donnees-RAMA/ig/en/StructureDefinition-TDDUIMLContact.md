@@ -1,0 +1,147 @@
+# TDDUIMLContact - Médicosocial - Transfert de données DUI v2.4.0
+
+## Logical Model: TDDUIMLContact 
+
+**Usages:**
+
+* Use this Logical Model: [TDDUIMLAccord](StructureDefinition-TDDUIMLAccord.md), [TDDUIMLMesureProtection](StructureDefinition-TDDUIMLMesureProtection.md), [TDDUIMLPersonnePhysique](StructureDefinition-TDDUIMLPersonnePhysique.md), [TDDUIMLSynthesePreparationBilan](StructureDefinition-TDDUIMLSynthesePreparationBilan.md) and [TDDUIMLUsager](StructureDefinition-TDDUIMLUsager.md)
+
+You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ans.fhir.fr.tddui|current/StructureDefinition/StructureDefinition-TDDUIMLContact.json)
+
+### Formal Views of Profile Content
+
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+
+ 
+
+Other representations of profile: [CSV](../StructureDefinition-TDDUIMLContact.csv), [Excel](../StructureDefinition-TDDUIMLContact.xlsx) 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "StructureDefinition",
+  "id" : "TDDUIMLContact",
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-type-characteristics",
+    "valueCode" : "can-be-target"
+  }],
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLContact",
+  "version" : "2.4.0",
+  "name" : "TDDUIMLContact",
+  "title" : "TDDUIMLContact",
+  "status" : "active",
+  "date" : "2026-12-10T14:09:42+00:00",
+  "publisher" : "ANS",
+  "contact" : [{
+    "name" : "ANS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://esante.gouv.fr"
+    }]
+  }],
+  "description" : "Un contact peut être un membre de la famille ou un proche de l’Usager. Il peut s’agir par exemple d’un aidant, de la personne de confiance de l’Usager… Cet objet provient du MOS, il a été profilé pour ce volet.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "fhirVersion" : "4.0.1",
+  "kind" : "logical",
+  "abstract" : false,
+  "type" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLContact",
+  "baseDefinition" : "https://interop.esante.gouv.fr/ig/mos/StructureDefinition/Contact",
+  "derivation" : "specialization",
+  "differential" : {
+    "element" : [{
+      "id" : "TDDUIMLContact",
+      "path" : "TDDUIMLContact",
+      "short" : "Un contact peut être un membre de la famille ou un proche de l’Usager. Il peut s’agir par exemple d’un aidant, de la personne de confiance de l’Usager…",
+      "definition" : "Un contact peut être un membre de la famille ou un proche de l’Usager. Il peut s’agir par exemple d’un aidant, de la personne de confiance de l’Usager…"
+    },
+    {
+      "id" : "TDDUIMLContact.description",
+      "path" : "TDDUIMLContact.description",
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLContact.personne",
+      "path" : "TDDUIMLContact.personne",
+      "short" : "Identité civile du contact",
+      "definition" : "Identité civile du contact",
+      "min" : 1,
+      "type" : [{
+        "code" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPersonnePhysique"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "TDDUIMLContact.role",
+      "path" : "TDDUIMLContact.role",
+      "short" : "Rôle de la personne point de contact auprès d'une autre personne. Exemple dans le cas d'un usager, ce rôle indique si le point de contact est la personne à prévenir en cas d'urgence, la personne de confiance, etc.",
+      "definition" : "Rôle de la personne point de contact auprès d'une autre personne. Exemple dans le cas d'un usager, ce rôle indique si le point de contact est la personne à prévenir en cas d'urgence, la personne de confiance, etc.",
+      "mustSupport" : true,
+      "binding" : {
+        "strength" : "preferred",
+        "valueSet" : "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j384-role-membre-famille-ms"
+      }
+    },
+    {
+      "id" : "TDDUIMLContact.relation",
+      "path" : "TDDUIMLContact.relation",
+      "mustSupport" : true,
+      "binding" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "purpose",
+            "valueCode" : "preferred"
+          },
+          {
+            "url" : "valueSet",
+            "valueCanonical" : "https://mos.esante.gouv.fr/NOS/JDV_J14-QualiteRepresentantLegal-CISIS/FHIR/JDV-J14-QualiteRepresentantLegal-CISIS?vs"
+          },
+          {
+            "url" : "documentation",
+            "valueMarkdown" : "JDV-J14-QualiteRepresentantLegal-CISIS : Qualité du représentant légal de l'usager"
+          }],
+          "url" : "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
+        },
+        {
+          "extension" : [{
+            "url" : "purpose",
+            "valueCode" : "preferred"
+          },
+          {
+            "url" : "valueSet",
+            "valueCanonical" : "https://mos.esante.gouv.fr/NOS/JDV_J11-RelationPatient-CISIS/FHIR/JDV-J11-RelationPatient-CISIS?vs"
+          },
+          {
+            "url" : "documentation",
+            "valueMarkdown" : "JDV-J11-RelationPatient-CISIS : Relation avec le patient"
+          }],
+          "url" : "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
+        }],
+        "strength" : "preferred",
+        "description" : "Voir les jeux de valeurs JDV-J14 et JDV-J11 associés à cet élément.",
+        "valueSet" : "https://interop.esante.gouv.fr/ig/mos/ValueSet/relation-vs"
+      }
+    },
+    {
+      "id" : "TDDUIMLContact.usager",
+      "path" : "TDDUIMLContact.usager",
+      "short" : "Lien vers la classe Usager",
+      "definition" : "Lien vers la classe Usager",
+      "min" : 1,
+      "max" : "1",
+      "type" : [{
+        "code" : "https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager"
+      }]
+    }]
+  }
+}
+
+```
