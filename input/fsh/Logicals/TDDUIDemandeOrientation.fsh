@@ -29,3 +29,6 @@ Description: "La demande de compensation est adressée à la CDAPH. Elle contien
 
 * decision 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDecision "Lien vers la classe Decision" "Lien vers la classe Decision"
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+
+* decision ^mustSupport = true
+* usager ^mustSupport = true

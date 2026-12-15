@@ -9,6 +9,7 @@ Description: "La période scolaire représente un temps de scolarisation pour l'
 * dateDebutPeriodeScolaire 0..1 date "Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle." "Date de début de la période de scolaire. La date de début peut être différente d'une année scolaire civile habituelle."
 * dateFinPeriodeScolaire 0..1 date "Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle." "Date de fin de la période scolaire. La date de fin peut être différente d'une année scolaire civile habituelle."
 * niveauScolaireReel 0..1 CodeableConcept "Situation scolaire réelle de l'usager. Jeu(x) de valeur(s) associé(s) : en cours de création NOS" "Situation scolaire réelle de l'usager."
+* niveauScolaireReel from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j411-niveau-scolaire-ms (preferred)
 * niveauScolaireSuivi 0..1 CodeableConcept "Situation scolaire suivie de l'usager." "Situation scolaire suivie de l'usager."
 * niveauScolaireSuivi from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j411-niveau-scolaire-ms (preferred)
 * typeEnseignementSpecialise 0..* CodeableConcept "Type enseignement spécialisé." "Type enseignement spécialisé."
@@ -33,3 +34,5 @@ Description: "La période scolaire représente un temps de scolarisation pour l'
 * ecole ^mustSupport = true
 
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+
+* usager ^mustSupport = true 

@@ -1,5 +1,5 @@
 Logical: TDDUIMLProfessionnel
-Parent: https://interop.esante.gouv.fr/ig/mos/StructureDefinition/EntiteJuridique
+Parent: https://interop.esante.gouv.fr/ig/mos/StructureDefinition/Professionnel 
 Id: TDDUIMLProfessionnel
 Title: "TDDUIMLProfessionnel"
 Characteristics: #can-be-target
@@ -24,6 +24,7 @@ Cet objet provient du MOS, il a été profilé pour ce volet.
 * modeExercice 0..1 Coding "Mode d'exercice du professionnel. Décrit selon quelle modalité est exercée l'activité du professionnel par rapport à son établissement de rattachement." "Mode d'exercice du professionnel. Décrit selon quelle modalité est exercée l'activité du professionnel par rapport à son établissement de rattachement."
 * modeExercice from https://mos.esante.gouv.fr/NOS/JDV_J117-ModeExercice-ENREG/FHIR/JDV-J117-ModeExercice-ENREG?vs (preferred)
 * etablissementDeRattachement 0..1 TDDUIMLEntiteJuridique "Structure juridique de rattachement du professionnel." "Structure juridique de rattachement du professionnel."
+* structureEnCharge 0..1 TDDUIMLEntiteJuridique "Structure en charge de l'évènement. Cette structure peut être différente de la structure de rattachement de l'usager. Une seule structure en charge est renseignée par événement. Le lien est créé entre la classe Professionnel et la classe StructureEnCharge si le participant en tant que personne physique est interne à la structure en charge de l'évènement. Dans le cas contraire ce lien n'est pas créé." "Structure en charge de l'évènement. Cette structure peut être différente de la structure de rattachement de l'usager. Une seule structure en charge est renseignée par événement. Le lien est créé entre la classe Professionnel et la classe StructureEnCharge si le participant en tant que personne physique est interne à la structure en charge de l'évènement. Dans le cas contraire ce lien n'est pas créé."
 
 * idNat_PS ^mustSupport = true 
 * civilite ^mustSupport = true 
@@ -33,15 +34,15 @@ Cet objet provient du MOS, il a été profilé pour ce volet.
 * role ^mustSupport = true 
 * modeExercice ^mustSupport = true 
 * etablissementDeRattachement ^mustSupport = true
-
-* transportProfessionnel 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLTransportProfessionnel "Lien vers la classe TransportProfessionnel" "Lien vers la classe TransportProfessionnel"
-* structureEnCharge 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStructureEnCharge "Lien vers la classe StructureEnCharge" "Lien vers la classe StructureEnCharge"
-* participant 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLParticipant "Lien vers la classe Participant" "Lien vers la classe Participant"
+* structureEnCharge ^mustSupport = true
 
 * structureEnCharge obeys lien-professionnel-structure-en-charge
+
+* participant 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLParticipant "Lien vers la classe Participant" "Lien vers la classe Participant"
+* participant ^mustSupport = true
 
 // Contraintes métier
 
 Invariant: lien-professionnel-structure-en-charge
-Description: "Le lien entre la classe Professionnel et la classe StructureEnCharge est créé si le participant en tant que personne physique est interne à la structure en charge de l'évènement. Dans le cas contraire ce lien n'est pas créé."
+Description: "L'élément structureEnCharge est créé si le participant en tant que personne physique est interne à la structure en charge de l'évènement. Dans le cas contraire il n'est pas créé."
 Severity: #error

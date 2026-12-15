@@ -25,9 +25,27 @@ Description: "Une personne physique est un individu titulaire de droits et d'obl
 * dateNaissance ^definition = "Date de naissance de la personne physique." 
 * dateNaissance ^short = "Date de naissance de la personne physique."
 
+* causeMortalite ^mustSupport = true
+* causeMortalite from http://data.esante.gouv.fr/atih/cim10
+* causeMortalite ^definition = "Une ou plusieurs causes ayant entraîné la mort de l’usager. Remarque : cardinalité à revoir. La cardinalité de cet élément est héritée du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."
+* causeMortalite ^short = "Une ou plusieurs causes ayant entraîné la mort de l’usager. Remarque : cardinalité à revoir. La cardinalité de cet élément est héritée du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."
+* causeMortalite ^comment = "Remarque : cardinalité à revoir. La cardinalité de cet élément est héritée du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."
+
+* communeDeces 0..1 Coding "Commune de décès de l’usager. Code officiel géographique (COG) de la commune." "Commune de décès de l’usager. Code officiel géographique (COG) de la commune."
+* communeDeces from https://mos.esante.gouv.fr/NOS/JDV_J120-CommuneHistorisee/FHIR/JDV-J120-CommuneHistorisee?vs (preferred)
+* communeDeces ^mustSupport = true 
+
+* departementDeces 0..1 Coding "Département de décès de l’usager. Code officiel géographique (COG) du département." "Département de décès de l’usager. Code officiel géographique (COG) du département."
+* departementDeces from https://mos.esante.gouv.fr/NOS/JDV_J258-Departement/FHIR/JDV-J258-Departement?vs (preferred)
+* departementDeces ^mustSupport = true
+
+* paysDeces 0..1 Coding "Pays de décès de l’usager. Nomenclature(s) associée(s) : Norme ISO 3166" "Pays de décès de l’usager. Nomenclature(s) associée(s) : Norme ISO 3166"
+* paysDeces ^mustSupport = true
+
 * adresse 0..1 TDDUIMLAdresse "Adresse géopostale du point de la personne physique." "Adresse géopostale du point de la personne physique."
 * telecommunication 0..* TDDUIMLTelecommunication "Adresse(s) de télécommunication de la personne physique (numéro de téléphone, adresse email, URL, etc.)." "Adresse(s) de télécommunication de la personne physique (numéro de téléphone, adresse email, URL, etc.)."
 * commentaire 0..1 string "Commentaire relatif à la personne physique." "Commentaire relatif à la personne physique."
+
 
 * identifiantPP ^mustSupport = true
 * nomFamille ^mustSupport = true
@@ -42,3 +60,4 @@ Description: "Une personne physique est un individu titulaire de droits et d'obl
 
 * contact 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLContact "Lien vers la classe Contact" "Lien vers la classe Contact"
 
+* contact ^mustSupport = true 

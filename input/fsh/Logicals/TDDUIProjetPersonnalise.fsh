@@ -10,18 +10,18 @@ Description: "Le projet personnalisé est un document co-construit par l'usager,
 * descriptionProjetPersonnalise 0..1 string "Description du projet personnalisé." "Description du projet personnalisé."
 * typeProjetPersonnalise 0..1 Coding "Type de projet personnalisé." "Type de projet personnalisé."
 * typeProjetPersonnalise from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j367-type-projet-personnalise-ms/$expand (preferred)
-* modaliteProjetPersonnalise 0..1 string "Modalité de communication ou de transmission du projet personnalisé à l'usager et/ou à son entourage." "Modalité de communication ou de transmission du projet personnalisé à l'usager et/ou à son entourage."
+* modaliteCommunicationProjetPersonnalise 0..1 string "Modalité de communication ou de transmission du projet personnalisé à l'usager et/ou à son entourage." "Modalité de communication ou de transmission du projet personnalisé à l'usager et/ou à son entourage."
 * accordUsagerProjetPersonnalise 0..* TDDUIMLAccord "Accord de l'usager et/ou de son entourage." "Accord de l'usager et/ou de son entourage."
 * accordStructureProjetPersonnalise 1..* TDDUIMLAccord "Accord de la structure." "Accord de la structure."
-* dateDebutMiseEnOeuvreProjetPersonnalise 0..1 date "Date de début de mise en œuvre du projet personnalisé." "Date de début du projet de vie."
-* dateFinMiseEnOeuvreProjetPersonnalise 0..1 date "Date de fin de mise en œuvre du projet personnalisé." "Date de fin du projet de vie."
+* dateDebutMiseEnOeuvreProjetPersonnalise 0..1 dateTime "Date de début de mise en œuvre du projet personnalisé." "Date de début du projet de vie."
+* dateFinMiseEnOeuvreProjetPersonnalise 0..1 dateTime "Date de fin de mise en œuvre du projet personnalisé." "Date de fin du projet de vie."
 * entrantProjetPersonnalise 0..* base64Binary "Entrant(s) du projet personnalisé." "Entrant(s) du projet personnalisé."
 
 * idProjetPersonnalise ^mustSupport = true
 * titreProjetPersonnalise ^mustSupport = true
 * descriptionProjetPersonnalise ^mustSupport = true
 * typeProjetPersonnalise ^mustSupport = true
-* modaliteProjetPersonnalise ^mustSupport = true
+* modaliteCommunicationProjetPersonnalise ^mustSupport = true
 * accordUsagerProjetPersonnalise ^mustSupport = true
 * accordStructureProjetPersonnalise ^mustSupport = true
 * dateDebutMiseEnOeuvreProjetPersonnalise ^mustSupport = true
@@ -38,6 +38,15 @@ Description: "Le projet personnalisé est un document co-construit par l'usager,
 * moyenRessource 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLMoyenRessource "Lien vers la classe MoyenRessource" "Lien vers la classe MoyenRessource"
 * statut 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
 
+* usager ^mustSupport = true
+* attente ^mustSupport = true
+* bilan ^mustSupport = true
+* prestationProjetPersonnalise ^mustSupport = true
+* action  ^mustSupport = true
+* objectif ^mustSupport = true
+* besoin ^mustSupport = true
+* moyenRessource ^mustSupport = true
+* statut ^mustSupport = true
 
 
 

@@ -15,3 +15,4 @@ Description: "Ligne de prescription rattachée à une prescription. Ce modèle e
 * medicament ^mustSupport = true
 * dateDebutPrescription ^mustSupport = true
 * dateFinPrescription ^mustSupport = true
+* prescription ^mustSupport = true

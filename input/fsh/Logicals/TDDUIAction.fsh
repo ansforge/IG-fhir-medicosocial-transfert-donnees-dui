@@ -32,3 +32,10 @@ Identifiant technique de l'action obtenu par la concaténation du type d'identif
 * evaluation 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation "Lien vers la classe Evaluation" "Lien vers la classe Evaluation"
 * prestationProjetPersonnalise 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPrestationProjetPersonnalise "Lien vers la classe PrestationProjetPersonnalise" "Lien vers la classe PrestationProjetPersonnalise"
 * statut 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
+
+* projetPersonnalise ^mustSupport = true
+* objectif ^mustSupport = true
+* moyenRessource ^mustSupport = true
+* evaluation ^mustSupport = true
+* prestationProjetPersonnalise ^mustSupport = true
+* statut ^mustSupport = true

@@ -17,7 +17,7 @@ Description: "Un contact peut être un membre de la famille ou un proche de l’
 
 * relation ^mustSupport = true
 * relation ^binding.strength = #preferred
-* relation ^binding.description = "Voir les jeux de valeurs JDV-J14 et JDV-J11 associés à cet élément."
+* relation ^binding.description = "Jeux de valeurs communs aux 3 cas d'usages."
 
 * relation ^binding.extension[0].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
 * relation ^binding.extension[0].extension[0].url = "purpose"
@@ -41,4 +41,11 @@ Description: "Un contact peut être un membre de la famille ou un proche de l’
 * personne ^short = "Identité civile du contact"
 * personne ^mustSupport = true
 
+* adresse only TDDUIMLAdresse
+* adresse ^mustSupport = true
+
+* telecommunication only TDDUIMLTelecommunication
+* telecommunication ^mustSupport = true
+
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+* usager ^mustSupport = true

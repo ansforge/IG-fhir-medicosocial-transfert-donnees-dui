@@ -18,5 +18,8 @@ Description: "Adresse de télécommunication à laquelle l’usager peut être c
 
 * utilisation from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j393-utilisation-canal-communication-ms (preferred)
 * utilisation ^mustSupport = true
+* utilisation ^definition = "Précise l'utilisation du canal de communication. Remarque : type à revoir. Le type de cet élément est hérité du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."
+* utilisation ^comment = "Remarque : type à revoir. Le type de cet élément est hérité du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."
 
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+* usager ^mustSupport = true

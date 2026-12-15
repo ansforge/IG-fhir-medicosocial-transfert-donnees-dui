@@ -12,3 +12,4 @@ Description: "Préparation du bilan du projet personnalisé."
 * auteur[x] ^mustSupport = true
 
 * bilan 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLBilan "Lien vers la classe Bilan" "Lien vers la classe Bilan"
+* bilan ^mustSupport = true

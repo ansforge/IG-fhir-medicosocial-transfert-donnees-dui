@@ -11,7 +11,7 @@ Description: "La prestation désigne ce qui doit être accompli ou fourni à l'u
 * typePrestation 0..* Coding "Type de la prestation." "Type de la prestation."
 
 * typePrestation ^binding.strength = #preferred
-* typePrestation ^binding.description = "Voir les jeux de valeurs JDV-J284 et JDV-J283 associés à cet élément."
+* typePrestation ^binding.description = "Jeux de valeurs cas d'usage SERAFIN"
 
 * typePrestation ^binding.extension[0].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
 * typePrestation ^binding.extension[0].extension[0].url = "purpose"
@@ -19,15 +19,15 @@ Description: "La prestation désigne ce qui doit être accompli ou fourni à l'u
 * typePrestation ^binding.extension[0].extension[1].url = "valueSet"
 * typePrestation ^binding.extension[0].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J284-PrestationsDirects_SERAFIN/FHIR/JDV-J284-PrestationsDirects-SERAFIN?vs"
 * typePrestation ^binding.extension[0].extension[2].url = "documentation"
-* typePrestation ^binding.extension[0].extension[2].valueMarkdown = "JDV j284-prestations-directs-serafin"
+* typePrestation ^binding.extension[0].extension[2].valueMarkdown = "Cas d'usage SERAFIN"
 
-* typePrestation ^binding.extension[0].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
-* typePrestation ^binding.extension[0].extension[0].url = "purpose"
-* typePrestation ^binding.extension[0].extension[0].valueCode = #preferred
-* typePrestation ^binding.extension[0].extension[1].url = "valueSet"
-* typePrestation ^binding.extension[0].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J283-PrestationsIndirects_SERAFIN/FHIR/JDV-J283-PrestationsIndirects-SERAFIN?vs"
-* typePrestation ^binding.extension[0].extension[2].url = "documentation"
-* typePrestation ^binding.extension[0].extension[2].valueMarkdown = "JDV j283-prestations-indirects-serafin"
+* typePrestation ^binding.extension[1].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
+* typePrestation ^binding.extension[1].extension[0].url = "purpose"
+* typePrestation ^binding.extension[1].extension[0].valueCode = #preferred
+* typePrestation ^binding.extension[1].extension[1].url = "valueSet"
+* typePrestation ^binding.extension[1].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J283-PrestationsIndirects_SERAFIN/FHIR/JDV-J283-PrestationsIndirects-SERAFIN?vs"
+* typePrestation ^binding.extension[1].extension[2].url = "documentation"
+* typePrestation ^binding.extension[1].extension[2].valueMarkdown = "Cas d'usage SERAFIN"
 
 * dateDebutPrestation 0..1 dateTime "Date de début de la prestation." "Date de début de la prestation."
 * dateFinPrestation 0..1 dateTime "Date de fin de la prestation." "Date de fin de la prestation."
@@ -46,4 +46,10 @@ Description: "La prestation désigne ce qui doit être accompli ou fourni à l'u
 * action 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLAction "Lien vers la classe Action" "Lien vers la classe Action"
 * evaluation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation "Lien vers la classe Evaluation" "Lien vers la classe Evaluation"
 * statut 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
+
+* projetPersonnalise ^mustSupport = true
+* action ^mustSupport = true
+* evaluation ^mustSupport = true
+* statut ^mustSupport = true
+
 

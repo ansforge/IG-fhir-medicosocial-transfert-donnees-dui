@@ -7,12 +7,12 @@ Description: "Sujet de santé identifié chez un usager. Ce modèle est inspiré
 
 * dateDebutSujetSante 1..1 dateTime "Date de début de présence du sujet de santé chez l'usager." "Date de début de présence du sujet de santé chez l'usager."
 * dateFinSujetSante 1..1 dateTime "Date de fin de présence du sujet de santé chez l'usager." "Date de fin de présence du sujet de santé chez l'usager."
-* sujetSante 1..1 Coding "Sujet de santé identifié. Travaux sur le(s) jeu(x) de valeurs en cours." "Sujet de santé identifié. Travaux sur le(s) jeu(x) de valeurs en cours." 
+* sujetSante 1..1 Coding "Sujet de santé identifié. Jeu(x) de valeur(s) associé(s) : en cours de construction." "Sujet de santé identifié. Jeu(x) de valeur(s) associé(s) : en cours de construction." 
 
 * dateDebutSujetSante ^mustSupport = true
 * dateFinSujetSante ^mustSupport = true
 * sujetSante ^mustSupport = true
 
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
-
+* usager ^mustSupport = true
 

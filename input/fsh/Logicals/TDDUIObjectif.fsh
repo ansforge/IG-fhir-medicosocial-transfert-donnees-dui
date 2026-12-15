@@ -32,3 +32,10 @@ Description: "L'objectif correspond au résultat à atteindre dans le cadre du p
 * besoin  0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLBesoin "Lien vers la classe Besoin" "Lien vers la classe Besoin"
 * evaluation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation "Lien vers la classe Evaluation" "Lien vers la classe Evaluation"
 * statut 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
+
+
+* projetPersonnalise  ^mustSupport = true
+* action ^mustSupport = true
+* besoin ^mustSupport = true
+* evaluation ^mustSupport = true
+* statut ^mustSupport = true

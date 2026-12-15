@@ -16,3 +16,6 @@ Description: "Adresse de courrier de l’usager."
 
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
 * adresse 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLAdresse "Lien vers la classe Adresse" "Lien vers la classe Adresse"
+
+* usager ^mustSupport = true
+* adresse ^mustSupport = true

@@ -15,4 +15,5 @@ Description: "Cette classe regroupe les items pouvant caractériser le transport
 * asepsieRigoureuse ^mustSupport = true
 * natureTransport ^mustSupport = true
 
-//* Evenement 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIEvenement "Lien vers la classe Evenement" "Lien vers la classe Evenement" 
+* evenement 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvenement "Lien vers la classe Evenement" "Lien vers la classe Evenement" 
+* evenement ^mustSupport = true

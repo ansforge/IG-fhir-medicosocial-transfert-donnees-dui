@@ -9,7 +9,7 @@ Description: "La classe Repas indique si l'usager bénéficie ou non des repas."
 * dateRepas 1..1 dateTime "Date et heure du repas." "Date et heure du repas."
 * typeRepas 1..1 Coding "Type de repas." "Type de repas."
 * typeRepas from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j407-type-repas-ms/$expand (preferred)
-* usagerPresent 1..1 boolean "Présence de l'usager au repas. 1 = l'usager a pris son repas 0 = l'usager n'a pas pris son repas" "Présence de l'usager au repas. 1 = l'usager a pris son repas 0 = l'usager n'a pas pris son repas"
+* usagerPresent 1..1 boolean "Présence de l'usager au repas. true = l'usager a pris son repas false = l'usager n'a pas pris son repas" "Présence de l'usager au repas. true = l'usager a pris son repas false = l'usager n'a pas pris son repas"
 
 * idRepas ^mustSupport = true
 * dateRepas ^mustSupport = true
@@ -17,3 +17,4 @@ Description: "La classe Repas indique si l'usager bénéficie ou non des repas."
 * usagerPresent ^mustSupport = true
 
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+* usager ^mustSupport = true

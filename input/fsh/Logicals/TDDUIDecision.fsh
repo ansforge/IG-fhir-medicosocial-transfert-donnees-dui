@@ -1,9 +1,9 @@
 Logical: TDDUIMLDecision
 Id: TDDUIMLDecision
 Title: "TDDUIMLDecision"
-Description: "La décision est une réponse à une demande de compensation l'usager ou de son représentant légal. C'est un acte par lequel la CDAPH prononce l’orientation de la personne en situation de handicap vers une catégorie ou un établissement ou un service nommément désigné. La décision d’orientation permet à la personne en situation de handicap de faire valoir ses droits auprès de l’établissement ou du service concerné"
-* . ^short = "La décision est une réponse à une demande de compensation l'usager ou de son représentant légal. C'est un acte par lequel la CDAPH prononce l’orientation de la personne en situation de handicap vers une catégorie ou un établissement ou un service nommément désigné. La décision d’orientation permet à la personne en situation de handicap de faire valoir ses droits auprès de l’établissement ou du service concerné"
-* . ^definition = "La décision est une réponse à une demande de compensation l'usager ou de son représentant légal. C'est un acte par lequel la CDAPH prononce l’orientation de la personne en situation de handicap vers une catégorie ou un établissement ou un service nommément désigné. La décision d’orientation permet à la personne en situation de handicap de faire valoir ses droits auprès de l’établissement ou du service concerné"
+Description: "La décision est une réponse à une demande de compensation l'usager ou de son représentant légal. C'est un acte par lequel la CDAPH prononce l’orientation de la personne en situation de handicap vers une catégorie ou un établissement ou un service nommément désigné. La décision d’orientation permet à la personne en situation de handicap de faire valoir ses droits auprès de l’établissement ou du service concerné."
+* . ^short = "La décision est une réponse à une demande de compensation l'usager ou de son représentant légal. C'est un acte par lequel la CDAPH prononce l’orientation de la personne en situation de handicap vers une catégorie ou un établissement ou un service nommément désigné. La décision d’orientation permet à la personne en situation de handicap de faire valoir ses droits auprès de l’établissement ou du service concerné."
+* . ^definition = "La décision est une réponse à une demande de compensation l'usager ou de son représentant légal. C'est un acte par lequel la CDAPH prononce l’orientation de la personne en situation de handicap vers une catégorie ou un établissement ou un service nommément désigné. La décision d’orientation permet à la personne en situation de handicap de faire valoir ses droits auprès de l’établissement ou du service concerné."
 
 * idDecision 1..1 Identifier "Cet identifiant est obtenu par la concaténation de l'identifiant local de la décision attribué par la MDPH à l’origine de la création du suivi de la décision (idDecisionMDPHInitial) et du numéro cette MDPH (idMDPHInitial) : idDecisionMDPHInitial/idMDPHInitial" "Cet identifiant est obtenu par la concaténation de l'identifiant local de la décision attribué par la MDPH à l’origine de la création du suivi de la décision (idDecisionMDPHInitial) et du numéro cette MDPH (idMDPHInitial) : idDecisionMDPHInitial/idMDPHInitial"
 * numeroEnregistrement 0..1 Identifier "Numéro d’enregistrement au conseil général si différent du numéro d’identification MDPH." "Numéro d’enregistrement au conseil général si différent du numéro d’identification MDPH."
@@ -19,10 +19,12 @@ Description: "La décision est une réponse à une demande de compensation l'usa
 * commentaire 0..1 string "Commentaire relatif à la décision." "Commentaire relatif à la décision."
 
 * idDecision ^mustSupport = true
+* numeroEnregistrement ^mustSupport = true
 * typeDecision ^mustSupport = true
 * dateDecision ^mustSupport = true  
 * dateEffetCloture ^mustSupport = true
 * idDecisionMAJ ^mustSupport = true
+* idNat_Decision ^mustSupport = true 
 * motivation ^mustSupport = true
 * motivationLocale ^mustSupport = true
 * commentaire ^mustSupport = true
@@ -34,6 +36,10 @@ Description: "La décision est une réponse à une demande de compensation l'usa
 * droitPrestation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDroitPrestation "Lien vers la classe DroitPrestation" "Lien vers la classe DroitPrestation"
 * demandeOrientation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDemandeOrientation "Lien vers la classe DemandeOrientation" "Lien vers la classe DemandeOrientation"
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+
+* droitPrestation ^mustSupport = true
+* demandeOrientation ^mustSupport = true
+* usager ^mustSupport = true
 
 // Contraintes métier
 

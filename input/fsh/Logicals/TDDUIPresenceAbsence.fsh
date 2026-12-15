@@ -12,9 +12,9 @@ Description: "La classe PresenceAbsence indique si l'usager est présent ou abse
 * dateFinPresenceAbsence 1..1 dateTime "Date et heure de fin de la présence/absence de l'usager." "Date et heure de fin de la présence/absence de l'usager."
 * motifAbsence 0..1 Coding "Motif pour lequel l'usager n'est pas présent." "Motif pour lequel l'usager n'est pas présent."
 * motifAbsence from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j406-motif-absence-ms/$expand (preferred)
-* absencePrevue 0..1 boolean "Absence prévue. 1 = L'absence de l'usager est prévue 0 = L'absence de l'usager n'était pas prévue" "Absence prévue. 
-1 = L'absence de l'usager est prévue 
-0 = L'absence de l'usager n'était pas prévue"
+* absencePrevue 0..1 boolean "Absence prévue. true = L'absence de l'usager est prévue false = L'absence de l'usager n'était pas prévue" "Absence prévue. 
+true = L'absence de l'usager est prévue 
+false = L'absence de l'usager n'était pas prévue"
 
 * idPresenceAbsenceUsager ^mustSupport = true
 * typePresenceAbsence ^mustSupport = true
@@ -26,6 +26,8 @@ Description: "La classe PresenceAbsence indique si l'usager est présent ou abse
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
 * statut 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
 
+* usager ^mustSupport = true
+* statut ^mustSupport = true
 
 // Contraintes métiers
 

@@ -17,3 +17,4 @@ Description: "Permis de conduire de l’usager."
 * dateValidite ^mustSupport = true
 
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+* usager ^mustSupport = true 

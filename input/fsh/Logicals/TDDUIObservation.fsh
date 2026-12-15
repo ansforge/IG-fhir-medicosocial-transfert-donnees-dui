@@ -1,7 +1,7 @@
-Logical: TDDUIMLMesure
+Logical: TDDUIMLObservation
 Parent : https://interop.esante.gouv.fr/ig/mos/StructureDefinition/Observation
-Id: TDDUIMLMesure
-Title: "TDDUIMLMesure"
+Id: TDDUIMLObservation
+Title: "TDDUIMLObservation"
 Description: "Résultat d’une mesure médicale (résultat d'examen de laboratoire, signe vital…). Cet objet provient du MOS, il a été profilé pour ce volet."
 * . ^short = "Résultat d’une mesure médicale (résultat d'examen de laboratoire, signe vital…)."
 * . ^definition = "Résultat d’une mesure médicale (résultat d'examen de laboratoire, signe vital…)."
@@ -12,21 +12,27 @@ Description: "Résultat d’une mesure médicale (résultat d'examen de laborato
 * datePertinence ^definition = "Date de la prise de la mesure."
 
 * categorie ^mustSupport = true
-* categorie ^short = "Catégorie de la mesure. Utilisation des codes HL7 laboratory et vital-signs"
-* categorie ^definition = "Catégorie de la mesure. Utilisation des codes HL7 laboratory et vital-signs"
+* categorie ^short = "Catégorie de la mesure."
+* categorie ^definition = "Catégorie de la mesure."
+* categorie from http://www.hl7.org/fhir/valueset-observation-category.html
 
-* categorie obeys categorieMesure
+* categorie obeys categorie
 
+* Professionnel only TDDUIMLProfessionnel
 * Professionnel ^mustSupport = true
 * Professionnel ^short = "Professionnel ayant réalisé la mesure."
 * Professionnel ^definition = "Professionnel ayant réalisé la mesure."
 
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
-* resultatMesure 1..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLResultatMesure "Lien vers la classe ResultatMesure" "Lien vers la classe ResultatMesure"
+* PersonnePriseCharge only TDDUIMLUsager
+
+* resultatObservation 1..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLResultatObservation "Lien vers la classe ResultatObservation" "Lien vers la classe ResultatObservation"
+
+* PersonnePriseCharge ^mustSupport = true 
+* resultatObservation ^mustSupport = true
 
 // Contraintes métier
 
-Invariant: categorieMesure
-Description: "Utilisation des codes HL7 laboratory et vital-signs"
+Invariant: categorie
+Description: "Seuls les codes laboratory et vital-signs sont autorisés."
 Severity: #error
 

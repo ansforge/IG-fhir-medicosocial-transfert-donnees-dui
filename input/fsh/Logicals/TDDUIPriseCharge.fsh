@@ -12,3 +12,6 @@ Description: "Description des modalités d'accueil."
 
 * quantification 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLQuantification "Lien vers la classe Quantification" "Lien vers la classe Quantification"
 * detailPrestation 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDetailPrestation "Lien vers la classe DetailPrestation" "Lien vers la classe DetailPrestation"
+
+* quantification ^mustSupport = true
+* detailPrestation ^mustSupport = true

@@ -22,3 +22,6 @@ Description: "Chaque usager a des attentes et des besoins singuliers, que le pro
 
 * projetPersonnalise 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise" "Lien vers la classe ProjetPersonnalise"
 * objectif 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLObjectif "Lien vers la classe Objectif" "Lien vers la classe Objectif"
+
+* projetPersonnalise ^mustSupport = true
+* objectif ^mustSupport = true

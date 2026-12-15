@@ -27,4 +27,7 @@ Description: "Un bilan est une évaluation du projet personnalisé qui est réal
 * pieceJointeBilan ^mustSupport = true
 
 * projetPersonnalise 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise" "Lien vers la classe ProjetPersonnalise"
-* synthesePreparationBilan 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+* synthesePreparationBilan 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLSynthesePreparationBilan "Lien vers la classe SynthesePreparationBilan" "Lien vers la classe SynthesePreparationBilan"
+
+* projetPersonnalise ^mustSupport = true
+* synthesePreparationBilan ^mustSupport = true

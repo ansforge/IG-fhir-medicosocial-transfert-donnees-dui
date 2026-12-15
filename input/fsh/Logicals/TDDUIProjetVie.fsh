@@ -20,3 +20,5 @@ Description: "Le projet de vie est l’expression de la projection dans l’aven
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
 * statut 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
 
+* usager ^mustSupport = true
+* statut ^mustSupport = true
