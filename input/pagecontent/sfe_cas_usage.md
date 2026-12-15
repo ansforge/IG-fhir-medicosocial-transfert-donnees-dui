@@ -202,6 +202,8 @@ L'usager peut accéder à son propre DUI, la loi n° 2002-2 du 2 janvier 2002 ga
 
 ##### Évaluation de la dépendance
 
+Le TDDUI permet de transmettre l’ensemble des évaluations réalisées auprès de la personne, qu’elles soient adossées à une réglementation ou non. Les deux outils présentés ci-dessous, AGGIR et PATHOS ne représentent qu’une partie des évaluations concernées.
+
 La dépendance, ou perte d’autonomie, désigne la situation d’une personne qui, du fait de son état physique ou mental, a besoin d'accompagnement  pour accomplir les actes essentiels de la vie quotidienne.
 
 * AGGIR et GIR : AGGIR (Autonomie Gérontologique Groupes Iso-Ressources) est la grille nationale d’évaluation de la perte d’autonomie des personnes âgées. À partir de variables observant ce que la personne accomplit seule (cohérence, orientation, toilette, habillage, alimentation, élimination, transferts, déplacements…), elle classe la personne dans un groupe iso-ressources (GIR). Il existe six GIR, de GIR 1 (perte d’autonomie la plus forte) à GIR 6 (autonomie conservée pour les actes essentiels de la vie courante). La grille est fixée par le CASF (articles L. 232-2 et R. 232-3, annexe 2-1). Dans l’EHPAD, l’évaluation est conduite sous la responsabilité du médecin coordonnateur.
