@@ -119,7 +119,7 @@ false = refus de l'usager"""
 * vaccination ^mustSupport = true 
 
 * typeEvenement obeys typeEvenement-SSIAD-1 and typeEvenement-AUTRE-1 and typeEvenement-RAMA-1 and typeEvenement-RAMA-2
-* detailTypeRessourceUtilisee obeys detailTypeRessourceUtilisee and detailTypeRessourceUtilisee-jdv-materiel
+* detailTypeRessourceUtilisee obeys detailTypeRessourceUtilisee-jdv-immobilier and detailTypeRessourceUtilisee-jdv-materiel
 
 // Contraintes métier
 
