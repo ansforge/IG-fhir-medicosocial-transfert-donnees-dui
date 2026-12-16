@@ -6,18 +6,16 @@ Description: "Résultat de l'évaluation globale d'un usager."
 * . ^definition = "Résultat de l'évaluation globale d'un usager."
 
 * idEvaluation 1..1 Identifier "Identifiant technique de l’évaluation obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères 'EVAL' et du numéro de l’évaluation dans le DUI (numEvaluation) : idEvaluation = 3+FINESS/identifiantLocalUsagerESSMS-EVAL-numEvaluation" "Identifiant technique de l’évaluation obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères 'EVAL' et du numéro de l’évaluation dans le DUI (numEvaluation) : idEvaluation = 3+FINESS/identifiantLocalUsagerESSMS-EVAL-numEvaluation" 
-* typeEvaluation 1..1 Coding "Type de l’évaluation. Lorsque le type d'évaluation est \"Autre type d'évaluation\" la grille d'évaluation est véhiculée en pièce jointe de l'évaluation, sous la forme d'une grille non structurée (en pdf) ne faisant pas partie des évaluations nationales ou internationales connues." "Type de l’évaluation. Jeu(x) de valeur(s) associé(s) : JDV_TypeEvaluation_CISIS avec l'OID 1.2.250.1.213.1.1.5.802 publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs). Lorsque le type d'évaluation est \"Autre type d'évaluation\" la grille d'évaluation est véhiculée en pièce jointe de l'évaluation, sous la forme d'une grille non structurée (en pdf) ne faisant pas partie des évaluations nationales ou internationales connues."
+* typeEvaluation 1..1 Coding "Type de l’évaluation. Lorsque le type d'évaluation est \"Autre type d'évaluation\" la grille d'évaluation est véhiculée en pièce jointe de l'évaluation, sous la forme d'une grille non structurée (en pdf) ne faisant pas partie des évaluations nationales ou internationales connues." "Type de l’évaluation. Lorsque le type d'évaluation est \"Autre type d'évaluation\" la grille d'évaluation est véhiculée en pièce jointe de l'évaluation, sous la forme d'une grille non structurée (en pdf) ne faisant pas partie des évaluations nationales ou internationales connues."
+* typeEvaluation from  https://smt.esante.gouv.fr/fhir/ValueSet/jdv-type-evaluation-cisis (preferred)
 * dateEvaluation 0..1 dateTime "Date et heure de l’évaluation." "Date et heure de l’évaluation."
-* resultatEvaluation[x] 0..1 boolean or integer or Coding or string "Le type du résultat est dépendant du type d'évaluation. Résultat global de l’évaluation. Le resultat est à renseigner uniquement lorsqu'il s'agit d'une Evaluation AGGIR PH SSIAD ou Evaluation AGGIR PA SSIAD" """
-Le type du résultat est dépendant du type d'évaluation. 
-Résultat global de l’évaluation. 
-Le resultat est à renseigner uniquement lorsqu'il s'agit d'une Evaluation AGGIR PH SSIAD ou Evaluation AGGIR PA SSIAD
-
-- Evaluation AGGIR PH SSIAD : JDV_GIR_CISIS avec l'OID 1.2.250.1.213.1.1.5.53 publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs)
-- Evaluation AGGIR PA SSIAD : JDV_GIR_CISIS avec l'OID 1.2.250.1.213.1.1.5.53 publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs)
-
-"""
+* resultatEvaluation[x] 0..1 boolean or integer or Coding or string "Le type du résultat est dépendant du type d'évaluation. Résultat global de l’évaluation." "Le type du résultat est dépendant du type d'évaluation. Résultat global de l’évaluation."
+* resultatEvaluation[x] from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-gir-cisis (preferred)
 * modaliteEvaluation 0..1 string "Mode d'évaluation." "Mode d'évaluation."
+* autoEvaluation 0..1 boolean "Indique si l'évaluation est une auto-évaluation. true = L'évaluation est une auto-évaluation false = L'évaluation n'est pas une auto-évaluation" """Indique si l'évaluation est une auto-évaluation.
+true = L'évaluation est une auto-évaluation
+false = L'évaluation n'est pas une auto-évaluation
+"""
 * commentaireEvaluation 0..1 string "Commentaire libre sur l’évaluation." "Commentaire libre sur l’évaluation."
 * pieceJointeEvaluation 0..* base64Binary "Pièces jointes relatives à l’évaluation." "Pièces jointes relatives à l’évaluation."
 
@@ -43,10 +41,18 @@ Le resultat est à renseigner uniquement lorsqu'il s'agit d'une Evaluation AGGIR
 * responsableEvaluation obeys acteurEvaluation
 * evaluateur[x] obeys acteurEvaluation
 
+* resultatEvaluation[x] obeys resultatEvaluation
+
 * usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
 * detailEvaluation 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDetailEvaluation "Lien vers la classe DetailEvaluation" "Lien vers la classe DetailEvaluation"
 * statut 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
 * evenement 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvenement "Lien vers la classe Evenement" "Lien vers la classe Evenement"
+
+* usager ^mustSupport = true 
+* detailEvaluation ^mustSupport = true 
+* statut ^mustSupport = true
+* evenement ^mustSupport = true
+
 
 // Contraintes métiers
 
@@ -59,5 +65,13 @@ Description: "Dans le cas d'une auto évaluation, l'auteur étant l'usager cet �
 Severity: #error
 
 Invariant: acteurEvaluation
-Description: "Hormis le cas de l'auto évaluation, au moins un des 3 éléments (Evaluateur, Responsable, Auteur) doit être renseigné."
+Description: "Hormis dans le cas de l'auto évaluation, au moins un des 3 éléments (Evaluateur, Responsable, Auteur) doit être renseigné."
+Severity: #error
+
+Invariant: resultatEvaluation
+Description: "Le résultat est à renseigner uniquement lorsque l'élément typeEvaluation prend la valeur Evaluation AGGIR PH SSIAD ou Evaluation AGGIR PA SSIAD."
+Severity: #error
+
+Invariant: autoEvaluation
+Description: "Dans le cas d'une auto évaluation, le responsable étant l'usager cet élément n'est pas requis."
 Severity: #error

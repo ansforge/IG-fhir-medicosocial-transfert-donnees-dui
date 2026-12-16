@@ -11,32 +11,91 @@ Informations relatives au détail de l'évaluation de la personne prise en charg
 Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\" (premier niveau), un niveau additionnel de détail de l'évaluation de ce champ.
 """
 
-* champsEvalue 1..1 Coding "Critère d'évaluation de la grille." """
-Critère d'évaluation de la grille.
-Jeu(x) de valeur(s) associé(s) : un jeu de valeur par type d'évaluation
-- Evaluation AGGIR PH SSIAD : JDV_EvaluationAGGIRPH_CISIS avec l'OID 1.2.250.1.213.1.1.5.805 publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs)
-- Evaluation AGGIR PA SSIAD : JDV_EvaluationAGGIRPA_CISIS avec l'OID 1.2.250.1.213.1.1.5.806 publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs)
-- Evaluation de la situation SSIAD : JDV_EvaluationSSIAD_CISIS avec l'OID 1.2.250.1.213.1.1.5.804 publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs)
-- Evaluation Serafin : Jeu de valeur issue de la terminologie Serafin correspondant à la famille 1-Besoin. Jeu(x) de valeur(s) associé(s) : [JDV-J285-Besoins_SERAFIN](https://mos.esante.gouv.fr/NOS/JDV_J285-Besoins_SERAFIN/FHIR/JDV-J285-Besoins-SERAFIN)
+* champsEvalue 1..1 Coding "Critère d'évaluation de la grille." "Critère d'évaluation de la grille." 
+* champsEvalue ^binding.strength = #preferred
+* champsEvalue ^binding.description = "Jeu(x) de valeur(s) associé(s) : un jeu de valeur par type d'évaluation."
 
-""" 
-* resultatChampsEvalue[x] 1..1 boolean or integer or Coding or string "Résultat du champs évalué dont le type est défini selon la grille d'évaluation." """
-Résultat du champs évalué dont le type est défini selon la grille d'évaluation.
-- Evaluation AGGIR PH PA SSIAD : Le résultat du champ évalué peut véhiculer un code intermédiaire : JDV_ResultatEvaluation_CISIS avec l'OID 1.2.250.1.213.1.1.5.816 publié sur [annexe-vocabulaire-et-jeux-de-valeurs](https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs).
+* champsEvalue ^binding.extension[0].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
+* champsEvalue ^binding.extension[0].extension[0].url = "purpose"
+* champsEvalue ^binding.extension[0].extension[0].valueCode = #preferred
+* champsEvalue ^binding.extension[0].extension[1].url = "valueSet"
+* champsEvalue ^binding.extension[0].extension[1].valueCanonical = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-evaluation-aggir-ph-cisis"
+* champsEvalue ^binding.extension[0].extension[2].url = "documentation"
+* champsEvalue ^binding.extension[0].extension[2].valueMarkdown = "Jeu de valeurs pour l'évaluation AGGIR PH SSIAD"
 
-Pour les évaluations AGGIR PH PA SSIAD, chaque champ évalué doit être détaillé selon 4 critères dans un deuxième niveau de détail.
+* champsEvalue ^binding.extension[1].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
+* champsEvalue ^binding.extension[1].extension[0].url = "purpose"
+* champsEvalue ^binding.extension[1].extension[0].valueCode = #preferred
+* champsEvalue ^binding.extension[1].extension[1].url = "valueSet"
+* champsEvalue ^binding.extension[1].extension[1].valueCanonical = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-evaluation-aggir-pa-cisis"
+* champsEvalue ^binding.extension[1].extension[2].url = "documentation"
+* champsEvalue ^binding.extension[1].extension[2].valueMarkdown = "Jeu de valeurs pour l'évaluation AGGIR PA SSIAD."
 
-- Evaluation de la situation SSIAD : Indicateur.
-- Evaluation Serafin : Numérique. 
-"""
+* champsEvalue ^binding.extension[2].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
+* champsEvalue ^binding.extension[2].extension[0].url = "purpose"
+* champsEvalue ^binding.extension[2].extension[0].valueCode = #preferred
+* champsEvalue ^binding.extension[2].extension[1].url = "valueSet"
+* champsEvalue ^binding.extension[2].extension[1].valueCanonical = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-evaluation-ssiad-cisis"
+* champsEvalue ^binding.extension[2].extension[2].url = "documentation"
+* champsEvalue ^binding.extension[2].extension[2].valueMarkdown = "Jeu de valeurs pour l'évaluation de la situation SSIAD."
+
+* champsEvalue ^binding.extension[2].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
+* champsEvalue ^binding.extension[2].extension[0].url = "purpose"
+* champsEvalue ^binding.extension[2].extension[0].valueCode = #preferred
+* champsEvalue ^binding.extension[2].extension[1].url = "valueSet"
+* champsEvalue ^binding.extension[2].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J285-Besoins_SERAFIN/FHIR/JDV-J285-Besoins-SERAFIN"
+* champsEvalue ^binding.extension[2].extension[2].url = "documentation"
+* champsEvalue ^binding.extension[2].extension[2].valueMarkdown = "Jeu de valeurs pour l'évaluation Serafin."
+
+* resultatChampsEvalue[x] 1..1 boolean or integer or Coding or string "Résultat du champs évalué dont le type est défini selon la grille d'évaluation." "Résultat du champs évalué dont le type est défini selon la grille d'évaluation."
+* resultatChampsEvalue[x] from https://smt.esante.gouv.fr/fhir/ValueSet/1.2.250.1.213.1.1.5.816 (preferred)
+* resultatChampsEvalue[x] ^binding.description = "Applicable uniquement aux évaluations AGGIR PH/PA SSIAD (code intermédiaire)."
 
 * commentaire 0..1 string "Commentaire libre à l'évaluation du champ évalué." "Commentaire libre à l'évaluation du champ évalué."
 
-* deuxiemeNiveauDetail 0..* TDDUIMLDetailEvaluation "Deuxième niveau de détail de l'évaluation du champ évalué. Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\" (premier niveau), un niveau additionnel de détail de l'évaluation de ce champ." "Deuxième niveau de détail de l'évaluation du champ évalué. Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\" (premier niveau), un niveau additionnel de détail de l'évaluation de ce champ."
+* niveauDetailSupplementaire 0..* TDDUIMLDetailEvaluation "Niveau de détail supplémentaire de l'évaluation du champ évalué. Actuellement, la majorité des cas s'arrêtent au deuxième niveau de détail de l'évaluation du champ évalué. Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\" (premier niveau), un niveau additionnel de détail de l'évaluation de ce champ." "Niveau de détail supplémentaire de l'évaluation du champ évalué. Actuellement, la majorité des cas s'arrêtent au deuxième niveau de détail de l'évaluation du champ évalué. Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\" (premier niveau), un niveau additionnel de détail de l'évaluation de ce champ."
 
 * champsEvalue ^mustSupport = true
 * resultatChampsEvalue[x] ^mustSupport = true
 * commentaire ^mustSupport = true
-* deuxiemeNiveauDetail ^mustSupport = true
+* niveauDetailSupplementaire ^mustSupport = true
 
-* evaluation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation "Lien vers la classe Evaluation" "Lien vers la classe Evaluation"
+* evaluation 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation "Lien vers la classe Evaluation" "Lien vers la classe Evaluation"
+
+* evaluation ^mustSupport = true
+
+* champsEvalue obeys champsEvalue-AGGIR-PH-SSIAD and champsEvalue-AGGIR-PA-SSIAD and champsEvalue-situation-SSIAD and champsEvalue-SERAFIN
+
+* resultatChampsEvalue[x] obeys resultat-type-AGGIR and resultat-type-situation-SSIAD and resultat-type-SERAFIN
+
+// Contraintes métiers
+
+Invariant: champsEvalue-AGGIR-PH-SSIAD
+Description: "Dans le cas d'une évaluation AGGIR PH SSIAD, l'élément champEvalue est un code provenant du jeu de valeur pour l'évaluation AGGIR PH SSIAD."
+Severity: #error
+
+Invariant: champsEvalue-AGGIR-PA-SSIAD
+Description: "Dans le cas d'une évaluation AGGIR PA SSIAD, l'élément champEvalue est un code provenant du jeu de valeur pour l'évaluation AGGIR PA SSIAD."
+Severity: #error
+
+Invariant: champsEvalue-situation-SSIAD
+Description: "Dans le cas d'une évaluation de la situation SSIAD, l'élément champEvalue est un code provenant du jeu de valeur pour l'évaluation de la situation SSIAD."
+Severity: #error
+
+Invariant: champsEvalue-SERAFIN
+Description: "Dans le cas d'une évaluation SERAFIN, l'élément champEvalue est un code provenant du jeu de valeur issue de la terminologie Serafin correspondant à la famille 1-Besoin. Jeu de valeurs associé : JDV-J285-Besoins_SERAFIN"
+Severity: #error
+
+//
+
+Invariant: resultat-type-AGGIR
+Description: "Pour une évaluation AGGIR PH ou PA SSIAD, le résultat est de type Coding. Ce code est issu du JDV_ResultatEvaluation_CISIS. Chaque champ évalué doit être détaillé selon 4 critères dans un deuxième niveau de détail."
+Severity: #error
+
+Invariant: resultat-type-situation-SSIAD
+Description: "Pour une évaluation de la situation SSIAD, le résultat est de type boolean (indicateur)."
+Severity: #error
+
+Invariant: resultat-type-SERAFIN
+Description: "Pour une évaluation SERAFIN, le résultat est de type integer."
+Severity: #error

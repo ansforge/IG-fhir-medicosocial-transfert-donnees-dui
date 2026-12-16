@@ -108,11 +108,15 @@ Cette représentation est une représentation cible, par conséquent les blocs p
 {%include sfe_soins_maladies_sujets_sante.svg%}
 </div>
 
+<br>
+
 #### Mesures 
 
 <div class="figure" style="width:100%; display: flex; align-items: center; justify-content: center;">
 {%include sfe_soins_mesures.svg%}
 </div>
+
+<br>
 
 #### Observations soins
 
@@ -120,17 +124,23 @@ Cette représentation est une représentation cible, par conséquent les blocs p
 {%include sfe_soins_observations_soins.svg%}
 </div>
 
+<br>
+
 #### Vaccination 
 
 <div class="figure" style="width:100%; display: flex; align-items: center; justify-content: center;">
 {%include sfe_soins_vaccination.svg%}
 </div>
 
+<br>
+
 #### Ordonnances et prescriptions
 
 <div class="figure" style="width:100%; display: flex; align-items: center; justify-content: center;">
 {%include sfe_soins_ordonnances_prescriptions.svg%}
 </div>
+
+<br>
 
 #### Alertes
 
