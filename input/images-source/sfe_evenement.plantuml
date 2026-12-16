@@ -6,9 +6,9 @@ class "[[StructureDefinition-TDDUIMLTransport.html Transport]]" as Transport #Li
     idTrajet : Identifier [1..1]
     typeTransport : Coding [0..1]
     typeMotorisation : Coding [0..1]
-    transporteur : EntiteJuridique [0..1]
-    adresseDepart : Adresse [0..1]
-    adresseDestination : Adresse [0..1]
+    transporteur : TDDUIMLEntiteJuridique [0..1]
+    adresseDepart : TDDUIMLAdresse [0..1]
+    adresseDestination : TDDUIMLAdresse [0..1]
     budgetPrevisionnel : Money [0..1]
     budgetReel : Money [0..1]
     distance : Quantity [0..1]
@@ -23,17 +23,15 @@ class "[[StructureDefinition-TDDUIMLTransportUsager.html TransportUsager]]" as T
     natureTransport : Coding [0..1]
 }
 
-class "[[StructureDefinition-TDDUIMLTransportProfessionnel.html TransportProfessionnel]]" as TransportProfessionnel #LightGray
-
-class "[[StructureDefinition-TDDUIMLProfessionnel.html Professionnel]]" as Professionnel #LightYellow
 
 class "[[StructureDefinition-TDDUIMLParticipant.html Participant]]" as Participant #LightGray {
     presenceParticipant : boolean [0..1]
     modeExerciceParticipantPP : Coding [0..1]
     participantInterne : boolean [0..1]
+    structureEnCharge : TDDUIMLEntiteJuridique [0..1]
+    participantProfessionnel.professionnel : TDDUIMLProfessionnel [0..1]
+    participantProfessionnel.transportProfessionnel : TDDUIMLTransport [0..1]
 }
-
-class "[[StructureDefinition-TDDUIMLStructureEnCharge.html StructureEnCharge]]" as StructureEnCharge #LightGray
 
 class "[[StructureDefinition-TDDUIMLEvenement.html Evenement]]" as Evenement #LightGray {
     idEvenement : Identifier [1..1]
@@ -42,7 +40,7 @@ class "[[StructureDefinition-TDDUIMLEvenement.html Evenement]]" as Evenement #Li
     commentaireEvenement : string [0..*]
     compteRenduEvenement : string [0..1]
     pieceJointeEvenement : base64Binary [0..*]
-    lieuEvenement : Lieu [0..1]
+    lieuEvenement : TDDUIMLLieu [0..1]
     dateDebutEvenement : dateTime [1..1]
     dateFinEvenement : dateTime [1..1]
     evenementHorsPrestation : boolean [0..1]
@@ -55,9 +53,9 @@ class "[[StructureDefinition-TDDUIMLEvenement.html Evenement]]" as Evenement #Li
     validationUsager : boolean [0..1]
     telemedecine : CodeableConcept [0..1]
     nomProtocole : string [0..1]
-    Prescription : Sejour [0..1]
-    SuiviEtatUsager : Sejour [0..*]
-    Vaccination : Sejour [0..*]
+    prescription : TDDUIMLSejour [0..1]
+    suiviEtatUsager : TDDUIMLSejour [0..*]
+    vaccination : TDDUIMLSejour [0..*]
 }
 
 class "[[StructureDefinition-TDDUIMLEvaluation.html Evaluation]]" as Evaluation #LightYellow
@@ -66,17 +64,10 @@ class "[[StructureDefinition-TDDUIMLStatut.html Statut]]" as Statut #Snow
 
 class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
 
-class "[[StructureDefinition-TDDUIMLEntiteJuridique.html EntiteJuridique]]" as TDDUIEntiteJuridique #LightGray
 
 Transport <|-- TransportUsager
-Transport <|-- TransportProfessionnel
-TDDUIEntiteJuridique <|-- StructureEnCharge
 
-TransportProfessionnel "0..1" -- "1" Professionnel
-Professionnel "*" -- "0..1" StructureEnCharge
-Professionnel "0..1" -- "*" Participant
 Participant "*" -- "1..*" Evenement
-Participant "*" -up- "0..1" StructureEnCharge
 TransportUsager "*" -- Evenement
 Evenement "*" -- "1" Usager
 Evenement "0..1" -- "0..1" Evaluation

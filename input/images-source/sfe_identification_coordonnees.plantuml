@@ -32,8 +32,7 @@ class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink {
     photo : base64Binary [0..*]
     commentaire : string [0..1]
     directivesAnticipees : boolean [0..1]
-    suiviProfessionnel : Professionnel [0..1]
-    Decision : DecisionML [0..*]
+    suiviProfessionnel : TDDUIMLProfessionnel [0..1]
 }
 
 class "[[StructureDefinition-TDDUIMLCourrier.html Courrier]]" as Courrier #seashell {
@@ -46,7 +45,7 @@ class "[[StructureDefinition-TDDUIMLTelecommunication.html Telecommunication]]" 
     canal : Coding [1..1]
     adresseTelecom : string [1..1]
     typeMessagerie : Coding [0..1]
-    utilisationTelecommunication : Coding [0..1]
+    utilisation : Coding [0..1]
 }
 
 class "[[StructureDefinition-TDDUIMLAdresse.html Adresse]]" as Adresse #seashell {
@@ -57,22 +56,15 @@ class "[[StructureDefinition-TDDUIMLAdresse.html Adresse]]" as Adresse #seashell
     codePostal : Coding [0..1]
     localite : string [0..1]
     type : Coding [0..1]
-    pays : Coding [0..1]
+    internationalPays : Coding [0..1]
     commentaire : string [0..1]
     identiqueParent : boolean [0..1]
     adresseReference : boolean [0..1]
 }
 
-class "[[https://ansforge.github.io/interop-IG-modele-objets-sante/main/ig/StructureDefinition-Telecommunication.html Telecommunication]]" as mos_Telecommunication #LightGreen
-
-class "[[https://ansforge.github.io/interop-IG-modele-objets-sante/main/ig/StructureDefinition-Adresse.html Adresse]]" as mos_Adresse #LightGreen
-
-mos_Telecommunication <|-- Telecommunication
-mos_Adresse <|-- Adresse
-
 Usager "1" -- "*" Courrier
-Usager "1" -- "*" Telecommunication
-Usager "1" -- "*" Adresse
-Courrier "0..1" -- "1" Adresse
+Usager "1" -right- "*" Telecommunication
+Usager "1" -l- "*" Adresse
+Courrier "*" -- "1" Adresse
 
 @enduml

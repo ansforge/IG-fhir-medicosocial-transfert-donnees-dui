@@ -1,0 +1,27 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLSujetSante.html SujetSante]]" as SujetSante #Lavender {
+    dateDebutSujetSante : dateTime [1..1]
+    dateFinSujetSante : dateTime [1..1]
+    sujetSante : Coding [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLSuiviEtatUsager.html SuiviEtatUsager]]" as SuiviEtatUsager #Lavender {
+    dateSuiviEtatUsager : dateTime [1..1]
+    categorieSuiviEtatUsager : Coding [1..1]
+    typeBilanEtatUsager : Coding [0..1]
+    auteurSuiviEtatUsager : TDDUIMLProfessionnel [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLPrescription.html Prescription]]" as Prescription #Lavender
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+class "[[StructureDefinition-TDDUIMLEvenement.html Evenement]]" as Evenement #LightGrey
+
+SujetSante "*" -- "1" Usager
+SuiviEtatUsager "*" -- "1" Usager
+SuiviEtatUsager "0..*" -- "0..1" Evenement
+Prescription "0..1" -- "0..1" SuiviEtatUsager
+
+@enduml

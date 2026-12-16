@@ -1,0 +1,20 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLTransmission.html Transmission]]" as Transmission #Lavender {
+    lieuTransmission : Coding [0..1]
+    horsEtablissement : boolean [0..1]
+    dateTransmission : dateTime [1..1]
+    typeTransmission : Coding [1..1]
+    motifTransmission : Coding [0..1]
+    descriptionTransmission : string [0..1]
+    consequenceTransmission : Coding [0..*]
+    auteurTransmission : TDDUIMLProfessionnel [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+
+Transmission "*" -- "1" Usager
+
+@enduml

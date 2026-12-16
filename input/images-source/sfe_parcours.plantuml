@@ -22,15 +22,15 @@ class "[[StructureDefinition-TDDUIMLPeriodeScolaire.html PeriodeScolaire]]" as P
     diplome : CodeableConcept [0..*]
     volumeScolarisation : integer [0..1]
     commentaireAnneeScolaire : string [0..1]
-    referentScolaire : PersonnePhysique [1..1]
-    ecole : EntiteGeographique [0..1]
+    referentScolaire : TDDUIMLPersonnePhysique [1..1]
+    ecole : TDDUIMLEntiteGeographique [0..1]
 }
 
 class "[[StructureDefinition-TDDUIMLStatut.html Statut]]" as Statut #Snow {
     statut : Coding [1..1]
     motifNonRealisation : Coding [0..1]
     dateStatut : dateTime [0..1]
-    auteur : Professionnel [0..1]
+    auteur : TDDUIMLProfessionnel [0..1]
 }
 
 ProjetVie "*" -l- "1" Usager

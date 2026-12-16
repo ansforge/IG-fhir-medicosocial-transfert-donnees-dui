@@ -5,7 +5,7 @@ hide empty methods
 class "[[StructureDefinition-TDDUIMLSejour.html Sejour]]" as Sejour #Plum {
     idSejour : Identifier [1..1]
     numeroDossierAdministratifSejour : Identifier [0..1]
-    ESSMSAccueil : EntiteJuridique [1..1]
+    ESSMSAccueil : TDDUIMLEntiteJuridique [1..1]
     SMTI : boolean [0..1]
     dateAdmission : dateTime [0..1]
     dateEntreePrevisionnelle : dateTime [0..1]
@@ -25,7 +25,7 @@ class "[[StructureDefinition-TDDUIMLSejour.html Sejour]]" as Sejour #Plum {
 class "[[StructureDefinition-TDDUIMLSejourProvenance.html SejourProvenance]]" as SejourProvenance #Plum {
     typeProvenance : Coding [0..1]
     numeroDossierESSMSProvenance : Identifier [0..1]
-    ESSMSProvenance : EntiteJuridique [0..1]
+    ESSMSProvenance : TDDUIMLEntiteJuridique [0..1]
     dateEntreeESSMSProvenance : dateTime [0..1]
 }
 
@@ -35,9 +35,12 @@ class "[[StructureDefinition-TDDUIMLDecision.html Decision]]" as Decision #Light
 
 class "[[StructureDefinition-TDDUIMLDroitPrestation.html DroitPrestation]]" as DroitPrestation #LightGray
 
+class "[[StructureDefinition-TDDUIMLDemandeAdmission.html DemandeAdmission]]" as DemandeAdmission #LightGray
+
 Sejour "0..1" -- "*" Evenement
 Sejour "*" -- "0..1" DroitPrestation
 Sejour "1" -- "0..1" SejourProvenance
 Decision "1" -- "0..1" DroitPrestation
+DemandeAdmission "0..1" -- "1" Sejour
 
 @enduml

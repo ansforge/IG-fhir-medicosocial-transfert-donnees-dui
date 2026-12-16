@@ -16,25 +16,25 @@ map "line" as line #DarkGray {
 }
 
 map "<&layers> name:usualName" as nameusualName #DarkGray {
-    nomUsage => family
+    personne.nomUsage => family
     personne.prenomUsuel => given
 }
 
 map "<&layers> name:officialName" as nameofficialName #DarkGray {
-    personne.prenom => <&plus> birth-list-given-name
-    personne.nomFamille => family
-    personne.prenomUsuel => given
-    personne.civilite => prefix
+    TDDUIMLpersonne.prenom => <&plus> birth-list-given-name
+    TDDUIMLpersonne.nomFamille => family
+    TDDUIMLpersonne.prenomUsuel => given
+    TDDUIMLpersonne.civilite => prefix
 }
 
-map "Telecommunication : telecom" as Telecommunication #DarkGray {
+map "TDDUIMLTelecommunication : telecom" as Telecommunication #DarkGray {
     canal => system
     adresseTelecom => value
     utilisation => 
     typeMessagerie =>
 }
 
-map "Adresse : address" as Adresse #DarkGray {
+map "TDDUIMLAdresse : address" as Adresse #DarkGray {
     commentaire => <&plus> TDDUIComment
     type => type
     line *-> line
@@ -44,9 +44,9 @@ map "Adresse : address" as Adresse #DarkGray {
 }
 
 map "**TDDUIMLUsager : TDDUIPatient**" as Usager #80b1d3 {
-    personne.paysNationalite => <&plus> nationality
+    TDDUIMLpersonne.paysNationalite => <&plus> nationality
     communeDeces/departementDeces/paysDeces => <&plus> deathPlace
-    personne.communeNaissance/personne.departementNaissance/personne.paysNaissance => <&plus> birthPlace
+    TDDUIMLpersonne.communeNaissance/TDDUIMLpersonne.departementNaissance/TDDUIMLpersonne.paysNaissance => <&plus> birthPlace
     VieQuotidienne.situationVieQuotidienne => <&plus> TDDUIHouseholdSituation.extension:familySituation
     VieQuotidienne.compositionFoyer => <&plus> TDDUIHouseholdSituation.extension:householdComposition
     descriptionCompositionFoyer => <&plus> TDDUIHouseholdSituation.extension:householdCompositionDescription
@@ -55,20 +55,20 @@ map "**TDDUIMLUsager : TDDUIPatient**" as Usager #80b1d3 {
     numSecuriteSociale => <&layers> identifier:NSS
     identifiantUsagerESSMS => <&layers> identifier:PI
     numeroIndividuInitial => <&layers> identifier:InitialNumberMDPH
-    personne.sexe => gender
-    personne.dateNaissance => birthDate
-    personne.dateDeces => <&layers> deceased[x]:deceasedDateTime
+    TDDUIMLpersonne.sexe => gender
+    TDDUIMLpersonne.dateNaissance => birthDate
+    TDDUIMLpersonne.dateDeces => <&layers> deceased[x]:deceasedDateTime
     photo => photo
     PermisConduire => <&layers> identifier:driverLicense
     <&layers> name:usualName *--> nameusualName
     <&layers> name:officialName *--> nameofficialName
     Telecommunication => telecom
     Adresse => address
-    personne.langueParlee => communication.language
+    TDDUIMLpersonne.langueParlee => communication.language
 }
 
 map "**CauseMortalite : TDDUIObservationCauseMortalite**" as CauseMortalite #fb8072 {
-    personne.causeMortalite => <&layers> value[x]:valueCodeableConcept
+    TDDUIMLpersonne.causeMortalite => <&layers> value[x]:valueCodeableConcept
 }
 
 map "**MobiliteUsager : TDDUIObservationMobiliteUsager**" as MobiliteUsager #fb8072 {

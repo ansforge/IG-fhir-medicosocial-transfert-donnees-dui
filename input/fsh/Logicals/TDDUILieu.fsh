@@ -13,3 +13,4 @@ Description: "Portion déterminée de l'espace où se sont déroulés des évén
 * telecommunication 0..1 
 * telecommunication only TDDUIMLTelecommunication 
 * telecommunication ^mustSupport = true
+* description ^mustSupport = true

@@ -6,7 +6,7 @@ Description: "Ligne de prescription rattachée à une prescription. Ce modèle e
 * . ^definition = "Ligne de prescription rattachée à une prescription."
 
 * medicament 1..1 Coding "Médicament prescrit." "Médicament prescrit."
-* medicament from https://hl7.fr/ig/fhir/core/ValueSet/fr-core-vs-medication
+* medicament from tddui-medication
 * dateDebutPrescription 1..1 dateTime "Date de début de la prescription." "Date de début de la prescription."
 * dateFinPrescription 1..1 dateTime "Date de fin de la prescription." "Date de fin de la prescription."
 

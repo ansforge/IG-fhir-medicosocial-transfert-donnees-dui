@@ -9,11 +9,11 @@ class "[[StructureDefinition-TDDUIMLProjetPersonnalise.html ProjetPersonnalise]]
     titreProjetPersonnalise : string [1..1]
     descriptionProjetPersonnalise : string [0..1]
     typeProjetPersonnalise : Coding [0..1]
-    modaliteProjetPersonnalise : string [0..1]
-    accordUsagerProjetPersonnalise : Accord [0..*]
-    accordStructureProjetPersonnalise : Accord [1..*]
-    dateDebutMiseEnOeuvreProjetPersonnalise : date [0..1]
-    dateFinMiseEnOeuvreProjetPersonnalise : date [0..1]
+    modaliteCommunicationProjetPersonnalise : string [0..1]
+    accordUsagerProjetPersonnalise : TDDUIMLAccord [0..*]
+    accordStructureProjetPersonnalise : TDDUIMLAccord [1..*]
+    dateDebutMiseEnOeuvreProjetPersonnalise : dateTime [0..1]
+    dateFinMiseEnOeuvreProjetPersonnalise : dateTime [0..1]
     entrantProjetPersonnalise : base64Binary [0..*]
 }
 
@@ -31,7 +31,7 @@ class "[[StructureDefinition-TDDUIMLBilan.html Bilan]]" as Bilan #LightYellow {
 
 class "[[StructureDefinition-TDDUIMLSynthesePreparationBilan.html SynthesePreparationBilan]]" as SynthesePreparationBilan #LightYellow {
     corps : string [1..1]
-    auteur[x] : Professionnel | Usager | Contact | PersonnePhysique [1..1]
+    auteur[x] : TDDUIMLProfessionnel | TDDUIMLUsager | TDDUIMLContact | TDDUIMLPersonnePhysique [1..1]
 }
 
 class "[[StructureDefinition-TDDUIMLPrestationProjetPersonnalise.html PrestationProjetPersonnalise]]" as PrestationProjetPersonnalise #LightYellow {
@@ -103,7 +103,7 @@ class "[[StructureDefinition-TDDUIMLStatut.html Statut]]" as Statut #Snow {
     statut : Coding [1..1]
     motifNonRealisation : Coding [0..1]
     dateStatut : dateTime [0..1]
-    auteur : Professionnel [0..1]
+    auteur : TDDUIMLprofessionnel [0..1]
 }
 
 Usager "1" -- "*" Evaluation
