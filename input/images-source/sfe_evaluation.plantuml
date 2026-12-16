@@ -8,7 +8,7 @@ class "[[StructureDefinition-TDDUIMLDetailEvaluation.html DetailEvaluation]]" as
     commentaire : string [0..1]
 }
 
-class "[[StructureDefinition-TDDUIMLDetailEvaluation.html DeuxièmeNiveauDetailEvaluation]]" as DeuxièmeNiveauDetailEvaluation #LightYellow {
+class "[[StructureDefinition-TDDUIMLDetailEvaluation.html DeuxièmeNiveauDetailEvaluation]]" as DeuxiemeNiveauDetailEvaluation #LightYellow {
     champsEvalue : CodeableConcept [1..1]
     resultatChampsEvalue[x] : boolean | integer | Coding | string [1..1]
     commentaire : string [0..1]
@@ -44,6 +44,6 @@ Evaluation "*" -- "1" Usager
 Evaluation "1" -- "*" Statut
 Evaluation "0..1" -- "0..1" Evenement
 
-DetailEvaluation "1" -- "*" DeuxièmeNiveauDetailEvaluation
+DetailEvaluation "1" -- "*" DeuxiemeNiveauDetailEvaluation
 
 @enduml
