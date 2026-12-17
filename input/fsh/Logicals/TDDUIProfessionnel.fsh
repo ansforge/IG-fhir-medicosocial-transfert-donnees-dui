@@ -38,7 +38,9 @@ Cet objet provient du MOS, il a été profilé pour ce volet.
 
 * structureEnCharge obeys lien-professionnel-structure-en-charge
 
-* participant 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLParticipant "Lien vers la classe Participant" "Lien vers la classe Participant"
+// liens entre classes 
+
+* participant 0..* TDDUIMLParticipant "Lien vers la classe Participant"
 * participant ^mustSupport = true
 
 // Contraintes métier

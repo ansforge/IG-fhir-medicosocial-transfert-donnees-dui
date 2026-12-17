@@ -15,5 +15,7 @@ Description: "Résultat d’une mesure médicale (résultat dexamen de laboratoi
 * valeur ^short = "Valeur mesurée"
 * valeur ^definition = "Valeur mesurée"
 
-* observation 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLObservation "Lien vers la classe Observation" "Lien vers la classe Observation"
+// liens entre classes 
+
+* observation 1..1 TDDUIMLObservation "Lien vers la classe Observation"
 * observation ^mustSupport = true

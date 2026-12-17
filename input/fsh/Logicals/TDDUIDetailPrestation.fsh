@@ -20,15 +20,17 @@ Il existe deux types d’orientation :
 
 - Orientation alternative lorsqu'elle est partiellement adaptée au regard des attentes et des besoins évalués de la personne, mais qu'elle prend bien en compte la réalité de l'offre disponible et qu'elle a ainsi plus de chance d'être mise en oeuvre (appelée aussi \"orientation par défaut\").
 """
-* qualificationOrientation from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j404-qualification-orientation-ms/$expand (preferred)
+* qualificationOrientation from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j404-qualification-orientation-ms (preferred)
 * structureAccueil 0..* TDDUIMLEntiteJuridique "Représente le ou les ESSMS désigné(s) par la CDAPH comme étant susceptible d'accueillir l'individu en situation de handicap." "Représente le ou les ESSMS désigné(s) par la CDAPH comme étant susceptible d'accueillir l'individu en situation de handicap."
 
 * formation obeys formation
 * precisionOrientation obeys precisionOrientation-1 and precisionOrientation-2 and precisionOrientation-3 and precisionOrientation-4 and precisionOrientation-5
 * temporaliteAccueil obeys temporaliteAccueil-CategorieDroitPrestation and temporaliteAccueil-TypeDroitPrestation
 
-* droitPrestation 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDroitPrestation "Lien vers la classe DroitPrestation" "Lien vers la classe DroitPrestation"
-* prisesCharge 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPriseCharge "Lien vers la classe PriseCharge" "Lien vers la classe PriseCharge"
+// liens entre classes 
+
+* droitPrestation 1..1 TDDUIMLDroitPrestation "Lien vers la classe DroitPrestation"
+* prisesCharge 0..* TDDUIMLPriseCharge "Lien vers la classe PriseCharge"
 
 * temporaliteAccueil ^mustSupport = true
 * precisionOrientation ^mustSupport = true

@@ -24,8 +24,9 @@ Description: "Le Participant est une personne morale ou physique prenant part à
 * participantProfessionnel.professionnel ^mustSupport = true
 * participantProfessionnel.transportProfessionnel ^mustSupport = true
 
-* evenement 1..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvenement "Lien vers la classe Evenement" "Lien vers la classe Evenement"
+// liens entre classes 
 
+* evenement 1..* TDDUIMLEvenement "Lien vers la classe Evenement"
 * evenement ^mustSupport = true 
 
 * structureEnCharge obeys participant

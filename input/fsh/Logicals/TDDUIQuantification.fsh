@@ -16,8 +16,9 @@ Description: "Quantification de la prise en charge."
 
 * frequencePriseCharge obeys frequencePriseCharge
 
-* priseCharge 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPriseCharge "Lien vers la classe PriseCharge" "Lien vers la classe PriseCharge"
+// liens entre classes 
 
+* priseCharge 1..1 TDDUIMLPriseCharge "Lien vers la classe PriseCharge"
 * priseCharge ^mustSupport = true
 
 // Contraintes métier

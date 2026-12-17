@@ -22,6 +22,8 @@ Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation
 * champsEvalue ^binding.extension[0].extension[1].valueCanonical = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-evaluation-aggir-ph-cisis"
 * champsEvalue ^binding.extension[0].extension[2].url = "documentation"
 * champsEvalue ^binding.extension[0].extension[2].valueMarkdown = "Jeu de valeurs pour l'évaluation AGGIR PH SSIAD"
+* champsEvalue ^binding.extension[0].extension[3].url = "shortDoco"
+* champsEvalue ^binding.extension[0].extension[3].valueMarkdown = "Jeu de valeurs pour l'évaluation AGGIR PH SSIAD"
 
 * champsEvalue ^binding.extension[1].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
 * champsEvalue ^binding.extension[1].extension[0].url = "purpose"
@@ -30,6 +32,8 @@ Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation
 * champsEvalue ^binding.extension[1].extension[1].valueCanonical = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-evaluation-aggir-pa-cisis"
 * champsEvalue ^binding.extension[1].extension[2].url = "documentation"
 * champsEvalue ^binding.extension[1].extension[2].valueMarkdown = "Jeu de valeurs pour l'évaluation AGGIR PA SSIAD."
+* champsEvalue ^binding.extension[1].extension[3].url = "shortDoco"
+* champsEvalue ^binding.extension[1].extension[3].valueMarkdown = "Jeu de valeurs pour l'évaluation AGGIR PA SSIAD."
 
 * champsEvalue ^binding.extension[2].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
 * champsEvalue ^binding.extension[2].extension[0].url = "purpose"
@@ -38,17 +42,21 @@ Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation
 * champsEvalue ^binding.extension[2].extension[1].valueCanonical = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-evaluation-ssiad-cisis"
 * champsEvalue ^binding.extension[2].extension[2].url = "documentation"
 * champsEvalue ^binding.extension[2].extension[2].valueMarkdown = "Jeu de valeurs pour l'évaluation de la situation SSIAD."
+* champsEvalue ^binding.extension[2].extension[3].url = "shortDoco"
+* champsEvalue ^binding.extension[2].extension[3].valueMarkdown = "Jeu de valeurs pour l'évaluation de la situation SSIAD."
 
-* champsEvalue ^binding.extension[2].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
-* champsEvalue ^binding.extension[2].extension[0].url = "purpose"
-* champsEvalue ^binding.extension[2].extension[0].valueCode = #preferred
-* champsEvalue ^binding.extension[2].extension[1].url = "valueSet"
-* champsEvalue ^binding.extension[2].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J285-Besoins_SERAFIN/FHIR/JDV-J285-Besoins-SERAFIN"
-* champsEvalue ^binding.extension[2].extension[2].url = "documentation"
-* champsEvalue ^binding.extension[2].extension[2].valueMarkdown = "Jeu de valeurs pour l'évaluation Serafin."
+* champsEvalue ^binding.extension[3].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
+* champsEvalue ^binding.extension[3].extension[0].url = "purpose"
+* champsEvalue ^binding.extension[3].extension[0].valueCode = #preferred
+* champsEvalue ^binding.extension[3].extension[1].url = "valueSet"
+* champsEvalue ^binding.extension[3].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J285-Besoins_SERAFIN/FHIR/JDV-J285-Besoins-SERAFIN"
+* champsEvalue ^binding.extension[3].extension[2].url = "documentation"
+* champsEvalue ^binding.extension[3].extension[2].valueMarkdown = "Jeu de valeurs pour l'évaluation Serafin."
+* champsEvalue ^binding.extension[3].extension[3].url = "shortDoco"
+* champsEvalue ^binding.extension[3].extension[3].valueMarkdown = "Jeu de valeurs pour l'évaluation Serafin."
 
 * resultatChampsEvalue[x] 1..1 boolean or integer or Coding or string "Résultat du champs évalué dont le type est défini selon la grille d'évaluation." "Résultat du champs évalué dont le type est défini selon la grille d'évaluation."
-* resultatChampsEvalue[x] from https://smt.esante.gouv.fr/fhir/ValueSet/1.2.250.1.213.1.1.5.816 (preferred)
+* resultatChampsEvalue[x] from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-resultat-evaluation-cisis (preferred)
 * resultatChampsEvalue[x] ^binding.description = "Applicable uniquement aux évaluations AGGIR PH/PA SSIAD (code intermédiaire)."
 
 * commentaire 0..1 string "Commentaire libre à l'évaluation du champ évalué." "Commentaire libre à l'évaluation du champ évalué."
@@ -60,8 +68,9 @@ Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation
 * commentaire ^mustSupport = true
 * niveauDetailSupplementaire ^mustSupport = true
 
-* evaluation 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation "Lien vers la classe Evaluation" "Lien vers la classe Evaluation"
+// liens entre classes 
 
+* evaluation 1..1 TDDUIMLEvaluation "Lien vers la classe Evaluation"
 * evaluation ^mustSupport = true
 
 * champsEvalue obeys champsEvalue-AGGIR-PH-SSIAD and champsEvalue-AGGIR-PA-SSIAD and champsEvalue-situation-SSIAD and champsEvalue-SERAFIN

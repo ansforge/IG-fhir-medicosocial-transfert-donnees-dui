@@ -5,16 +5,8 @@ Description: "Cette classe décrit le statut des ressources (Evenement, Evaluati
 * . ^short = "Cette classe décrit le statut des ressources (Evenement, Evaluation, Projet personnalisé, ...)."
 * . ^definition = "Cette classe décrit le statut des ressources (Evenement, Evaluation, Projet personnalisé, ...)."
 
-* statut 1..1 Coding "Statut de la ressource impactée. - Pour l'Evaluation seuls les codes suivants sont à utiliser : ENPREPARATION, APPROUVE, VALIDE, TERMINE - Pour l'Evènement seuls les codes suivants sont à utiliser : PLANIFIE, VALIDE, ANNULE, TERMINE - Pour le projet personnalisé seuls les codes suivants sont à utiliser : ENPREPARATION, ENCOURS, ENPAUSE, TERMINE - Pour l'Objectif, l'Action et la Prestation du Projet personnalisé seuls les codes suivants sont à utiliser : ENPREPARATION, ACTIF, TERMINE, ANNULE - Pour le Projet de vie seuls les codes suivants sont à utiliser : ENPREPARATION, ENCOURS, TERMINE - Les statuts de la Présence/Absence correspondent uniquement aux codes suivants : PLANIFIE, VALIDE, FACTURE" """
-Statut de la ressource impactée.
- - Pour l'Evaluation seuls les codes suivants sont à utiliser : ENPREPARATION, APPROUVE, VALIDE, TERMINE 
- - Pour l'Evènement seuls les codes suivants sont à utiliser : PLANIFIE, VALIDE, ANNULE, TERMINE 
- - Pour le projet personnalisé seuls les codes suivants sont à utiliser : ENPREPARATION, ENCOURS, ENPAUSE, TERMINE 
- - Pour l'Objectif, l'Action et la Prestation du Projet personnalisé seuls les codes suivants sont à utiliser : ENPREPARATION, ACTIF, TERMINE, ANNULE 
- - Pour le Projet de vie seuls les codes suivants sont à utiliser : ENPREPARATION, ENCOURS, TERMINE 
- - Les statuts de la Présence/Absence correspondent uniquement aux codes suivants : PLANIFIE, VALIDE, FACTURE
-"""
-* statut from https://mos.esante.gouv.fr/NOS/JDV_J281-StatutsRessourcesMS/FHIR/JDV-J281-StatutsRessourcesMS?vs (preferred)
+* statut 1..1 Coding "Statut de la ressource impactée." "Statut de la ressource impactée."
+* statut from https://mos.esante.gouv.fr/NOS/JDV_J281-StatutsRessourcesMS/FHIR/JDV-J281-StatutsRessourcesMS (preferred)
 * motifNonRealisation 0..1 Coding "Motif associé au statut de non-réalisation de l’évènement." "Motif associé au statut de non-réalisation de l’évènement."
 * motifNonRealisation from jdv-motif-non-realisation-evenement-cisis
 * dateStatut 0..1 dateTime "Date et heure du renseignement du statut." "Date et heure du renseignement du statut."
@@ -25,11 +17,13 @@ Statut de la ressource impactée.
 * dateStatut ^mustSupport = true
 * auteur ^mustSupport = true
 
-* presenceAbsence 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPresenceAbsence "Lien vers la classe PresenceAbsence" "Lien vers la classe PresenceAbsence"
-* evaluation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation "Lien vers la classe Evaluation" "Lien vers la classe Evaluation"
-* projetPersonnalise 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise" "Lien vers la classe ProjetPersonnalise"
-* projetVie 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProjetVie "Lien vers la classe ProjetVie" "Lien vers la classe ProjetVie"
-* evenement 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvenement "Lien vers la classe Evenement" "Lien vers la classe Evenement"
+// liens entre classes 
+
+* presenceAbsence 0..1 TDDUIMLPresenceAbsence "Lien vers la classe PresenceAbsence" 
+* evaluation 0..1 TDDUIMLEvaluation "Lien vers la classe Evaluation" 
+* projetPersonnalise 0..1 TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise" 
+* projetVie 0..1 TDDUIMLProjetVie "Lien vers la classe ProjetVie" 
+* evenement 0..1 TDDUIMLEvenement "Lien vers la classe Evenement"  
 
 * presenceAbsence ^mustSupport = true
 * evaluation ^mustSupport = true

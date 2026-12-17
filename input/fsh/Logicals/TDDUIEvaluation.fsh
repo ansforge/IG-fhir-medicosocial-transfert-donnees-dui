@@ -43,10 +43,12 @@ false = L'évaluation n'est pas une auto-évaluation
 
 * resultatEvaluation[x] obeys resultatEvaluation
 
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
-* detailEvaluation 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDetailEvaluation "Lien vers la classe DetailEvaluation" "Lien vers la classe DetailEvaluation"
-* statut 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
-* evenement 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvenement "Lien vers la classe Evenement" "Lien vers la classe Evenement"
+// liens entre classes 
+
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager" 
+* detailEvaluation 0..* TDDUIMLDetailEvaluation "Lien vers la classe DetailEvaluation"
+* statut 0..* TDDUIMLStatut "Lien vers la classe Statut" 
+* evenement 0..1 TDDUIMLEvenement "Lien vers la classe Evenement"
 
 * usager ^mustSupport = true 
 * detailEvaluation ^mustSupport = true 

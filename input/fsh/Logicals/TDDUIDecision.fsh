@@ -14,7 +14,7 @@ Description: "La décision est une réponse à une demande de compensation l'usa
 * idNat_Decision 0..1 Identifier "Identifiant technique unique de la décision attribué par ViaTrajectoire. Cet identifiant créé par ViaTrajectoire lorsque la décision est enregistrée dans le SI du Suivi des Orientations (SdO) correspondant à ViaTrajectoire." "Identifiant technique unique de la décision attribué par ViaTrajectoire. Cet identifiant créé par ViaTrajectoire lorsque la décision est enregistrée dans le SI du Suivi des Orientations (SdO) correspondant à ViaTrajectoire."
 * dateDecision 0..1 date "Date à laquelle se réunit la CDAPH pour prendre la décision." "Date à laquelle se réunit la CDAPH pour prendre la décision."
 * motivation 0..* Coding "Considération(s) de droit ou de fait qui constituent le fondement de la décision." "Considération(s) de droit ou de fait qui constituent le fondement de la décision."
-* motivation from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j399-motivation-ms/$expand (preferred)
+* motivation from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j399-motivation-ms (preferred)
 * motivationLocale 0..* string "Champ libre permettant de renseigner une motivation locale." "Champ libre permettant de renseigner une motivation locale."
 * commentaire 0..1 string "Commentaire relatif à la décision." "Commentaire relatif à la décision."
 
@@ -33,9 +33,11 @@ Description: "La décision est une réponse à une demande de compensation l'usa
 * idDecisionMAJ obeys idDecisionMAJ and idDecisionMAJ-interdiction  
 * motivationLocale obeys motivationLocale
 
-* droitPrestation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDroitPrestation "Lien vers la classe DroitPrestation" "Lien vers la classe DroitPrestation"
-* demandeOrientation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDemandeOrientation "Lien vers la classe DemandeOrientation" "Lien vers la classe DemandeOrientation"
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+// liens entre classes 
+
+* droitPrestation 0..1 TDDUIMLDroitPrestation "Lien vers la classe DroitPrestation" 
+* demandeOrientation 0..1 TDDUIMLDemandeOrientation "Lien vers la classe DemandeOrientation"
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager" 
 
 * droitPrestation ^mustSupport = true
 * demandeOrientation ^mustSupport = true

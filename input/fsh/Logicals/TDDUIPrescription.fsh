@@ -11,10 +11,12 @@ Description: "Prescription de l'usager. Ce modèle est inspiré du modèle logiq
 * datePrescription ^mustSupport = true
 * auteurPrescription ^mustSupport = true
 
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
-* suiviEtatUsager 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLSuiviEtatUsager "Lien vers la classe SuiviEtatUsager" "Lien vers la classe SuiviEtatUsager"
-* evenement 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvenement "Lien vers la classe Evenement" "Lien vers la classe Evenement"
-* lignePrescription 1..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLLignePrescription "Lien vers la classe LignePrescription" "Lien vers la classe LignePrescription"
+// liens entre classes 
+
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager"
+* suiviEtatUsager 0..1 TDDUIMLSuiviEtatUsager "Lien vers la classe SuiviEtatUsager" 
+* evenement 0..1 TDDUIMLEvenement "Lien vers la classe Evenement"
+* lignePrescription 1..* TDDUIMLLignePrescription "Lien vers la classe LignePrescription" 
 
 * usager ^mustSupport = true
 * suiviEtatUsager ^mustSupport = true

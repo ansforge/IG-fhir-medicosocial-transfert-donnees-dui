@@ -20,8 +20,10 @@ Description: "Chaque usager a des attentes et des besoins singuliers, que le pro
 * commentaireBesoin ^mustSupport = true
 * pieceJointeBesoin ^mustSupport = true
 
-* projetPersonnalise 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise" "Lien vers la classe ProjetPersonnalise"
-* objectif 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLObjectif "Lien vers la classe Objectif" "Lien vers la classe Objectif"
+// liens entre classes 
+
+* projetPersonnalise 1..1 TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise."
+* objectif 0..* TDDUIMLObjectif "Lien vers la classe Objectif."
 
 * projetPersonnalise ^mustSupport = true
 * objectif ^mustSupport = true

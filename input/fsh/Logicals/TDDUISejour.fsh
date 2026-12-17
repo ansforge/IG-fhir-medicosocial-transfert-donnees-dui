@@ -48,10 +48,12 @@ false = ESSMS"""
 * commentaire ^mustSupport = true
 * provenanceDomicile ^mustSupport = true
 
-* evenement 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvenement "Lien vers la classe Evenement" "Lien vers la classe Evenement"
-* droitPrestation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDroitPrestation "Lien vers la classe DroitPrestation" "Lien vers la classe DroitPrestation"
-* sejourProvenance 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLSejourProvenance "Lien vers la classe SejourProvenance" "Lien vers la classe SejourProvenance"
-* demandeAdmission 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDemandeAdmission "Lien vers la classe DemandeAdmission" "Lien vers la classe DemandeAdmission"
+// liens entre classes 
+
+* evenement 0..* TDDUIMLEvenement "Lien vers la classe Evenement" 
+* droitPrestation 0..1 TDDUIMLDroitPrestation "Lien vers la classe DroitPrestation" 
+* sejourProvenance 0..1 TDDUIMLSejourProvenance "Lien vers la classe SejourProvenance" 
+* demandeAdmission 1..1 TDDUIMLDemandeAdmission "Lien vers la classe DemandeAdmission" 
 
 * sejourProvenance obeys sejour-provenance
 

@@ -14,7 +14,7 @@ Description: "Résultat d’une mesure médicale (résultat d'examen de laborato
 * categorie ^mustSupport = true
 * categorie ^short = "Catégorie de la mesure."
 * categorie ^definition = "Catégorie de la mesure."
-* categorie from http://www.hl7.org/fhir/valueset-observation-category.html
+* categorie from http://www.hl7.org/fhir/valueset-observation-category.html (preferred)
 
 * categorie obeys categorie
 
@@ -24,10 +24,11 @@ Description: "Résultat d’une mesure médicale (résultat d'examen de laborato
 * Professionnel ^definition = "Professionnel ayant réalisé la mesure."
 
 * PersonnePriseCharge only TDDUIMLUsager
+* PersonnePriseCharge ^mustSupport = true
 
-* resultatObservation 1..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLResultatObservation "Lien vers la classe ResultatObservation" "Lien vers la classe ResultatObservation"
+// liens entre classes 
 
-* PersonnePriseCharge ^mustSupport = true 
+* resultatObservation 1..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLResultatObservation "Lien vers la classe ResultatObservation"
 * resultatObservation ^mustSupport = true
 
 // Contraintes métier

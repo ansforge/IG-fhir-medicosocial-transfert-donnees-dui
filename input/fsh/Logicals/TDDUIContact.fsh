@@ -23,7 +23,7 @@ Description: "Un contact peut être un membre de la famille ou un proche de l’
 * relation ^binding.extension[0].extension[0].url = "purpose"
 * relation ^binding.extension[0].extension[0].valueCode = #preferred
 * relation ^binding.extension[0].extension[1].url = "valueSet"
-* relation ^binding.extension[0].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J14-QualiteRepresentantLegal-CISIS/FHIR/JDV-J14-QualiteRepresentantLegal-CISIS?vs"
+* relation ^binding.extension[0].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J14-QualiteRepresentantLegal-CISIS/FHIR/JDV-J14-QualiteRepresentantLegal-CISIS"
 * relation ^binding.extension[0].extension[2].url = "documentation"
 * relation ^binding.extension[0].extension[2].valueMarkdown = "JDV-J14-QualiteRepresentantLegal-CISIS : Qualité du représentant légal de l'usager"
 
@@ -31,7 +31,7 @@ Description: "Un contact peut être un membre de la famille ou un proche de l’
 * relation ^binding.extension[1].extension[0].url = "purpose"
 * relation ^binding.extension[1].extension[0].valueCode = #preferred
 * relation ^binding.extension[1].extension[1].url = "valueSet"
-* relation ^binding.extension[1].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J11-RelationPatient-CISIS/FHIR/JDV-J11-RelationPatient-CISIS?vs"
+* relation ^binding.extension[1].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J11-RelationPatient-CISIS/FHIR/JDV-J11-RelationPatient-CISIS"
 * relation ^binding.extension[1].extension[2].url = "documentation"
 * relation ^binding.extension[1].extension[2].valueMarkdown = "JDV-J11-RelationPatient-CISIS : Relation avec le patient"
 
@@ -47,5 +47,7 @@ Description: "Un contact peut être un membre de la famille ou un proche de l’
 * telecommunication only TDDUIMLTelecommunication
 * telecommunication ^mustSupport = true
 
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+// liens entre classes 
+
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager."
 * usager ^mustSupport = true

@@ -18,9 +18,11 @@ Description: "Suivi relatif à l'état de santé ou à la situation de l'usager 
 * typeBilanEtatUsager obeys typeBilanEtatUsager
 * auteurSuiviEtatUsager obeys auteurSuiviEtatUsager
 
-* evenement 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvenement "Lien vers la classe Evenement" "Lien vers la classe Evenement"
-* prescription 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPrescription "Lien vers la classe Prescription" "Lien vers la classe Prescription"
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+// liens entre classes 
+
+* evenement 0..1 TDDUIMLEvenement "Lien vers la classe Evenement" 
+* prescription 0..1 TDDUIMLPrescription "Lien vers la classe Prescription" 
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager" 
 
 * evenement ^mustSupport = true
 * prescription ^mustSupport = true

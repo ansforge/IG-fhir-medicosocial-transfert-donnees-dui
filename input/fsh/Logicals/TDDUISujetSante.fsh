@@ -13,6 +13,8 @@ Description: "Sujet de santé identifié chez un usager. Ce modèle est inspiré
 * dateFinSujetSante ^mustSupport = true
 * sujetSante ^mustSupport = true
 
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+// liens entre classes 
+
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager" 
 * usager ^mustSupport = true
 

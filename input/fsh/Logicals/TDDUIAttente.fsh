@@ -15,6 +15,8 @@ Description: "L'attente de l'usager représente les souhaits, les désirs et les
 * descriptionAttente ^mustSupport = true
 * commentaireAttente ^mustSupport = true
 
-* projetPersonnalise 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise" "Lien vers la classe ProjetPersonnalise"
+// liens entre classes 
+
+* projetPersonnalise 1..1 TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise."
 
 * projetPersonnalise ^mustSupport = true

@@ -9,7 +9,7 @@ Description: "Evènements liés à la prise en charge de l’usager dans une str
 * typeEvenement 0..* CodeableConcept "Type de l'événement" "Type de l'événement"
 
 * typeEvenement ^binding.strength = #preferred
-* typeEvenement ^binding.description = "JDV autorisés selon les cas d'usages."
+* typeEvenement ^binding.description = "JDV utilisés selon les cas d'usages."
 
 * typeEvenement ^binding.extension[0].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
 * typeEvenement ^binding.extension[0].extension[0].url = "purpose"
@@ -17,7 +17,9 @@ Description: "Evènements liés à la prise en charge de l’usager dans une str
 * typeEvenement ^binding.extension[0].extension[1].url = "valueSet"
 * typeEvenement ^binding.extension[0].extension[1].valueCanonical = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-type-evenement-ssiad-cisis"
 * typeEvenement ^binding.extension[0].extension[2].url = "documentation"
-* typeEvenement ^binding.extension[0].extension[2].valueMarkdown = "JDV autorisé pour le cas d'usage SSIAD."
+* typeEvenement ^binding.extension[0].extension[2].valueMarkdown = "JDV utilisé dans le cas d'usage SSIAD."
+* typeEvenement ^binding.extension[0].extension[3].url = "shortDoco"
+* typeEvenement ^binding.extension[0].extension[3].valueString = "JDV utilisé dans le cas d'usage SSIAD."
 
 * typeEvenement ^binding.extension[1].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
 * typeEvenement ^binding.extension[1].extension[0].url = "purpose"
@@ -25,7 +27,9 @@ Description: "Evènements liés à la prise en charge de l’usager dans une str
 * typeEvenement ^binding.extension[1].extension[1].url = "valueSet"
 * typeEvenement ^binding.extension[1].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J284-PrestationsDirects_SERAFIN/FHIR/JDV-J284-PrestationsDirects-SERAFIN/"
 * typeEvenement ^binding.extension[1].extension[2].url = "documentation"
-* typeEvenement ^binding.extension[1].extension[2].valueMarkdown = "JDV autorisé pour le cas d'usage SSIAD ou autres."
+* typeEvenement ^binding.extension[1].extension[2].valueMarkdown = "JDV utilisé dans le cas d'usage SSIAD et SERAFIN."
+* typeEvenement ^binding.extension[1].extension[3].url = "shortDoco"
+* typeEvenement ^binding.extension[1].extension[3].valueString = "JDV utilisé dans le cas d'usage SSIAD et SERAFIN."
 
 * typeEvenement ^binding.extension[2].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
 * typeEvenement ^binding.extension[2].extension[0].url = "purpose"
@@ -33,7 +37,9 @@ Description: "Evènements liés à la prise en charge de l’usager dans une str
 * typeEvenement ^binding.extension[2].extension[1].url = "valueSet"
 * typeEvenement ^binding.extension[2].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J283-PrestationsIndirects_SERAFIN/FHIR/JDV-J283-PrestationsIndirects-SERAFIN/"
 * typeEvenement ^binding.extension[2].extension[2].url = "documentation"
-* typeEvenement ^binding.extension[2].extension[2].valueMarkdown = "JDV autorisé pour le cas d'usage SSIAD ou autres."
+* typeEvenement ^binding.extension[2].extension[2].valueMarkdown = "JDV utilisé dans le cas d'usage SSIAD et SERAFIN."
+* typeEvenement ^binding.extension[2].extension[3].url = "shortDoco"
+* typeEvenement ^binding.extension[2].extension[3].valueString = "JDV utilisé dans le cas d'usage SSIAD et SERAFIN."
 
 * libelleEvenement 0..1 string "Titre donné à l’évènement par la structure." "Titre donné à l’évènement par la structure."
 * commentaireEvenement 0..* string "Commentaires sur le déroulé de l'évènement." "Commentaires sur le déroulé de l'évènement."
@@ -47,7 +53,7 @@ Description: "Evènements liés à la prise en charge de l’usager dans une str
 * usagerPresent 0..1 boolean "Evènement nécessitant ou non la présence physique de l’usager." "Evènement nécessitant ou non la présence physique de l’usager."
 * repas 0..1 boolean "Repas du professionnel prévu dans le cadre de l'évènement." "Repas du professionnel prévu dans le cadre de l'évènement."
 * typeRessourceUtilisee 0..* Coding "Type de ressources utilisées dans le cadre de l’évènement (matériel, immobilier, véhicule)." "Type de ressources utilisées dans le cadre de l’évènement (matériel, immobilier, véhicule)."
-* typeRessourceUtilisee from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-ressource-utilisee-cisis
+* typeRessourceUtilisee from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-ressource-utilisee-cisis (preferred)
 * detailTypeRessourceUtilisee 0..* Coding "Détail du type de ressources utilisées dans le cadre de l’évènement (pour matériel : matériel médical, matériel pédagogique ; pour immobilier : bâtiment, salle, chambre)." """Détail du type de ressources utilisées dans le cadre de l’évènement
 - pour matériel : matériel médical, matériel pédagogique ; 
 - pour immobilier : bâtiment, salle, chambre)
@@ -62,6 +68,8 @@ Description: "Evènements liés à la prise en charge de l’usager dans une str
 * detailTypeRessourceUtilisee ^binding.extension[0].extension[1].valueCanonical = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-detail-materiel-specialise-cisis"
 * detailTypeRessourceUtilisee ^binding.extension[0].extension[2].url = "documentation"
 * detailTypeRessourceUtilisee ^binding.extension[0].extension[2].valueMarkdown = "Jeu de valeurs pour le matériel : matériel médical, matériel pédagogique."
+* detailTypeRessourceUtilisee ^binding.extension[0].extension[3].url = "shortDoco"
+* detailTypeRessourceUtilisee ^binding.extension[0].extension[3].valueMarkdown = "Jeu de valeurs pour le matériel : matériel médical, matériel pédagogique."
 
 * detailTypeRessourceUtilisee ^binding.extension[1].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
 * detailTypeRessourceUtilisee ^binding.extension[1].extension[0].url = "purpose"
@@ -70,6 +78,9 @@ Description: "Evènements liés à la prise en charge de l’usager dans une str
 * detailTypeRessourceUtilisee ^binding.extension[1].extension[1].valueCanonical = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-detail-ressource-immobiliere-utilisee-cisis"
 * detailTypeRessourceUtilisee ^binding.extension[1].extension[2].url = "documentation"
 * detailTypeRessourceUtilisee ^binding.extension[1].extension[2].valueMarkdown = "Jeu de valeurs pour l'immobilier : bâtiment, salle, chambre."
+* detailTypeRessourceUtilisee ^binding.extension[1].extension[3].url = "shortDoco"
+* detailTypeRessourceUtilisee ^binding.extension[1].extension[3].valueMarkdown = "Jeu de valeurs pour l'immobilier : bâtiment, salle, chambre."
+
 
 * dateModificationEvenement 0..1 dateTime "Date de la dernière modification de l'événement." "Date de la dernière modification de l'événement."
 * validationUsager 0..1 boolean "Validation par l'usager que l'événement a eu lieu. true = validation de l'usager false = refus de l'usager" """Validation par l'usager que l'événement a eu lieu. 
@@ -98,15 +109,17 @@ false = refus de l'usager"""
 * telemedecine ^mustSupport = true
 * nomProtocole ^mustSupport = true
 
-* participant 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLParticipant "Lien vers la classe Participant" "Lien vers la classe Participant"
-* transportUsager 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLTransportUsager "Lien vers la classe TransportUsager" "Lien vers la classe TransportUsager"
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
-* evaluation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation "Lien vers la classe Evaluation" "Lien vers la classe Evaluation"
-* statut 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
-* sejour 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLSejour "Lien vers la classe Sejour" "Lien vers la classe Sejour"
-* prescription 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPrescription "Lien vers la classe Prescription" "Lien vers la classe Prescription"
-* suiviEtatUsager 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLSuiviEtatUsager "Lien vers la classe SuiviEtatUsager" "Lien vers la classe SuiviEtatUsager"
-* vaccination 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLVaccination "Lien vers la classe Vaccination" "Lien vers la classe Vaccination"
+// liens entre classes 
+
+* participant 0..* TDDUIMLParticipant "Lien vers la classe Participant" 
+* transportUsager 0..* TDDUIMLTransportUsager "Lien vers la classe TransportUsager"
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager"
+* evaluation 0..1 TDDUIMLEvaluation "Lien vers la classe Evaluation"
+* statut 1..1 TDDUIMLStatut "Lien vers la classe Statut" 
+* sejour 0..1 TDDUIMLSejour "Lien vers la classe Sejour" 
+* prescription 0..1 TDDUIMLPrescription "Lien vers la classe Prescription" 
+* suiviEtatUsager 0..* TDDUIMLSuiviEtatUsager "Lien vers la classe SuiviEtatUsager"
+* vaccination 0..* TDDUIMLVaccination "Lien vers la classe Vaccination" 
 
 * participant ^mustSupport = true
 * transportUsager ^mustSupport = true

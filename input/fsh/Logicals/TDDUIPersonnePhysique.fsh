@@ -58,6 +58,6 @@ Description: "Une personne physique est un individu titulaire de droits et d'obl
 * telecommunication ^mustSupport = true
 * commentaire ^mustSupport = true
 
-* contact 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLContact "Lien vers la classe Contact" "Lien vers la classe Contact"
+* contact 1..1 TDDUIMLContact "Lien vers la classe Contact"
 
 * contact ^mustSupport = true 

@@ -15,8 +15,10 @@ Description: "Demande d'admission en ESSMS par l'usager"
 * reponseDemandeAdmission ^mustSupport = true
 * avisMedecinCoordinateur ^mustSupport = true
 
-* sejour 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLSejour "Lien vers la classe Sejour" "Lien vers la classe Sejour"
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+// liens entre classes 
+
+* sejour 0..1 TDDUIMLSejour "Lien vers la classe Sejour" 
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager" 
 
 * sejour ^mustSupport = true
 * usager ^mustSupport = true

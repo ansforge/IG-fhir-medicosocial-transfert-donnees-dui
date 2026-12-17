@@ -28,7 +28,9 @@ false = Dans l'établissement"
 * lieuTransmission obeys motifTransmission
 * auteurTransmission obeys auteurTransmission
 
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+// liens entre classes 
+
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager" 
 * usager ^mustSupport = true
 
 // Contraintes métier

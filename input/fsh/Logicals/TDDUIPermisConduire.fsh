@@ -7,7 +7,7 @@ Description: "Permis de conduire de l’usager."
 
 * numPermisConduire 0..1 Identifier "Numéro du permis de conduire de l'usager." "Numéro du permis de conduire de l'usager."
 * categorie 0..1 Coding "Catégorie du permis de conduire." "Catégorie du permis de conduire."
-* categorie from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j410-categorie-permis-conduire-ms/$expand (preferred)
+* categorie from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j410-categorie-permis-conduire-ms (preferred)
 * dateObtention 0..1 date "Date d’obtention du permis de conduire." "Date d’obtention du permis de conduire."
 * dateValidite 0..1 date "Date limite de validité du permis de conduire." "Date limite de validité du permis de conduire."
 
@@ -16,5 +16,5 @@ Description: "Permis de conduire de l’usager."
 * dateObtention ^mustSupport = true
 * dateValidite ^mustSupport = true
 
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager"
 * usager ^mustSupport = true 

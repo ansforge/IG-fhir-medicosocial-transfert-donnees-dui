@@ -26,16 +26,18 @@ Identifiant technique de l'action obtenu par la concaténation du type d'identif
 * referentAction ^mustSupport = true
 * pieceJointeAction ^mustSupport = true
 
-* projetPersonnalise 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise" "Lien vers la classe ProjetPersonnalise"
-* objectif 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLObjectif "Lien vers la classe Objectif" "Lien vers la classe Objectif"
-* moyenRessource 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLMoyenRessource "Lien vers la classe MoyenRessource" "Lien vers la classe MoyenRessource"
-* evaluation 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation "Lien vers la classe Evaluation" "Lien vers la classe Evaluation"
-* prestationProjetPersonnalise 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPrestationProjetPersonnalise "Lien vers la classe PrestationProjetPersonnalise" "Lien vers la classe PrestationProjetPersonnalise"
-* statut 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
+// liens entre classes 
+
+* projetPersonnalise 1..1 TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise."
+* objectif 0..* TDDUIMLObjectif "Lien vers la classe Objectif." 
+* moyenRessource 0..* TDDUIMLMoyenRessource "Lien vers la classe MoyenRessource." 
+* evaluation 0..* TDDUIMLEvaluation "Lien vers la classe Evaluation." 
+* prestationProjetPersonnalise 0..* TDDUIMLPrestationProjetPersonnalise "Lien vers la classe PrestationProjetPersonnalise."
+* statut 1..1 TDDUIMLStatut "Lien vers la classe Statut."
 
 * projetPersonnalise ^mustSupport = true
 * objectif ^mustSupport = true
 * moyenRessource ^mustSupport = true
 * evaluation ^mustSupport = true
-* prestationProjetPersonnalise ^mustSupport = true
+* prestationProjetPersonnalise 
 * statut ^mustSupport = true

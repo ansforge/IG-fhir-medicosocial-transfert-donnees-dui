@@ -63,18 +63,12 @@ Synonyme = identifiantMDPH
 * personne.paysNaissance from https://mos.esante.gouv.fr/NOS/TRE_R20-Pays/FHIR/TRE-R20-Pays?vs (preferred)
 * personne.paysNaissance ^mustSupport = true
 
-* VieQuotidienne.situationVieQuotidienne 0..1
-* VieQuotidienne.situationVieQuotidienne from https://mos.esante.gouv.fr/NOS/JDV_J176-SituationVieQuotidienne-MDPH/FHIR/JDV-J176-SituationVieQuotidienne-MDPH?vs (preferred)
+* VieQuotidienne only TDDUIMLVieQuotidienne
 * VieQuotidienne.situationVieQuotidienne ^mustSupport = true
 
 * VieQuotidienne.compositionFoyer ^mustSupport = true
-* VieQuotidienne.compositionFoyer from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j385-composition-foyer-ms/$expand (preferred)
-* VieQuotidienne.compositionFoyer ^definition = "Désigne avec qui vit l’usager dans son logement. Remarque : cardinalité à revoir. La cardinalité de cet élément est héritée du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."
-* VieQuotidienne.compositionFoyer ^short = "Désigne avec qui vit l’usager dans son logement. Remarque : cardinalité à revoir. La cardinalité de cet élément est héritée du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."
-* VieQuotidienne.compositionFoyer ^comment = "Remarque : cardinalité à revoir. La cardinalité de cet élément est héritée du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."
 
-* descriptionCompositionFoyer 0..1 string "Description de la composition du foyer, c’est-à-dire des personnes qui vivent dans le logement avec l'usager." "Description de la composition du foyer, c’est-à-dire des personnes qui vivent dans le logement avec l'usager."
-* descriptionCompositionFoyer ^mustSupport = true 
+* VieQuotidienne.descriptionCompositionFoyer ^mustSupport = true 
 
 * personne.paysNationalite ^mustSupport = true
 * personne.paysNationalite ^definition = "Pays de nationalité actuelle ou rattachement de la nationalité à un espace de pays conventionné. Remarque : cardinalité à revoir. La cardinalité de cet élément est héritée du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."
@@ -118,31 +112,33 @@ true = Présence
 * suiviProfessionnel 0..1 TDDUIMLProfessionnel "Professionnel en charge du suivi de l'usager (médecin traitant ou médecin coordonnateur)." "Professionnel en charge du suivi de l'usager (médecin traitant ou médecin coordonnateur)."
 * suiviProfessionnel ^mustSupport = true
 
-* adresse 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLAdresse "Lien vers la classe Adresse" "Lien vers la classe Adresse"
-* mobiliteUsager 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLMobiliteUsager "Lien vers la classe MobiliteUsager" "Lien vers la classe MobiliteUsager"
-* permisConduire 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPermisConduire "Lien vers la classe PermisConduire" "Lien vers la classe PermisConduire"
-* demandeOrientation 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDemandeOrientation "Lien vers la classe DemandeOrientation" "Lien vers la classe DemandeOrientation"
-* decision 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDecision "Lien vers la classe Decision" "Lien vers la classe Decision"
-* droitPrestation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDroitPrestation "Lien vers la classe DroitPrestation" "Lien vers la classe DroitPrestation"
-* projetPersonnalise 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise" "Lien vers la classe ProjetPersonnalise"
-* projetVie 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProjetVie "Lien vers la classe ProjetVie" "Lien vers la classe ProjetVie"
-* periodeScolaire 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPeriodeScolaire "Lien vers la classe PeriodeScolaire" "Lien vers la classe PeriodeScolaire"
-* evaluation 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation "Lien vers la classe Evaluation" "Lien vers la classe Evaluation"
-* evenement 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvenement "Lien vers la classe Evenement" "Lien vers la classe Evenement"
-* presenceAbsence 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPresenceAbsence "Lien vers la classe PresenceAbsence" "Lien vers la classe PresenceAbsence"
-* repas 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLRepas "Lien vers la classe Repas" "Lien vers la classe Repas"
-* courrier 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLCourrier "Lien vers la classe Courrier" "Lien vers la classe Courrier"
-//* contact 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLContact "Lien vers la classe Contact" "Lien vers la classe Contact"
+// liens entre classes 
+
+* adresse 0..* TDDUIMLAdresse "Lien vers la classe Adresse"
+* mobiliteUsager 0..* TDDUIMLMobiliteUsager "Lien vers la classe MobiliteUsager"
+* permisConduire 0..* TDDUIMLPermisConduire "Lien vers la classe PermisConduire"
+* demandeOrientation 0..* TDDUIMLDemandeOrientation "Lien vers la classe DemandeOrientation"
+* decision 0..* TDDUIMLDecision "Lien vers la classe Decision"
+* droitPrestation 0..1 TDDUIMLDroitPrestation "Lien vers la classe DroitPrestation"
+* projetPersonnalise 0..* TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise"
+* projetVie 0..* TDDUIMLProjetVie "Lien vers la classe ProjetVie"
+* periodeScolaire 0..* TDDUIMLPeriodeScolaire "Lien vers la classe PeriodeScolaire"
+* evaluation 0..* TDDUIMLEvaluation "Lien vers la classe Evaluation"
+* evenement 0..* TDDUIMLEvenement "Lien vers la classe Evenement"
+* presenceAbsence 0..* TDDUIMLPresenceAbsence "Lien vers la classe PresenceAbsence"
+* repas 0..* TDDUIMLRepas "Lien vers la classe Repas"
+* courrier 0..* TDDUIMLCourrier "Lien vers la classe Courrier"
 * contact only TDDUIMLContact
-* mesureProtection 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLMesureProtection "Lien vers la classe MesureProtection" "Lien vers la classe MesureProtection"
-* vaccination 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLVaccination "Lien vers la classe Vaccination" "Lien vers la classe Vaccination"
-* declarationEvenementIndesirable 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDeclarationEvenementIndesirable "Lien vers la classe DeclarationEvenementIndesirable" "Lien vers la classe DeclarationEvenementIndesirable"
-* transmission 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLTransmission "Lien vers la classe Transmission" "Lien vers la classe Transmission"
-* prescription 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPrescription "Lien vers la classe Prescription" "Lien vers la classe Prescription"
-* suiviEtatUsager 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLSuiviEtatUsager "Lien vers la classe SuiviEtatUsager" "Lien vers la classe SuiviEtatUsager"
-* sujetSante 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLSujetSante "Lien vers la classe SujetSante" "Lien vers la classe SujetSante"
-* observation 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLObservation "Lien vers la classe Observation" "Lien vers la classe Observation"
-* demandeAdmission 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLDemandeAdmission "Lien vers la classe DemandeAdmission" "Lien vers la classe DemandeAdmission"
+* contact ^definition =  "Lien vers la classe Contact"
+* mesureProtection 0..* TDDUIMLMesureProtection "Lien vers la classe MesureProtection"
+* vaccination 0..* TDDUIMLVaccination "Lien vers la classe Vaccination"
+* declarationEvenementIndesirable 0..* TDDUIMLDeclarationEvenementIndesirable "Lien vers la classe DeclarationEvenementIndesirable"
+* transmission 0..* TDDUIMLTransmission "Lien vers la classe Transmission"
+* prescription 0..* TDDUIMLPrescription "Lien vers la classe Prescription"
+* suiviEtatUsager 0..* TDDUIMLSuiviEtatUsager "Lien vers la classe SuiviEtatUsager"
+* sujetSante 0..* TDDUIMLSujetSante "Lien vers la classe SujetSante"
+* observation 0..* TDDUIMLObservation "Lien vers la classe Observation"
+* demandeAdmission 0..* TDDUIMLDemandeAdmission "Lien vers la classe DemandeAdmission"
  
 * adresse ^mustSupport = true
 * mobiliteUsager ^mustSupport = true

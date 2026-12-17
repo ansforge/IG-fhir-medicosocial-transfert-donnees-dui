@@ -9,7 +9,7 @@ Description: "Le projet personnalisé est un document co-construit par l'usager,
 * titreProjetPersonnalise 1..1 string "Titre du projet personnalisé." "Titre du projet personnalisé."
 * descriptionProjetPersonnalise 0..1 string "Description du projet personnalisé." "Description du projet personnalisé."
 * typeProjetPersonnalise 0..1 Coding "Type de projet personnalisé." "Type de projet personnalisé."
-* typeProjetPersonnalise from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j367-type-projet-personnalise-ms/$expand (preferred)
+* typeProjetPersonnalise from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j367-type-projet-personnalise-ms (preferred)
 * modaliteCommunicationProjetPersonnalise 0..1 string "Modalité de communication ou de transmission du projet personnalisé à l'usager et/ou à son entourage." "Modalité de communication ou de transmission du projet personnalisé à l'usager et/ou à son entourage."
 * accordUsagerProjetPersonnalise 0..* TDDUIMLAccord "Accord de l'usager et/ou de son entourage." "Accord de l'usager et/ou de son entourage."
 * accordStructureProjetPersonnalise 1..* TDDUIMLAccord "Accord de la structure." "Accord de la structure."
@@ -28,15 +28,17 @@ Description: "Le projet personnalisé est un document co-construit par l'usager,
 * dateFinMiseEnOeuvreProjetPersonnalise ^mustSupport = true
 * entrantProjetPersonnalise ^mustSupport = true
 
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
-* attente 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLAttente "Lien vers la classe Attente" "Lien vers la classe Attente"
-* bilan 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLBilan "Lien vers la classe Bilan" "Lien vers la classe Bilan"
-* prestationProjetPersonnalise 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPrestationProjetPersonnalise "Lien vers la classe PrestationProjetPersonnalise" "Lien vers la classe PrestationProjetPersonnalise"
-* action 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLAction "Lien vers la classe Action" "Lien vers la classe Action"
-* objectif 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLObjectif "Lien vers la classe Objectif" "Lien vers la classe Objectif"
-* besoin 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLBesoin "Lien vers la classe Besoin" "Lien vers la classe Besoin"
-* moyenRessource 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLMoyenRessource "Lien vers la classe MoyenRessource" "Lien vers la classe MoyenRessource"
-* statut 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
+// liens entre classes 
+
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager" 
+* attente 0..* TDDUIMLAttente "Lien vers la classe Attente" 
+* bilan 0..* TDDUIMLBilan "Lien vers la classe Bilan" 
+* prestationProjetPersonnalise 0..* TDDUIMLPrestationProjetPersonnalise "Lien vers la classe PrestationProjetPersonnalise"
+* action 0..* TDDUIMLAction "Lien vers la classe Action" 
+* objectif 0..* TDDUIMLObjectif "Lien vers la classe Objectif" 
+* besoin 0..* TDDUIMLBesoin "Lien vers la classe Besoin" 
+* moyenRessource 0..* TDDUIMLMoyenRessource "Lien vers la classe MoyenRessource" 
+* statut 1..1 TDDUIMLStatut "Lien vers la classe Statut" 
 
 * usager ^mustSupport = true
 * attente ^mustSupport = true

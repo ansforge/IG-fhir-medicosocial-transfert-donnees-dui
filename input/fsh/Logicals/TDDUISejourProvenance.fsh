@@ -15,6 +15,7 @@ Description: "Information sur le sejour dans l'ESSMS de provenance."
 * ESSMSProvenance ^mustSupport = true
 * dateEntreeESSMSProvenance ^mustSupport = true 
 
-* sejour 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLSejour "Lien vers la classe Sejour" "Lien vers la classe Sejour"
+// liens entre classes 
 
+* sejour 1..1 TDDUIMLSejour "Lien vers la classe Sejour"
 * sejour ^mustSupport = true

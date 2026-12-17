@@ -15,6 +15,8 @@ Description: "Déclaration d'événement indésirable due à des erreurs médica
 * qualificationEvenementIndesirable ^mustSupport = true
 * auteurDeclarationEvenementIndesirable ^mustSupport = true
 
-* usager 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLUsager "Lien vers la classe Usager" "Lien vers la classe Usager"
+// liens entre classes 
+
+* usager 1..1 TDDUIMLUsager "Lien vers la classe Usager"
 
 * usager ^mustSupport = true

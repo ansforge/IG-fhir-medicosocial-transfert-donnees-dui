@@ -6,11 +6,13 @@ Description: "Ligne de prescription rattachée à une prescription. Ce modèle e
 * . ^definition = "Ligne de prescription rattachée à une prescription."
 
 * medicament 1..1 Coding "Médicament prescrit." "Médicament prescrit."
-* medicament from tddui-medication
+* medicament from tddui-medication (preferred)
 * dateDebutPrescription 1..1 dateTime "Date de début de la prescription." "Date de début de la prescription."
 * dateFinPrescription 1..1 dateTime "Date de fin de la prescription." "Date de fin de la prescription."
 
-* prescription 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLPrescription "Lien vers la classe Prescription" "Lien vers la classe Prescription"
+// liens entre classes 
+
+* prescription 1..1 TDDUIMLPrescription "Lien vers la classe Prescription" 
 
 * medicament ^mustSupport = true
 * dateDebutPrescription ^mustSupport = true

@@ -27,11 +27,13 @@ Description: "L'objectif correspond au résultat à atteindre dans le cadre du p
 * strategieMiseEnOeuvreObjectif ^mustSupport = true
 * referentObjectif ^mustSupport = true
 
-* projetPersonnalise 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise" "Lien vers la classe ProjetPersonnalise"
-* action 0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLAction "Lien vers la classe Action" "Lien vers la classe Action"
-* besoin  0..* https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLBesoin "Lien vers la classe Besoin" "Lien vers la classe Besoin"
-* evaluation 0..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLEvaluation "Lien vers la classe Evaluation" "Lien vers la classe Evaluation"
-* statut 1..1 https://interop.esante.gouv.fr/ig/fhir/tddui/StructureDefinition/TDDUIMLStatut "Lien vers la classe Statut" "Lien vers la classe Statut"
+// liens entre classes 
+
+* projetPersonnalise 1..1 TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise" 
+* action 0..* TDDUIMLAction "Lien vers la classe Action"
+* besoin  0..* TDDUIMLBesoin "Lien vers la classe Besoin"
+* evaluation 0..1 TDDUIMLEvaluation "Lien vers la classe Evaluation" 
+* statut 1..1 TDDUIMLStatut "Lien vers la classe Statut" 
 
 
 * projetPersonnalise  ^mustSupport = true
