@@ -2,8 +2,6 @@ Logical: TDDUIMLPrestationProjetPersonnalise
 Id: TDDUIMLPrestationProjetPersonnalise
 Title: "TDDUIMLPrestationProjetPersonnalise"
 Description: "La prestation désigne ce qui doit être accompli ou fourni à l'usager. Elle peut être rattachée à une action."
-* . ^short = "La prestation désigne ce qui doit être accompli ou fourni à l'usager. Elle peut être rattachée à une action."
-* . ^definition = "La prestation désigne ce qui doit être accompli ou fourni à l'usager. Elle peut être rattachée à une action."
 
 * idPrestation 1..1 Identifier "Identifiant technique de la prestation projet personalisé obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \"PRES\" et de l'identifiant de la prestation projet personalisé dans le DUI (numPrestation) : idPrestation = 3+FINESS/identifiantLocalUsagerESSMS-PRES-numPrestation" "Identifiant technique de la prestation projet personalisé obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \"PRES\" et de l'identifiant de la prestation projet personalisé dans le DUI (numPrestation) : idPrestation = 3+FINESS/identifiantLocalUsagerESSMS-PRES-numPrestation"
 * titrePrestation 1..1 string "Titre de la prestation à utiliser." "Titre de la prestation à utiliser."
@@ -17,7 +15,7 @@ Description: "La prestation désigne ce qui doit être accompli ou fourni à l'u
 * typePrestation ^binding.extension[0].extension[0].url = "purpose"
 * typePrestation ^binding.extension[0].extension[0].valueCode = #preferred
 * typePrestation ^binding.extension[0].extension[1].url = "valueSet"
-* typePrestation ^binding.extension[0].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J284-PrestationsDirects_SERAFIN/FHIR/JDV-J284-PrestationsDirects-SERAFIN?vs"
+* typePrestation ^binding.extension[0].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J284-PrestationsDirects_SERAFIN/FHIR/JDV-J284-PrestationsDirects-SERAFIN"
 * typePrestation ^binding.extension[0].extension[2].url = "documentation"
 * typePrestation ^binding.extension[0].extension[2].valueMarkdown = "Cas d'usage SERAFIN"
 * typePrestation ^binding.extension[0].extension[3].url = "shortDoco"
@@ -27,7 +25,7 @@ Description: "La prestation désigne ce qui doit être accompli ou fourni à l'u
 * typePrestation ^binding.extension[1].extension[0].url = "purpose"
 * typePrestation ^binding.extension[1].extension[0].valueCode = #preferred
 * typePrestation ^binding.extension[1].extension[1].url = "valueSet"
-* typePrestation ^binding.extension[1].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J283-PrestationsIndirects_SERAFIN/FHIR/JDV-J283-PrestationsIndirects-SERAFIN?vs"
+* typePrestation ^binding.extension[1].extension[1].valueCanonical = "https://mos.esante.gouv.fr/NOS/JDV_J283-PrestationsIndirects_SERAFIN/FHIR/JDV-J283-PrestationsIndirects-SERAFIN"
 * typePrestation ^binding.extension[1].extension[2].url = "documentation"
 * typePrestation ^binding.extension[1].extension[2].valueMarkdown = "Cas d'usage SERAFIN"
 * typePrestation ^binding.extension[1].extension[3].url = "shortDoco"

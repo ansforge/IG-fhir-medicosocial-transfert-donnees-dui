@@ -2,8 +2,6 @@ Logical: TDDUIMLSujetSante
 Id: TDDUIMLSujetSante
 Title: "TDDUIMLSujetSante"
 Description: "Sujet de santé identifié chez un usager. Ce modèle est inspiré du modèle logique [FR LM Condition](https://ansforge.github.io/interop-IG-metier-document-core/main/ig/fr/StructureDefinition-FRLMCondition.html) de l'IG FR Core Document (modèle métier)"
-* . ^short = "Sujet de santé identifié chez un usager. Ce modèle est inspiré du modèle logique FR LM Condition de l'IG FR Core Document (modèle métier)"
-* . ^definition = "Sujet de santé identifié chez un usager."
 
 * dateDebutSujetSante 1..1 dateTime "Date de début de présence du sujet de santé chez l'usager." "Date de début de présence du sujet de santé chez l'usager."
 * dateFinSujetSante 1..1 dateTime "Date de fin de présence du sujet de santé chez l'usager." "Date de fin de présence du sujet de santé chez l'usager."

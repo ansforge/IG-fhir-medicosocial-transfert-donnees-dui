@@ -2,8 +2,6 @@ Logical: TDDUIMLParticipant
 Id: TDDUIMLParticipant
 Title: "TDDUIMLParticipant"
 Description: "Le Participant est une personne morale ou physique prenant part à l'événement. Si le participant est mandaté par une personne morale, la notion de Mandataire est indiquée par le lien vers le Professionnel.profession (code 307 - Mandataire judiciaire à la protection des majeurs (MJPM) : JDV_J01-XdsAuthorSpecialty-CISIS)."
-* . ^short = "Le Participant est une personne morale ou physique prenant part à l'événement. Si le participant est mandaté par une personne morale, la notion de Mandataire est indiquée par le lien vers le Professionnel.profession (code 307 - Mandataire judiciaire à la protection des majeurs (MJPM) : JDV_J01-XdsAuthorSpecialty-CISIS)."
-* . ^definition = "Le Participant est une personne morale ou physique prenant part à l'événement. Si le participant est mandaté par une personne morale, la notion de Mandataire est indiquée par le lien vers le Professionnel.profession (code 307 - Mandataire judiciaire à la protection des majeurs (MJPM) : JDV_J01-XdsAuthorSpecialty-CISIS)."
 
 * presenceParticipant 0..1 boolean "Indique la présence du participant à l'événement. true = participant présent false = participant absent" "Indique la présence du participant à l'événement. true = participant présent false = participant absent"
 * modeExerciceParticipantPP 0..1 Coding "Mode d'exercice de la personne physique. Le mode d'exercice décrit selon quelle modalité une activité est exercée au regard de l'évènement." "Mode d'exercice de la personne physique. Le mode d'exercice décrit selon quelle modalité une activité est exercée au regard de l'évènement."
@@ -17,7 +15,7 @@ Description: "Le Participant est une personne morale ou physique prenant part à
 * structureEnCharge ^mustSupport = true
 
 * participantProfessionnel 0..1 Base "Professionnel participant" "Regroupe les informations liées au professionnel participant."
-* participantProfessionnel.professionnel 0..1 TDDUIMLProfessionnel "Lien vers la classe Professionnel" "Lien vers la classe Professionnel"
+* participantProfessionnel.professionnel 1..1 TDDUIMLProfessionnel "Lien vers la classe Professionnel" "Lien vers la classe Professionnel"
 * participantProfessionnel.transportProfessionnel 0..1 TDDUIMLTransport "Transport du professionnel lors de l'évènement" "Transport du professionnel lors de l'évènement"
 
 * participantProfessionnel ^mustSupport = true

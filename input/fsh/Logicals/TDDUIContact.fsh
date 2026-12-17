@@ -5,9 +5,6 @@ Title: "TDDUIMLContact"
 Characteristics: #can-be-target
 Description: "Un contact peut être un membre de la famille ou un proche de l’Usager. Il peut s’agir par exemple d’un aidant, de la personne de confiance de l’Usager… Cet objet provient du MOS, il a été profilé pour ce volet." 
 
-* . ^short = "Un contact peut être un membre de la famille ou un proche de l’Usager. Il peut s’agir par exemple d’un aidant, de la personne de confiance de l’Usager…"
-* . ^definition = "Un contact peut être un membre de la famille ou un proche de l’Usager. Il peut s’agir par exemple d’un aidant, de la personne de confiance de l’Usager…"
-
 * role ^definition = "Rôle de la personne point de contact auprès d'une autre personne. Exemple dans le cas d'un usager, ce rôle indique si le point de contact est la personne à prévenir en cas d'urgence, la personne de confiance, etc." 
 * role ^short = "Rôle de la personne point de contact auprès d'une autre personne. Exemple dans le cas d'un usager, ce rôle indique si le point de contact est la personne à prévenir en cas d'urgence, la personne de confiance, etc."
 * role from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j384-role-membre-famille-ms (preferred)

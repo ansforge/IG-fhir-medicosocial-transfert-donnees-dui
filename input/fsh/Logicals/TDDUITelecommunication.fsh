@@ -3,8 +3,6 @@ Parent: https://interop.esante.gouv.fr/ig/mos/StructureDefinition/Telecommunicat
 Id: TDDUIMLTelecommunication
 Title: "TDDUIMLTelecommunication"
 Description: "Adresse de télécommunication à laquelle l’usager peut être contactée (téléphone, fax, e-mail, URL, etc.). Cet objet provient du MOS, il a été profilé pour ce volet."
-* . ^short = "Adresse de télécommunication à laquelle l’usager peut être contactée (téléphone, fax, e-mail, URL, etc.). Cet objet provient du MOS, il a été profilé pour ce volet."
-* . ^definition = "Adresse de télécommunication à laquelle l’usager peut être contactée (téléphone, fax, e-mail, URL, etc.). Cet objet provient du MOS, il a été profilé pour ce volet."
 
 * canal 1..1 
 * canal from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j396-canal-communication-ms (preferred)

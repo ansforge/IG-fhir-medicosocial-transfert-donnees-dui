@@ -2,11 +2,9 @@ Logical: TDDUIMLDetailPrestation
 Id: TDDUIMLDetailPrestation
 Title: "TDDUIMLDetailPrestation"
 Description: "Détails de la prestation pour préciser l'orientation."
-* . ^short = "Détails de la prestation pour préciser l'orientation."
-* . ^definition = "Détails de la prestation pour préciser l'orientation."
 
 * temporaliteAccueil 0..1 Coding "Fréquence d'accueil lors d'une prise en charge en ESSMS." "Fréquence d'accueil lors d'une prise en charge en ESSMS. "
-* temporaliteAccueil from https://mos.esante.gouv.fr/NOS/JDV_J30-TemporaliteAccueil-ROR/FHIR/JDV-J30-TemporaliteAccueil-ROR?vs (preferred)
+* temporaliteAccueil from https://mos.esante.gouv.fr/NOS/JDV_J30-TemporaliteAccueil-ROR/FHIR/JDV-J30-TemporaliteAccueil-ROR (preferred)
 * precisionOrientation 0..1 CodeableConcept "Précision de l'orientation à renseigner en fonction du type de droit." "Précision de l'orientation à renseigner en fonction du type de droit."
 * precisionOrientation from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j408-orientation-ms (preferred)
 * accueilSequentiel 0..1 boolean "Indique si l’unité accepte d’accueillir des personnes en situation de handicap de façon séquentielle, c'est à dire sur une partie de la semaine. false = L'unité n'accepte pas l'accueil séquentiel true = L'unité accepte l'accueil séquentiel" "Indique si l’unité accepte d’accueillir des personnes en situation de handicap de façon séquentielle, c'est à dire sur une partie de la semaine. false = L'unité n'accepte pas l'accueil séquentiel true = L'unité accepte l'accueil séquentiel"

@@ -2,8 +2,6 @@ Logical: TDDUIMLTransmission
 Id: TDDUIMLTransmission
 Title: "TDDUIMLTransmission"
 Description: "Information consignée dans le cadre du suivi de l'usager afin d'assurer la continuité de son accompagnement. Elle permet de documenter un fait, son contexte de survenue et ses éventuelles conséquences. "
-* . ^short = "Transmission"
-* . ^definition = "Information consignée dans le cadre du suivi de l'usager afin d'assurer la continuité de son accompagnement. Elle permet de documenter un fait, son contexte de survenue et ses éventuelles conséquences. "
 
 * lieuTransmission 0..1 Coding "Lieu de réalisation du fait. Jeu(x) de valeur(s) associé(s) : en cours de construction." "Lieu de la transmission. Jeu(x) de valeur(s) associé(s) : en cours de construction."
 * horsEtablissement 0..1 boolean "Indique si le fait a eu lieu dans l'établissement ou hors de l'établissement : true = Hors établissement false = Dans l'établissement" "Indique si le fait a eu lieu dans l'établissement ou hors de l'établissement : 

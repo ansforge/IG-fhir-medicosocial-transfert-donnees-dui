@@ -3,8 +3,6 @@ Parent : https://interop.esante.gouv.fr/ig/mos/StructureDefinition/Observation
 Id: TDDUIMLObservation
 Title: "TDDUIMLObservation"
 Description: "Résultat d’une mesure médicale (résultat d'examen de laboratoire, signe vital…). Cet objet provient du MOS, il a été profilé pour ce volet."
-* . ^short = "Résultat d’une mesure médicale (résultat d'examen de laboratoire, signe vital…)."
-* . ^definition = "Résultat d’une mesure médicale (résultat d'examen de laboratoire, signe vital…)."
 
 * datePertinence 1..1
 * datePertinence ^mustSupport = true

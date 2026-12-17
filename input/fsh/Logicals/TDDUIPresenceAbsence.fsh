@@ -2,8 +2,6 @@ Logical: TDDUIMLPresenceAbsence
 Id: TDDUIMLPresenceAbsence
 Title: "TDDUIMLPresenceAbsence"
 Description: "La classe PresenceAbsence indique si l'usager est présent ou absent."
-* . ^short = "La classe PresenceAbsence indique si l'usager est présent ou absent."
-* . ^definition = "La classe PresenceAbsence indique si l'usager est présent ou absent."
 
 * idPresenceAbsenceUsager 1..1 Identifier "Identifiant technique de présence/absence obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de deux caractères \"PA\" et du numéro de présence/absence dans le DUI (numPresenceAbsenceUsager) : idPresenceAbsenceUsager = 3+FINESS/identifiantLocalUsagerESSMS-PA-numPresenceAbsenceUsager" "Identifiant technique de présence/absence obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de deux caractères \"PA\" et du numéro de présence/absence dans le DUI (numPresenceAbsenceUsager) : idPresenceAbsenceUsager = 3+FINESS/identifiantLocalUsagerESSMS-PA-numPresenceAbsenceUsager"
 * typePresenceAbsence 1..1 Coding "Type de déclaration : Présence ou Absence." "Type de déclaration : Présence ou Absence."

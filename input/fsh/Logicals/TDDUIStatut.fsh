@@ -2,8 +2,6 @@ Logical: TDDUIMLStatut
 Id: TDDUIMLStatut
 Title: "TDDUIMLStatut"
 Description: "Cette classe décrit le statut des ressources (Evenement, Evaluation, Projet personnalisé, ...)."
-* . ^short = "Cette classe décrit le statut des ressources (Evenement, Evaluation, Projet personnalisé, ...)."
-* . ^definition = "Cette classe décrit le statut des ressources (Evenement, Evaluation, Projet personnalisé, ...)."
 
 * statut 1..1 Coding "Statut de la ressource impactée." "Statut de la ressource impactée."
 * statut from https://mos.esante.gouv.fr/NOS/JDV_J281-StatutsRessourcesMS/FHIR/JDV-J281-StatutsRessourcesMS (preferred)

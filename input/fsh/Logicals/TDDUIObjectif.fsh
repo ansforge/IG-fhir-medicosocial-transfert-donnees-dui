@@ -2,8 +2,6 @@ Logical: TDDUIMLObjectif
 Id: TDDUIMLObjectif
 Title: "TDDUIMLObjectif"
 Description: "L'objectif correspond au résultat à atteindre dans le cadre du projet personnalisé. Il peut être rattaché au besoin."
-* . ^short = "L'objectif correspond au résultat à atteindre dans le cadre du projet personnalisé. Il peut être rattaché au besoin."
-* . ^definition = "L'objectif correspond au résultat à atteindre dans le cadre du projet personnalisé. Il peut être rattaché au besoin."
 
 * idObjectif 1..1 Identifier "Identifiant technique de l'objectif obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \"OBJE\" et de l'identifiant de l'objectif dans le DUI (numObjectif) : idObjectif = 3+FINESS/identifiantLocalUsagerESSMS-OBJE-numObjectif" "Identifiant technique de l'objectif obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \"OBJE\" et de l'identifiant de l'objectif dans le DUI (numObjectif) : idObjectif = 3+FINESS/identifiantLocalUsagerESSMS-OBJE-numObjectif"
 * titreObjectif 1..1 string "Titre de l'objectif." "Titre de l'objectif."

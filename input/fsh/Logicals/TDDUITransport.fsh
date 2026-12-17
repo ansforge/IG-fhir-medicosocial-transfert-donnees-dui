@@ -2,8 +2,6 @@ Logical: TDDUIMLTransport
 Id: TDDUIMLTransport
 Title: "TDDUIMLTransport"
 Description: "Classe générique socle décrivant le transport d’une personne physique (professionnel, usger) lors d’un évènement."
-* . ^short = "Classe générique socle décrivant le transport d’une personne physique (professionnel, usger) lors d’un évènement."
-* . ^definition = "Classe générique socle décrivant le transport d’une personne physique (professionnel, usger) lors d’un évènement."
 
 * idTrajet 1..1 Identifier "L'identifiant technique du transport est obtenu dans ce contexte par par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de cinq caractères \"TPPat\" et du numéro de transport de l'usager dans le DUI (idTransport) : idTrajet = 3+FINESS/identifiantLocalUsagerESSMS-TPPat-idTransport" "L'identifiant technique du transport est obtenu dans ce contexte par par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de cinq caractères \"TPPat\" et du numéro de transport de l'usager dans le DUI (idTransport) : idTrajet = 3+FINESS/identifiantLocalUsagerESSMS-TPPat-idTransport"
 * typeTransport 0..1 Coding "Type de transport." "Type de transport."

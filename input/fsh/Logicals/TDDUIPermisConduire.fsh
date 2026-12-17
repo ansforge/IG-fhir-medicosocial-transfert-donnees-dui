@@ -2,8 +2,6 @@ Logical: TDDUIMLPermisConduire
 Id: TDDUIMLPermisConduire
 Title: "TDDUIMLPermisConduire"
 Description: "Permis de conduire de l’usager."
-* . ^short = "Permis de conduire de l’usager."
-* . ^definition = "Permis de conduire de l’usager."
 
 * numPermisConduire 0..1 Identifier "Numéro du permis de conduire de l'usager." "Numéro du permis de conduire de l'usager."
 * categorie 0..1 Coding "Catégorie du permis de conduire." "Catégorie du permis de conduire."

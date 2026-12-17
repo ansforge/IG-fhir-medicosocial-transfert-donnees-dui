@@ -5,9 +5,6 @@ Title: "TDDUIMLVieQuotidienne"
 Characteristics: #can-be-target
 Description: "Informations relatives à la vie quotidienne de l'usager. Cet objet provient du MOS, il a été profilé pour ce volet." 
 
-* . ^short = "Informations relatives à la vie quotidienne de l'usager."
-* . ^definition = "Informations relatives à la vie quotidienne de l'usager."
-
 * situationVieQuotidienne 0..1
 * situationVieQuotidienne from https://mos.esante.gouv.fr/NOS/JDV_J176-SituationVieQuotidienne-MDPH/FHIR/JDV-J176-SituationVieQuotidienne-MDPH (preferred)
 * situationVieQuotidienne ^mustSupport = true

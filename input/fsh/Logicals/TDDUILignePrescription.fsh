@@ -2,8 +2,6 @@ Logical: TDDUIMLLignePrescription
 Id: TDDUIMLLignePrescription
 Title: "TDDUIMLLignePrescription"
 Description: "Ligne de prescription rattachée à une prescription. Ce modèle est inspiré du modèle logique [FR LM Medication Prescription](https://ansforge.github.io/interop-IG-metier-document-core/main/ig/fr/StructureDefinition-FRLMPrescriptionItem.html) de l'IG FR Core Document (modèle métier)"
-* . ^short = "Ligne de prescription rattachée à une prescription. Ce modèle est inspiré du modèle logique FR LM Medication Prescription de l'IG FR Core Document (modèle métier)"
-* . ^definition = "Ligne de prescription rattachée à une prescription."
 
 * medicament 1..1 Coding "Médicament prescrit." "Médicament prescrit."
 * medicament from tddui-medication (preferred)

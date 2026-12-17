@@ -3,8 +3,6 @@ Parent: https://interop.esante.gouv.fr/ig/mos/StructureDefinition/EntiteGeograph
 Id: TDDUIMLEntiteGeographique
 Title: "TDDUIMLEntiteGeographique"
 Description: "Pour ce volet l'Entité Géographique est une personne morale."
-* . ^short = "Pour ce volet l'Entité Géographique est une personne morale."
-* . ^definition = "Pour ce volet l'Entité Géographique est une personne morale."
 
 * idNat_Struct 1..1 Identifier "Identification nationale de l'Entité géographique. Cette identification est obtenue par la concaténation du type d'identifiant national de structure (provenant de la nomenclature TRE_G07-TypeIdentifiantStructure) et de l'identifiant de la structure: ** 3 + N° SIRET (pour les établissements qui ne sont pas de santé)." "Identification nationale de l'Entité géographique. Cette identification est obtenue par la concaténation du type d'identifiant national de structure (provenant de la nomenclature [TRE_G07-TypeIdentifiantStructure](https://mos.esante.gouv.fr/NOS/TRE_G07-TypeIdentifiantStructure/FHIR/TRE-G07-TypeIdentifiantStructure/)) et de l'identifiant de la structure: ** 3 + N° SIRET (pour les établissements qui ne sont pas de santé)."
 

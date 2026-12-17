@@ -15,6 +15,7 @@ class "[[StructureDefinition-TDDUIMLProjetPersonnalise.html ProjetPersonnalise]]
     dateDebutMiseEnOeuvreProjetPersonnalise : dateTime [0..1]
     dateFinMiseEnOeuvreProjetPersonnalise : dateTime [0..1]
     entrantProjetPersonnalise : base64Binary [0..*]
+    statut : Statut [1..1]
 }
 
 class "[[StructureDefinition-TDDUIMLBilan.html Bilan]]" as Bilan #LightYellow {
@@ -42,6 +43,8 @@ class "[[StructureDefinition-TDDUIMLPrestationProjetPersonnalise.html Prestation
     dateDebutPrestation : dateTime [0..1]
     dateFinPrestation : dateTime [0..1]
     pieceJointePrestation : base64Binary [0..*]
+    statut : Statut [1..1]
+    evaluation : Evaluation [0..1]
 }
 
 class "[[StructureDefinition-TDDUIMLAttente.html Attente]]" as Attente #LightYellow {
@@ -62,6 +65,8 @@ class "[[StructureDefinition-TDDUIMLObjectif.html Objectif]]" as Objectif #Light
     resultatAttenduObjectif : string [0..1]
     strategieMiseEnOeuvreObjectif : string [0..1]
     referentObjectif : TDDUIMLProfessionnel [0..1]
+    statut : Statut [1..1]
+    evaluation : Evaluation [0..1]
 }
 
 class "[[StructureDefinition-TDDUIMLBesoin.html Besoin]]" as Besoin #LightYellow {
@@ -81,6 +86,7 @@ class "[[StructureDefinition-TDDUIMLMoyenRessource.html MoyenRessource]]" as Moy
     dateDebutMoyenRessource : dateTime [0..1]
     dateFinMoyenRessource : dateTime [0..1]
     pieceJointeMoyenRessource : base64Binary [0..*]
+    evaluation : Evaluation [0..1]
 }
 
 class "[[StructureDefinition-TDDUIMLAction.html Action]]" as Action #LightYellow {
@@ -93,44 +99,27 @@ class "[[StructureDefinition-TDDUIMLAction.html Action]]" as Action #LightYellow
     resultatAttenduAction : string [0..1]
     referentAction : TDDUIMLProfessionnel [0..1]
     pieceJointeAction : base64Binary [0..*]
+    statut : Statut [1..1]
+    evaluation : Evaluation [0..*]
+
 }
 
-class "[[StructureDefinition-TDDUIMLEvaluation.html Evaluation]]" as Evaluation #LightGray
-
-class "[[StructureDefinition-TDDUIMLDetailEvaluation.html DetailEvaluation]]" as DetailEvaluation #LightGray
-
-class "[[StructureDefinition-TDDUIMLStatut.html Statut]]" as Statut #Snow {
-    statut : Coding [1..1]
-    motifNonRealisation : Coding [0..1]
-    dateStatut : dateTime [0..1]
-    auteur : TDDUIMLprofessionnel [0..1]
-}
-
-Usager "1" -- "*" Evaluation
 ProjetPersonnalise "*" -u- "1" Usager
+
+ProjetPersonnalise "1" -- "*" Besoin
+ProjetPersonnalise "1" -- "*" Objectif
+ProjetPersonnalise "1" -- "1" Action
+ProjetPersonnalise "1" -- "*" MoyenRessource
+ProjetPersonnalise "1" -- "*" PrestationProjetPersonnalise
+
+
+Besoin "*" -r- "*" Objectif
+Objectif "*" -r- "*" Action
+Action "*" -d- "*" MoyenRessource
+Action "0..1" -r- "*" PrestationProjetPersonnalise
+
 ProjetPersonnalise "1" -l- "*" Attente
 ProjetPersonnalise "1" -r- "*" Bilan
-ProjetPersonnalise "1" -r- "*" PrestationProjetPersonnalise
-ProjetPersonnalise "1" -- "*" Objectif
-ProjetPersonnalise "1" -- "*" Besoin
-ProjetPersonnalise "1" -- "*" MoyenRessource
-ProjetPersonnalise "1" -- "1" Statut
-ProjetPersonnalise "1" -- "1" Action
 Bilan "1" -r- "*" SynthesePreparationBilan
-PrestationProjetPersonnalise "1" -- "0..1" Evaluation
-PrestationProjetPersonnalise "1" -- "1" Statut
-PrestationProjetPersonnalise "*" -- "0..1" Action
-Objectif "*" -- "*" Besoin
-Objectif "1" -- "0..1" Evaluation
-Objectif "1" -- "1" Statut
-Objectif "*" -- "*" Action
-MoyenRessource "1" -- "0..1" Evaluation
-MoyenRessource "*" -- "*" Action
-Evaluation "0..1" -- "*" DetailEvaluation
-Evaluation "1" -- "*" Statut
-Action "1" -- "1" Statut
-Action "0" -- "*" Evaluation
-
-Besoin -[hidden]- Evaluation
 
 @enduml

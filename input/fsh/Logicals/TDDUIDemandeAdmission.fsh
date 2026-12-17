@@ -2,8 +2,6 @@ Logical: TDDUIMLDemandeAdmission
 Id: TDDUIMLDemandeAdmission   
 Title: "TDDUIMLDemandeAdmission"
 Description: "Demande d'admission en ESSMS par l'usager"
-* . ^short = "Demande d'admission en ESSMS par l'usager"
-* . ^definition = "Demande d'admission en ESSMS par l'usager"
 
 * idDemandeAdmission 1..1 Identifier "Identifiant métier unique de la demande d'admission en ESSMS." "Identifiant métier unique de la demande d'admission en ESSMS."
 * structureDemandeAdmission 1..1 TDDUIMLEntiteJuridique "ESSMS auprès duquel l'usager a fait sa demande d'admission." "ESSMS auprès duquel l'usager a fait sa demande d'admission."

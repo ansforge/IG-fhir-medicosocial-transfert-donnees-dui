@@ -2,8 +2,6 @@ Logical: TDDUIMLEvenement
 Id: TDDUIMLEvenement
 Title: "TDDUIMLEvenement"
 Description: "Evènements liés à la prise en charge de l’usager dans une structure ESSMS. Les classes EntiteJuridique, Lieu et Professionnel sont issues du MOS et sont profilées pour ce volet."
-* . ^short = "Evènements liés à la prise en charge de l’usager dans une structure ESSMS. Les classes EntiteJuridique, Lieu et Professionnel sont issues du MOS et sont profilées pour ce volet."
-* . ^definition = "Evènements liés à la prise en charge de l’usager dans une structure ESSMS. Les classes EntiteJuridique, Lieu et Professionnel sont issues du MOS et sont profilées pour ce volet."
 
 * idEvenement 1..1 Identifier "Identifiant technique de l’évènement obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de trois caractères \"EVN\" et du numéro de l’évènement dans le DUI (numEvenement) : idEvenement = 3+FINESS/identifiantLocalUsagerESSMS-EVN-numEvenement" "Identifiant technique de l’évènement obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de trois caractères \"EVN\" et du numéro de l’évènement dans le DUI (numEvenement) : idEvenement = 3+FINESS/identifiantLocalUsagerESSMS-EVN-numEvenement"
 * typeEvenement 0..* CodeableConcept "Type de l'événement" "Type de l'événement"
@@ -131,7 +129,7 @@ false = refus de l'usager"""
 * suiviEtatUsager ^mustSupport = true
 * vaccination ^mustSupport = true 
 
-* typeEvenement obeys typeEvenement-SSIAD-1 and typeEvenement-AUTRE-1 and typeEvenement-RAMA-1 and typeEvenement-RAMA-2
+* typeEvenement obeys typeEvenement-SSIAD-1 and typeEvenement-AUTRE-1 and typeEvenement-RAMA
 * detailTypeRessourceUtilisee obeys detailTypeRessourceUtilisee-jdv-immobilier and detailTypeRessourceUtilisee-jdv-materiel
 
 // Contraintes métier
@@ -145,13 +143,10 @@ Invariant: typeEvenement-AUTRE-1
 Description: "Autres cas d'usage : l'élément typeEvenement doit contenir un code issu de la terminologie Serafin correspondant aux familles 2-PrestationDirecte et 3-PrestationIndirecte (JDV-J284-PrestationsDirects_SERAFIN, JDV-J283-PrestationsIndirects_SERAFIN) et/ou un texte non structuré véhiculant les autres types d'évènements."
 Severity: #error
 
-Invariant: typeEvenement-RAMA-1
-Description: "Pour le cas d'usage RAMA, si typeEvenement est une prise en charge en soins cognitifs, les valeurs possibles sont Atelier mémoire, Atelier lecture, Activité physique, Réminiscence, Repas thérapeutiques, Atelier cuisine, Orthophonie"
+Invariant: typeEvenement-RAMA
+Description: "Pour le cas d'usage RAMA, les jeux de valeurs sont en cours de construction."
 Severity: #error
 
-Invariant: typeEvenement-RAMA-2
-Description: "Pour le cas d'usage RAMA, si typeEvenement est une consultation personnalisée, les valeurs possibles sont Dermatologie, Gériatrie, Cardiologie, Psychiatrie, Soins palliatifs, Chirurgie dentaire, Diabétologie, Médecine générale, Néphrologie, Neurologie, Oncologie, Ophtalmologie, ORL, Pneumologie, Soins dentaires, Urgence/régulation (appel au 15), Soins Médicaux et de Réadaptation (demande d'avis auprès d'un médecin rééducateur fonctionnel)"
-Severity: #error
 
 Invariant: detailTypeRessourceUtilisee-jdv-materiel
 Description: "Lorsque typeRessourceUtilisee = Matériel spécialisé, le JDV autorisé est le JDV_DetailMaterielSpecialise_CISIS (https://smt.esante.gouv.fr/fhir/ValueSet/jdv-detail-materiel-specialise-cisis)."

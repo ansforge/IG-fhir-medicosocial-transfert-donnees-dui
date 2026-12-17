@@ -3,8 +3,6 @@ Parent: https://interop.esante.gouv.fr/ig/mos/StructureDefinition/Adresse
 Id: TDDUIMLAdresse
 Title: "TDDUIMLAdresse"
 Description: "Adresse géopostale. Un emplacement auquel l’usager peut être trouvé, d'après la norme AFNOR NF Z10-011. Cet objet provient du MOS, il a été profilé pour ce volet."
-* . ^short = "Adresse géopostale. Un emplacement auquel l’usager peut être trouvé, d'après la norme AFNOR NF Z10-011."
-* . ^definition = "Adresse géopostale. Un emplacement auquel l’usager peut être trouvé, d'après la norme AFNOR NF Z10-011."
 
 * type 0..1 
 * type from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j409-type-adresse-ms (preferred)

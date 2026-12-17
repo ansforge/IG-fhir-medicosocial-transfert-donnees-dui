@@ -2,8 +2,6 @@ Logical: TDDUIMLSejourProvenance
 Id: TDDUIMLSejourProvenance
 Title: "TDDUIMLSejourProvenance"
 Description: "Information sur le sejour dans l'ESSMS de provenance."
-* . ^short = "Information sur le sejour dans l'ESSMS de provenance."
-* . ^definition = "Information sur le sejour dans l'ESSMS de provenance."
 
 * typeProvenance 0..1 Coding "Type de la structure de provenance. Jeu(x) de valeur(s) associé(s) : en cours de construction." "Type de la structure de provenance. Jeu(x) de valeur(s) associé(s) : en cours de construction."
 * numeroDossierESSMSProvenance 0..1 Identifier "Numéro de dossier administratif dans l'ESSMS de provenance." "Numéro de dossier administratif dans l'ESSMS de provenance."

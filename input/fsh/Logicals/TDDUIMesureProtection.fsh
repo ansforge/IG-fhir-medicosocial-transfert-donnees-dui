@@ -3,8 +3,6 @@ Parent: https://interop.esante.gouv.fr/ig/mos/StructureDefinition/MesureProtecti
 Id: TDDUIMLMesureProtection
 Title: "TDDUIMLMesureProtection"
 Description: "Décision du juge des tutelles de désigner une personne morale ou physique en vue de lui confier des responsabilités normalement exercées par la personne majeure pour protéger ses biens. Cet objet provient du MOS, il a été profilé pour ce volet."
-* . ^short = "Décision du juge des tutelles de désigner une personne morale ou physique en vue de lui confier des responsabilités normalement exercées par la personne majeure pour protéger ses biens."
-* . ^definition = "Décision du juge des tutelles de désigner une personne morale ou physique en vue de lui confier des responsabilités normalement exercées par la personne majeure pour protéger ses biens."
 
 * typeMesureProtection ^definition = "Type de mesure de protection (tuteur, curateur, ...). Nomenclature(s) associée(s) : à définir (Tutelle, Curatelle, Habilitation familiale, Sauvegarde de justice, Autre)."
 * typeMesureProtection ^short = "Type de mesure de protection (tuteur, curateur, ...). Nomenclature(s) associée(s) : à définir (Tutelle, Curatelle, Habilitation familiale, Sauvegarde de justice, Autre)."

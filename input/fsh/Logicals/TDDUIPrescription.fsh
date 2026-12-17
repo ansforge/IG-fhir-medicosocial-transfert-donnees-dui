@@ -2,8 +2,6 @@ Logical: TDDUIMLPrescription
 Id: TDDUIMLPrescription
 Title: "TDDUIMLPrescription"
 Description: "Prescription de l'usager. Ce modèle est inspiré du modèle logique [FR LM Medication Prescription](https://ansforge.github.io/interop-IG-metier-document-core/main/ig/fr/StructureDefinition-FRLMPrescriptionItem.html) de l'IG FR Core Document (modèle métier)"
-* . ^short = "Prescription de l'usager. Ce modèle est inspiré du modèle logique FR LM Medication Prescription de l'IG FR Core Document (modèle métier)"
-* . ^definition = "Prescription de l'usager."
 
 * datePrescription 1..1 dateTime "Date de la prescription." "Date de la prescription."
 * auteurPrescription 0..1 TDDUIMLProfessionnel "Auteur de la prescription." "Auteur de la prescription."

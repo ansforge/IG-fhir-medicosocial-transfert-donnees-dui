@@ -2,8 +2,6 @@ Logical: TDDUIMLDroitPrestation
 Id: TDDUIMLDroitPrestation
 Title: "TDDUIMLDroitPrestation"
 Description: "Ensemble des dispositifs prévus par le Code de l'Action Sociale et des Familles, le Code de l'Education, le Code de la Sécurité Sociale et le Code de la Route auxquels la décision de la CDAPH peut donner accès."
-* . ^short = "Ensemble des dispositifs prévus par le Code de l'Action Sociale et des Familles, le Code de l'Education, le Code de la Sécurité Sociale et le Code de la Route auxquels la décision de la CDAPH peut donner accès."
-* . ^definition = "Ensemble des dispositifs prévus par le Code de l'Action Sociale et des Familles, le Code de l'Education, le Code de la Sécurité Sociale et le Code de la Route auxquels la décision de la CDAPH peut donner accès."
 
 * idDroitPrestation 1..1 Identifier "Identifiant du droit ou de la prestation." "Identifiant du droit ou de la prestation."
 * numeroAllocataire 0..1 Identifier "Numéro d’allocataire pour le droit ou la prestation." "Numéro d’allocataire pour le droit ou la prestation."

@@ -21,7 +21,6 @@
 | Usager.VieQuotidienne.compositionFoyer | Cardinalité |0..1|0..*|
 | Usager.personne.paysNationalite | Cardinalité |0..1|0..*|
 | Usager.personne.causeMortalite | Cardinalité |0..1|0..*|
-| Usager.personne.dateDeces | Type |date|dateTime|
 |Usager.DossierPersonnePriseCharge | Cardinalité | 1..1 | 0..1|
 | Adresse.internationalPays | Type |string|Coding|
 | Telecommunication.utilisation | Type |string|Coding|

@@ -2,11 +2,9 @@ Logical: TDDUIMLAction
 Id: TDDUIMLAction
 Title: "TDDUIMLAction"
 Description: "L'action est un acte mené dans le cadre du projet personnalisé. Elle peut être ratachée à un ou plusieurs objectifs."
-* . ^short = "L'action est un acte mené dans le cadre du projet personnalisé. Elle peut être ratachée à un ou plusieurs objectifs."
-* . ^definition = "L'action est un acte mené dans le cadre du projet personnalisé. Elle peut être ratachée à un ou plusieurs objectifs."
 
-* idAction 1..1 Identifier "Identifiant technique de l'action obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \"ACTI\" et de l'identifiant de l'action dans le DUI (numAction) : idAction = 3+FINESS/identifiantLocalUsagerESSMS-ACTI-numAction" """
-Identifiant technique de l'action obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \"ACTI\" et de l'identifiant de l'action dans le DUI (numAction) : idAction = 3+FINESS/identifiantLocalUsagerESSMS-ACTI-numAction
+* idAction 1..1 Identifier "Identifiant de l'action obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \"ACTI\" et de l'identifiant de l'action dans le DUI (numAction) : idAction = 3+FINESS/identifiantLocalUsagerESSMS-ACTI-numAction" """
+Identifiant de l'action obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \"ACTI\" et de l'identifiant de l'action dans le DUI (numAction) : idAction = 3+FINESS/identifiantLocalUsagerESSMS-ACTI-numAction
 """
 * titreAction 1..1 string "Titre de l'action à mener." "Titre de l'action à mener."
 * descriptionAction 0..1 string "Description de l'action à mener." "Description de l'action à mener."
