@@ -5,12 +5,27 @@ Description: "Détails de la prestation pour préciser l'orientation."
 
 * temporaliteAccueil 0..1 Coding "Fréquence d'accueil lors d'une prise en charge en ESSMS." "Fréquence d'accueil lors d'une prise en charge en ESSMS. "
 * temporaliteAccueil from https://mos.esante.gouv.fr/NOS/JDV_J30-TemporaliteAccueil-ROR/FHIR/JDV-J30-TemporaliteAccueil-ROR (preferred)
+* temporaliteAccueil ^mustSupport = true
+* temporaliteAccueil obeys temporaliteAccueil-CategorieDroitPrestation and temporaliteAccueil-TypeDroitPrestation
+
 * precisionOrientation 0..1 CodeableConcept "Précision de l'orientation à renseigner en fonction du type de droit." "Précision de l'orientation à renseigner en fonction du type de droit."
 * precisionOrientation from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j408-orientation-ms (preferred)
+* precisionOrientation ^mustSupport = true
+* precisionOrientation obeys precisionOrientation-1 and precisionOrientation-2 and precisionOrientation-3 and precisionOrientation-4 and precisionOrientation-5
+
 * accueilSequentiel 0..1 boolean "Indique si l’unité accepte d’accueillir des personnes en situation de handicap de façon séquentielle, c'est à dire sur une partie de la semaine. false = L'unité n'accepte pas l'accueil séquentiel true = L'unité accepte l'accueil séquentiel" "Indique si l’unité accepte d’accueillir des personnes en situation de handicap de façon séquentielle, c'est à dire sur une partie de la semaine. false = L'unité n'accepte pas l'accueil séquentiel true = L'unité accepte l'accueil séquentiel"
+* accueilSequentiel ^mustSupport = true
+
 * formation 0..1 string "Formation proposée" "Formation proposée"
+* formation ^mustSupport = true
+* formation obeys formation
+
 * frequence 0..1 Quantity "Fréquence de versement dans le cas d’une aide sociale." "Fréquence de versement dans le cas d’une aide sociale."
+* frequence ^mustSupport = true
+
 * montantAttribue 0..1 Money "Montant attribué dans le cas d’une aide sociale." "Montant attribué dans le cas d’une aide sociale."
+* montantAttribue ^mustSupport = true
+
 * qualificationOrientation 1..1 Coding "Il existe deux types d’orientation : - Orientation cible (appelée aussi orientation hors contrainte de l’offre, théorique ou idéale) : qualification d'une décision basée uniquement sur les attentes et les besoins évalués de la personne et considérée par l'équipe pluridisciplinaire ou la CDAPH comme la réponse la plus adaptée à ces attentes et besoins sans prendre en compte la réalité de l'offre disponible. - Orientation alternative lorsqu'elle est partiellement adaptée au regard des attentes et des besoins évalués de la personne, mais qu'elle prend bien en compte la réalité de l'offre disponible et qu'elle a ainsi plus de chance d'être mise en oeuvre (appelée aussi \"orientation par défaut\")."  """
 Il existe deux types d’orientation : 
 
@@ -19,27 +34,17 @@ Il existe deux types d’orientation :
 - Orientation alternative lorsqu'elle est partiellement adaptée au regard des attentes et des besoins évalués de la personne, mais qu'elle prend bien en compte la réalité de l'offre disponible et qu'elle a ainsi plus de chance d'être mise en oeuvre (appelée aussi \"orientation par défaut\").
 """
 * qualificationOrientation from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j404-qualification-orientation-ms (preferred)
-* structureAccueil 0..* TDDUIMLEntiteJuridique "Représente le ou les ESSMS désigné(s) par la CDAPH comme étant susceptible d'accueillir l'individu en situation de handicap." "Représente le ou les ESSMS désigné(s) par la CDAPH comme étant susceptible d'accueillir l'individu en situation de handicap."
+* qualificationOrientation ^mustSupport = true
 
-* formation obeys formation
-* precisionOrientation obeys precisionOrientation-1 and precisionOrientation-2 and precisionOrientation-3 and precisionOrientation-4 and precisionOrientation-5
-* temporaliteAccueil obeys temporaliteAccueil-CategorieDroitPrestation and temporaliteAccueil-TypeDroitPrestation
+* structureAccueil 0..* TDDUIMLEntiteJuridique "Représente le ou les ESSMS désigné(s) par la CDAPH comme étant susceptible d'accueillir l'individu en situation de handicap." "Représente le ou les ESSMS désigné(s) par la CDAPH comme étant susceptible d'accueillir l'individu en situation de handicap."
+* structureAccueil ^mustSupport = true
 
 // liens entre classes 
 
 * droitPrestation 1..1 TDDUIMLDroitPrestation "Lien vers la classe DroitPrestation"
-* prisesCharge 0..* TDDUIMLPriseCharge "Lien vers la classe PriseCharge"
-
-* temporaliteAccueil ^mustSupport = true
-* precisionOrientation ^mustSupport = true
-* accueilSequentiel ^mustSupport = true
-* formation ^mustSupport = true
-* frequence ^mustSupport = true
-* montantAttribue ^mustSupport = true
-* qualificationOrientation ^mustSupport = true
-* structureAccueil ^mustSupport = true
-
 * droitPrestation ^mustSupport = true
+
+* prisesCharge 0..* TDDUIMLPriseCharge "Lien vers la classe PriseCharge"
 * prisesCharge ^mustSupport = true
 
 //Contraintes métier

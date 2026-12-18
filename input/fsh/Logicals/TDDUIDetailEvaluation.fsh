@@ -10,6 +10,8 @@ Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation
 """ 
 
 * champsEvalue 1..1 Coding "Critère d'évaluation de la grille." "Critère d'évaluation de la grille." 
+* champsEvalue ^mustSupport = true
+
 * champsEvalue ^binding.strength = #preferred
 * champsEvalue ^binding.description = "Jeu(x) de valeur(s) associé(s) : un jeu de valeur par type d'évaluation."
 
@@ -66,22 +68,20 @@ Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation
 * resultatChampsEvalue[x] 1..1 boolean or integer or Coding or string "Résultat du champs évalué dont le type est défini selon la grille d'évaluation." "Résultat du champs évalué dont le type est défini selon la grille d'évaluation."
 * resultatChampsEvalue[x] from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-resultat-evaluation-cisis (preferred)
 * resultatChampsEvalue[x] ^binding.description = "Applicable uniquement aux évaluations AGGIR PH/PA SSIAD (code intermédiaire)."
+* resultatChampsEvalue[x] ^mustSupport = true
+* resultatChampsEvalue[x] obeys resultat-type-AGGIR and resultat-type-situation-SSIAD and resultat-type-SERAFIN
 
 * commentaire 0..1 string "Commentaire libre à l'évaluation du champ évalué." "Commentaire libre à l'évaluation du champ évalué."
-
-* niveauDetailSupplementaire 0..* TDDUIMLDetailEvaluation "Niveau de détail supplémentaire de l'évaluation du champ évalué. Actuellement, la majorité des cas s'arrêtent au deuxième niveau de détail de l'évaluation du champ évalué. Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\" (premier niveau), un niveau additionnel de détail de l'évaluation de ce champ." "Niveau de détail supplémentaire de l'évaluation du champ évalué. Actuellement, la majorité des cas s'arrêtent au deuxième niveau de détail de l'évaluation du champ évalué. Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\" (premier niveau), un niveau additionnel de détail de l'évaluation de ce champ."
-
-* champsEvalue ^mustSupport = true
-* resultatChampsEvalue[x] ^mustSupport = true
 * commentaire ^mustSupport = true
-* niveauDetailSupplementaire ^mustSupport = true
+
+* niveauSupplementaireDetailEvaluation 0..* TDDUIMLDetailEvaluation "Niveau de détail supplémentaire de l'évaluation du champ évalué. Actuellement, la majorité des cas s'arrêtent au deuxième niveau de détail de l'évaluation du champ évalué. Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\" (premier niveau), un niveau additionnel de détail de l'évaluation de ce champ." "Niveau de détail supplémentaire de l'évaluation du champ évalué. Actuellement, la majorité des cas s'arrêtent au deuxième niveau de détail de l'évaluation du champ évalué. Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\" (premier niveau), un niveau additionnel de détail de l'évaluation de ce champ."
+* niveauSupplementaireDetailEvaluation ^mustSupport = true
 
 // liens entre classes 
 
 * evaluation 1..1 TDDUIMLEvaluation "Lien vers la classe Evaluation"
 * evaluation ^mustSupport = true
 
-* resultatChampsEvalue[x] obeys resultat-type-AGGIR and resultat-type-situation-SSIAD and resultat-type-SERAFIN
 
 // Contraintes métiers
 

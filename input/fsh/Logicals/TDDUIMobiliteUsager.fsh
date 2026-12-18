@@ -6,8 +6,8 @@ Description: "Dispositif de transport utilisé par l’usager."
 * type 0..1 Coding "Type de moyen de transport." "Type de moyen de transport."
 * type from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mode-de-transport-cisis (preferred)
 * observationAmenagement 0..1 string "Observation sur l’aménagement du moyen de transport." "Observation sur l’aménagement du moyen de transport."
-
 * type ^mustSupport = true
+
 * observationAmenagement ^mustSupport = true
 
 // liens entre classes 

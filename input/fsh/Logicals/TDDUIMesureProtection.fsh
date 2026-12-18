@@ -6,18 +6,26 @@ Description: "Décision du juge des tutelles de désigner une personne morale ou
 
 * typeMesureProtection ^definition = "Type de mesure de protection (tuteur, curateur, ...). Nomenclature(s) associée(s) : à définir (Tutelle, Curatelle, Habilitation familiale, Sauvegarde de justice, Autre)."
 * typeMesureProtection ^short = "Type de mesure de protection (tuteur, curateur, ...). Nomenclature(s) associée(s) : à définir (Tutelle, Curatelle, Habilitation familiale, Sauvegarde de justice, Autre)."
+* typeMesureProtection ^mustSupport = true
 
 * destinataireCourrier 0..* TDDUIMLContact "Destinataire du courrier relatif la mesure de protection." "Destinataire du courrier relatif la mesure de protection."
+* destinataireCourrier ^mustSupport = true
+
 * adresseMesureProtection ^definition = "Adresse géopostale de la mesure de protection"
 * adresseMesureProtection ^short = "Adresse géopostale de la mesure de protection"
 * adresseMesureProtection only TDDUIMLAdresse
+* adresseMesureProtection ^mustSupport = true
 
 * telecommunicationMesureProtection ^definition = "Adresse(s) disponible(s) de télécommunication de la mesure de protection (possibilité de renseigner deux numéros de téléphone et une adresse email)."
 * telecommunicationMesureProtection ^short = "Adresse(s) disponible(s) de télécommunication de la mesure de protection (possibilité de renseigner deux numéros de téléphone et une adresse email)."
 * telecommunicationMesureProtection only TDDUIMLTelecommunication
+* telecommunicationMesureProtection ^mustSupport = true
 
 * dateFin 0..1 dateTime "Date de fin de la mesure de protection (18 ans de l’usager ou échéance du placement)." "Date de fin de la mesure de protection (18 ans de l’usager ou échéance du placement)."
+* dateFin ^mustSupport = true
+
 * commentaire 0..1 string "Commentaire relatif à la mesure de protection." "Commentaire relatif à la mesure de protection."
+* commentaire ^mustSupport = true
 
 * personneProtectrice ^mustSupport = true
 
@@ -25,13 +33,6 @@ Description: "Décision du juge des tutelles de désigner une personne morale ou
 * EntiteGeographique ^short = "Entite responsable de la mesure de protection."
 * EntiteGeographique only TDDUIMLEntiteGeographique 
 * EntiteGeographique ^mustSupport = true
-
-* typeMesureProtection ^mustSupport = true
-* destinataireCourrier ^mustSupport = true
-* adresseMesureProtection ^mustSupport = true
-* telecommunicationMesureProtection ^mustSupport = true
-* dateFin ^mustSupport = true
-* commentaire ^mustSupport = true
 
 // liens entre classes 
 

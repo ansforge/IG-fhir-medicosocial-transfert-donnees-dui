@@ -4,7 +4,10 @@ Title: "TDDUIMLEvenement"
 Description: "Evènements liés à la prise en charge de l’usager dans une structure ESSMS. Les classes EntiteJuridique, Lieu et Professionnel sont issues du MOS et sont profilées pour ce volet."
 
 * idEvenement 1..1 Identifier "Identifiant de l’évènement obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de trois caractères \"EVN\" et du numéro de l’évènement dans le DUI (numEvenement) : idEvenement = 3+FINESS/identifiantLocalUsagerESSMS-EVN-numEvenement" "Identifiant technique de l’évènement obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de trois caractères \"EVN\" et du numéro de l’évènement dans le DUI (numEvenement) : idEvenement = 3+FINESS/identifiantLocalUsagerESSMS-EVN-numEvenement"
+* idEvenement ^mustSupport = true
+
 * typeEvenement 0..* CodeableConcept "Type de l'événement" "Type de l'événement"
+* typeEvenement ^mustSupport = true
 
 * typeEvenement ^binding.strength = #preferred
 * typeEvenement ^binding.description = "JDV utilisés selon les cas d'usages."
@@ -40,22 +43,47 @@ Description: "Evènements liés à la prise en charge de l’usager dans une str
 * typeEvenement ^binding.extension[2].extension[3].valueString = "JDV utilisé dans le cas d'usage SSIAD et SERAFIN."
 
 * libelleEvenement 0..1 string "Titre donné à l’évènement par la structure." "Titre donné à l’évènement par la structure."
+* libelleEvenement ^mustSupport = true
+
 * commentaireEvenement 0..* string "Commentaires sur le déroulé de l'évènement." "Commentaires sur le déroulé de l'évènement."
+* commentaireEvenement ^mustSupport = true
+
 * compteRenduEvenement 0..1 string "Zone de texte liée à l’événement pour compte rendu des actions réalisées." "Zone de texte liée à l’événement pour compte rendu des actions réalisées."
+* compteRenduEvenement ^mustSupport = true
+
 * pieceJointeEvenement 0..* base64Binary "Pièces jointes liées à l’événement." "Pièces jointes liées à l’événement."
+* pieceJointeEvenement ^mustSupport = true
+
 * lieuEvenement 0..1 TDDUIMLLieu "Localisation d’exécution de l’évènement." "Localisation d’exécution de l’évènement."
+* lieuEvenement ^mustSupport = true
+
 * dateDebutEvenement 1..1 dateTime "Date et heure de début de l'évènement." "Date et heure de début de l'évènement."
+* dateDebutEvenement ^mustSupport = true
+
 * dateFinEvenement 1..1 dateTime "Date et heure de fin de l'évènement." "Date et heure de fin de l'évènement."
+* dateFinEvenement ^mustSupport = true
+
 * evenementHorsPrestation 0..1 boolean "Evénement hors prestation prévue dans le projet personnalisé de l’usager (ex : école)." "Evénement hors prestation prévue dans le projet personnalisé de l’usager (ex : école)."
+* evenementHorsPrestation ^mustSupport = true
+
 * motifEvenement 0..1 string "Contexte justifiant la réalisation de l’évènement (souvent décrit dans le projet personnalisé)." "Contexte justifiant la réalisation de l’évènement (souvent décrit dans le projet personnalisé)."
+* motifEvenement ^mustSupport = true
+
 * usagerPresent 0..1 boolean "Evènement nécessitant ou non la présence physique de l’usager." "Evènement nécessitant ou non la présence physique de l’usager."
+* usagerPresent ^mustSupport = true
+
 * repas 0..1 boolean "Repas du professionnel prévu dans le cadre de l'évènement." "Repas du professionnel prévu dans le cadre de l'évènement."
+* repas ^mustSupport = true
+
 * typeRessourceUtilisee 0..* Coding "Type de ressources utilisées dans le cadre de l’évènement (matériel, immobilier, véhicule)." "Type de ressources utilisées dans le cadre de l’évènement (matériel, immobilier, véhicule)."
 * typeRessourceUtilisee from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-ressource-utilisee-cisis (preferred)
+* typeRessourceUtilisee ^mustSupport = true
+
 * detailTypeRessourceUtilisee 0..* Coding "Détail du type de ressources utilisées dans le cadre de l’évènement (pour matériel : matériel médical, matériel pédagogique ; pour immobilier : bâtiment, salle, chambre)." """Détail du type de ressources utilisées dans le cadre de l’évènement
 - pour matériel : matériel médical, matériel pédagogique ; 
 - pour immobilier : bâtiment, salle, chambre)
 """
+
 * detailTypeRessourceUtilisee ^binding.strength = #preferred
 * detailTypeRessourceUtilisee ^binding.description = "Jeux de valeurs commun aux 3 cas d'usage."
 
@@ -78,34 +106,22 @@ Description: "Evènements liés à la prise en charge de l’usager dans une str
 * detailTypeRessourceUtilisee ^binding.extension[1].extension[2].valueMarkdown = "Jeu de valeurs pour l'immobilier : bâtiment, salle, chambre."
 * detailTypeRessourceUtilisee ^binding.extension[1].extension[3].url = "shortDoco"
 * detailTypeRessourceUtilisee ^binding.extension[1].extension[3].valueMarkdown = "Jeu de valeurs pour l'immobilier : bâtiment, salle, chambre."
-
+* detailTypeRessourceUtilisee ^mustSupport = true
 
 * dateModificationEvenement 0..1 dateTime "Date de la dernière modification de l'événement." "Date de la dernière modification de l'événement."
+* dateModificationEvenement ^mustSupport = true
+
 * validationUsager 0..1 boolean "Validation par l'usager que l'événement a eu lieu. true = validation de l'usager false = refus de l'usager" """Validation par l'usager que l'événement a eu lieu. 
 true = validation de l'usager 
 false = refus de l'usager"""
-* telemedecine 0..1 Coding "Modalité de télémédecine.  Jeu(x) de valeur(s) associé(s) : en cours de construction." "Modalité de télémédecine. Jeu(x) de valeur(s) associé(s) : en cours de construction." 
-* nomProtocole 0..1 string "Nom du protocole dans le cadre duquel l'évènement a lieu" "Nom du protocole dans le cadre duquel l'évènement a lieu"
-
-* idEvenement ^mustSupport = true
-* typeEvenement ^mustSupport = true
-* libelleEvenement ^mustSupport = true
-* commentaireEvenement ^mustSupport = true
-* compteRenduEvenement ^mustSupport = true
-* pieceJointeEvenement ^mustSupport = true
-* lieuEvenement ^mustSupport = true
-* dateDebutEvenement ^mustSupport = true
-* dateFinEvenement ^mustSupport = true
-* evenementHorsPrestation ^mustSupport = true
-* motifEvenement ^mustSupport = true
-* usagerPresent ^mustSupport = true
-* repas ^mustSupport = true
-* typeRessourceUtilisee ^mustSupport = true
-* detailTypeRessourceUtilisee ^mustSupport = true
-* dateModificationEvenement ^mustSupport = true
 * validationUsager ^mustSupport = true
+
+* telemedecine 0..1 Coding "Modalité de télémédecine.  Jeu(x) de valeur(s) associé(s) : en cours de construction." "Modalité de télémédecine. Jeu(x) de valeur(s) associé(s) : en cours de construction." 
 * telemedecine ^mustSupport = true
+
+* nomProtocole 0..1 string "Nom du protocole dans le cadre duquel l'évènement a lieu" "Nom du protocole dans le cadre duquel l'évènement a lieu"
 * nomProtocole ^mustSupport = true
+
 
 // liens entre classes 
 

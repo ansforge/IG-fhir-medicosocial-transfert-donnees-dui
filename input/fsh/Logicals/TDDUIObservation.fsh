@@ -13,7 +13,6 @@ Description: "Résultat d’une mesure médicale (résultat d'examen de laborato
 * categorie ^short = "Catégorie de la mesure."
 * categorie ^definition = "Catégorie de la mesure."
 * categorie from http://www.hl7.org/fhir/valueset-observation-category.html (preferred)
-
 * categorie obeys categorie
 
 * Professionnel only TDDUIMLProfessionnel

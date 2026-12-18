@@ -33,7 +33,6 @@ Remarque : type à revoir. Le type de cet élément est hérité du MOS mais ne 
 // liens entre classes 
 
 * usager 1..1 TDDUIMLUsager "Lien vers la classe Usager."
-* courrier 0..* TDDUIMLCourrier "Lien vers la classe Courrier."
-
 * usager ^mustSupport = true
+* courrier 0..* TDDUIMLCourrier "Lien vers la classe Courrier."
 * courrier ^mustSupport = true

@@ -4,9 +4,16 @@ Title: "TDDUIMLPrestationProjetPersonnalise"
 Description: "La prestation désigne ce qui doit être accompli ou fourni à l'usager. Elle peut être rattachée à une action."
 
 * idPrestation 1..1 Identifier "Identifiant de la prestation projet personalisé obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature TRE_G08-TypeIdentifiantPersonne), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \"PRES\" et de l'identifiant de la prestation projet personalisé dans le DUI (numPrestation) : idPrestation = 3+FINESS/identifiantLocalUsagerESSMS-PRES-numPrestation" "Identifiant technique de la prestation projet personalisé obtenu par la concaténation du type d'identifiant national de personne (provenant de la nomenclature [TRE_G08-TypeIdentifiantPersonne](https://mos.esante.gouv.fr/NOS/TRE_G08-TypeIdentifiantPersonne/FHIR/TRE-G08-TypeIdentifiantPersonne/)), de l'identifiant de la structure (numéro FINESS), de l'identifiant local de l’usager au sein de la structure (identifiantLocalUsagerESSMS), de quatre caractères \"PRES\" et de l'identifiant de la prestation projet personalisé dans le DUI (numPrestation) : idPrestation = 3+FINESS/identifiantLocalUsagerESSMS-PRES-numPrestation"
+* idPrestation ^mustSupport = true
+
 * titrePrestation 1..1 string "Titre de la prestation à utiliser." "Titre de la prestation à utiliser."
+* titrePrestation ^mustSupport = true
+
 * descriptionPrestation 0..1 string "Description de la prestation." "Description de la prestation."
+* descriptionPrestation ^mustSupport = true
+
 * typePrestation 0..* Coding "Type de la prestation." "Type de la prestation."
+* typePrestation ^mustSupport = true
 
 * typePrestation ^binding.strength = #preferred
 * typePrestation ^binding.description = "Jeux de valeurs cas d'usage SERAFIN"
@@ -32,27 +39,26 @@ Description: "La prestation désigne ce qui doit être accompli ou fourni à l'u
 * typePrestation ^binding.extension[1].extension[3].valueMarkdown = "Cas d'usage SERAFIN"
 
 * dateDebutPrestation 0..1 dateTime "Date de début de la prestation." "Date de début de la prestation."
-* dateFinPrestation 0..1 dateTime "Date de fin de la prestation." "Date de fin de la prestation."
-* pieceJointePrestation 0..* base64Binary "Pièce(s) jointe(s) de la prestation." "Pièce(s) jointe(s) de la prestation."
-
-* idPrestation ^mustSupport = true
-* titrePrestation ^mustSupport = true
-* descriptionPrestation ^mustSupport = true
-* typePrestation ^mustSupport = true
 * dateDebutPrestation ^mustSupport = true
+
+* dateFinPrestation 0..1 dateTime "Date de fin de la prestation." "Date de fin de la prestation."
 * dateFinPrestation ^mustSupport = true
+
+* pieceJointePrestation 0..* base64Binary "Pièce(s) jointe(s) de la prestation." "Pièce(s) jointe(s) de la prestation."
 * pieceJointePrestation ^mustSupport = true
 
 // liens entre classes 
 
-* projetPersonnalise 1..1 TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise" 
-* action 0..1 TDDUIMLAction "Lien vers la classe Action"
-* evaluation 0..1 TDDUIMLEvaluation "Lien vers la classe Evaluation" 
-* statut 1..1 TDDUIMLStatut "Lien vers la classe Statut" 
-
+* projetPersonnalise 1..1 TDDUIMLProjetPersonnalise "Lien vers la classe ProjetPersonnalise"
 * projetPersonnalise ^mustSupport = true
+
+* action 0..1 TDDUIMLAction "Lien vers la classe Action"
 * action ^mustSupport = true
+
+* evaluation 0..1 TDDUIMLEvaluation "Lien vers la classe Evaluation" 
 * evaluation ^mustSupport = true
+
+* statut 1..1 TDDUIMLStatut "Lien vers la classe Statut" 
 * statut ^mustSupport = true
 
 
