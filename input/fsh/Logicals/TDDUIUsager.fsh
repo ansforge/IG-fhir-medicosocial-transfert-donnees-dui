@@ -92,7 +92,7 @@ Synonyme = identifiantMDPH
 * personne.paysNationalite ^comment = "Remarque : cardinalité à revoir. La cardinalité de cet élément est héritée du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."
 * personne.paysNationalite ^mustSupport = true
 
-* personne.langueParlee from https://mos.esante.gouv.fr/NOS/JDV_J115-Langue-ENREG/FHIR/JDV-J115-Langue-ENREG?vs (preferred)
+* personne.langueParlee from https://mos.esante.gouv.fr/NOS/JDV_J115-Langue-ENREG/FHIR/JDV-J115-Langue-ENREG (preferred)
 * personne.langueParlee ^mustSupport = true
 
 * personne.dateDeces ^definition = "Date et heure de décès de l’usager. Remarque : type à revoir. Le type de cet élément est hérité du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."

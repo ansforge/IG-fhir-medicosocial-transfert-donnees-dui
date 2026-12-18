@@ -7,7 +7,7 @@ Description: "Chaque usager a des attentes et des besoins singuliers, que le pro
 * idBesoin ^mustSupport = true
 
 * typeBesoin 0..1 Coding "Type de besoin." "Type de besoin."
-* typeBesoin from https://mos.esante.gouv.fr/NOS/JDV_J285-Besoins_SERAFIN/FHIR/JDV-J285-Besoins-SERAFIN?vs (preferred)
+* typeBesoin from https://mos.esante.gouv.fr/NOS/JDV_J285-Besoins_SERAFIN/FHIR/JDV-J285-Besoins-SERAFIN (preferred)
 * typeBesoin ^mustSupport = true
 
 * descriptionBesoin 1..1 string "Description du besoin." "Description du besoin."
