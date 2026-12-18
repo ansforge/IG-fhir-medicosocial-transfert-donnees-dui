@@ -2,19 +2,31 @@
 skinparam shadowing false
 skinparam sequenceMessageAlign center
  
+
+
 actor "Professionnel" as P
-participant "Logiciel DUI\n(EHPAD)" as DUI #PaleGreen
-participant "SIDOBA\n(CNSA)" as SIDOBA #YellowGreen
+participant "Logiciel DUI" as DUI #PaleGreen
+participant "SIDOBA" as SIDOBA #YellowGreen
+
+actor "Médecin\ncoordonnateur" as MC #Snow
+actor "Directeur" as D #Snow
+
  
 == Pendant l'année N-1 ==
- 
-loop Régulièrement pendant l'année
-    P -> DUI : Alimentation du dossier usager
-    DUI -> DUI : Enregistrement des données\ndes dossiers usagers
-    DUI -> SIDOBA : Transmission des\ndonnées usager
-end
+
+P -> DUI : Alimentation du dossier usager
+DUI -> DUI : Enregistrement des données\ndes dossiers usagers
+
 == Campagne RAMA ==
+DUI -> SIDOBA : Transmission des\ndonnées usager
 SIDOBA -> SIDOBA : Agrégation des données\nindividuelles par rubrique
 SIDOBA -> SIDOBA : Génération du RAMA en local
- 
+
+== Étapes ultérieures (hors périmètre du guide) ==
+
+MC -[#Grey,dashed]-> SIDOBA : <color:#Grey>Validation du rapport</color>
+D -[#Grey,dashed]-> SIDOBA : <color:#Grey>Signature du rapport</color>
+SIDOBA -[#Grey,dashed]-> SIDOBA : <color:#Grey>Verrouillage du dossier et clôture de la collecte</color>
+
+
 @enduml

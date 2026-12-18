@@ -9,15 +9,15 @@ Cette section décrit un ensemble de cas d'usage correspondant à l’expression
 
 ### Transfert des données d’un logiciel DUI vers un SI-tiers
 
-Ces cas d’usage s’inscrivent dans le cadre du programme décliné en France, au niveau national pour déployer des solutions numériques au sein des établissements et services sociaux et medico-sociaux (ESSMS), favoriser l’interopérabilité et transférer des données d’un logiciel DUI (dossiers usagers informatisés) vers un Système d’Information tiers.
+Ces cas d’usage s’inscrivent dans le cadre du programme décliné en France, au niveau national pour déployer des solutions numériques au sein des établissements et services sociaux et médico-sociaux (ESSMS), favoriser l’interopérabilité et transférer des données d’un logiciel DUI (dossiers usagers informatisés) vers un Système d’Information tiers.
 
 #### Cas d'usage SSIAD
 
 Il s'agit du transfert des données d’un logiciel DUI correspondant aux Services de soins infirmiers à domicile (SSIAD) vers un SI-tiers pour renforcer la connaissance et le pilotage de la branche médico-sociale grâce aux données financières, d'activités des ESMS, etc.
 
-La mise en œuvre de ce cas d'usage se matérialise par le transfert partiel de données portant sur l’activité des Services de soins infirmiers à domicile (SSIAD) destinés aux personnages âgées et aux personnes handicapées, vers le système d’information de la CNSA (<a href="https://www.cnsa.fr/informations-thematiques/systeme-dinformation-et-numerique/sidoba">SIDOBA</a> = système d’information de l’offre de la branche autonomie).
+La mise en œuvre de ce cas d'usage se matérialise par le transfert partiel de données portant sur l’activité des Services de soins infirmiers à domicile (SSIAD) destinés aux personnes âgées et aux personnes handicapées, vers le système d’information de la CNSA (<a href="https://www.cnsa.fr/informations-thematiques/systeme-dinformation-et-numerique/sidoba">SIDOBA</a> = système d’information de l’offre de la branche autonomie).
 
-Plus précisément les données transferées se caractérisent par :
+Plus précisément les données transférées se caractérisent par :
 * les principales données autour de l'identité de l'usager ;
 * les informations sur le séjour de l'usager ;
 * l'évaluation de l'autonomie de l'usager accompagnée (ou non) de ses grilles ; d'évaluation structurées ou non structurées ;
@@ -46,17 +46,16 @@ Pour ce cas d'usage les modalités d’envoi des données usager au SI-tiers son
   * les Prestations mises en place dans le cadre du Projet personnalisé ;
   * les Bilans réalisés dans le cadre du Projet personnalisé.
  
- Dans ce cas d'usage les blocs suivants sont enrichis : "Administratif, Coordination des acteurs et Accompagnement". Ils entrent dans la définition des moyens, ressources et de l'accompagnement mis en oeuvre pour l'usager en adéquation avec les besoins SERAFIN répertoriés en autre dans le Projet personnalisé.
+ Dans ce cas d'usage les blocs suivants sont enrichis : "Administratif, Coordination des acteurs et Accompagnement". Ils entrent dans la définition des moyens, ressources et de l'accompagnement mis en oeuvre pour l'usager en adéquation avec les besoins SERAFIN répertoriés entre autre dans le Projet personnalisé.
 
 Les objets métiers suivants sont enrichis ou créés :
-  * la Mobilité de l'usager, son permis de conduire et son Séjour (bloc Administratif) 
   * la Mobilité de l'usager, son permis de conduire et son Séjour (bloc Administratif) ;
   * la Période scolaire de l'usager (bloc Accompagnement) ;
   * l'évènement de l'agenda usager (bloc Coordination des acteurs)
 
 <blockquote class="stu-note">
     <p>
-   Les types d'évaluations de la déficience selon la classification CIM11, FINESS et de la déficience selon le tableau de la performance ANAP font partie d'un travail d'alignement avec la CIM11. Ces travaux sont menés par le CGTS à l'ANS. En fonction de l'avancé de ces travaux ces nouveaux types d'évaluations feront partie de futurs lots.
+   Les types d'évaluations de la déficience selon la classification CIM11, FINESS et de la déficience selon le tableau de la performance ANAP font partie d'un travail d'alignement avec la CIM11. Ces travaux sont menés par le CGTS à l'ANS. En fonction de l'avancée de ces travaux ces nouveaux types d'évaluations feront partie de futurs lots.
     </p>
 </blockquote>
 
@@ -76,7 +75,7 @@ Une illustration par des cas nominaux est donnée ci-dessous pour les droits soc
 
 Monsieur Jean Dupont, né le 03 avril 1987, âgé de 38 ans, de rang de naissance 2, est accompagné au sein de la Maison d’Accueil Spécialisée (MAS) Les Chênes Verts, établissement identifié par le FINESS juridique 480787529. Il est identifié dans les systèmes nationaux par son Numéro d’Inscription au Répertoire (NIR) « 1477204253674A » et dispose, au sein de l’établissement, d’un dossier usager informatisé sous le numéro 1012.
 
-Après l’évaluation de la situation de Monsieur Dupont, la CDPAH décide d’ouvrir les droits sociaux et de santé. Cette décision est enregistrée dans le Dossier Usager Informatisé avec l’identifiant DP-1012-0001. Le suivi administratif est assuré par la MDPH du département : contact@mdph-departement.fr et le droit est rattaché au numéro de l’allocataire 784512973. Le droit correspond à des droits liés à un accompagnement en MAS. Il s’agit d’un droit ouvrant l’accès à une prestation médico-sociale avec accompagnement global et compensation.
+Après l’évaluation de la situation de Monsieur Dupont, la CDAPH décide d’ouvrir les droits sociaux et de santé. Cette décision est enregistrée dans le Dossier Usager Informatisé avec l’identifiant DP-1012-0001. Le suivi administratif est assuré par la MDPH du département : contact@mdph-departement.fr et le droit est rattaché au numéro de l’allocataire 784512973. Le droit correspond à des droits liés à un accompagnement en MAS. Il s’agit d’un droit ouvrant l’accès à une prestation médico-sociale avec accompagnement global et compensation.
 
 Le droit débute le 1er mars 2026, date de la décision de la CDAPH et prend fin le 28 février 2028. La décision est associée à un Plan d’Accompagnement Global validé, permettant une coordination entre les professionnels.
 
@@ -120,7 +119,7 @@ Monsieur Dupont est absent sur la journée pour sortie autorisée (A/A) ; la jou
 
 #### Cas d'usage RAMA
 
-Ce cas d'usage traite du transfert des données d'un logiciel DUI correspondant aux Établissements d'hébergement pour personnes âgées dépendantes (EHPAD - consulter sa définition dans la partie [définitions et cadre juridique](#ehpad)) vers SIDOBA, afin de constituer le Rapport d'Activité Médicale Annuelle (RAMA) de l'établissement. 
+Ce cas d'usage traite du transfert des données d'un logiciel DUI correspondant aux Établissements d'hébergement pour personnes âgées dépendantes (EHPAD - consulter sa définition dans la partie [définitions et cadre juridique](#ehpad)) vers SIDOBA, afin de constituer le Rapport annuel d'activité médicale (RAMA) de l'établissement.
 
 Le RAMA est un rapport réalisé chaque année par le médecin coordonnateur (consulter sa définition dans la partie [définitions et cadre juridique](#médecin-coordonateur)) avec la participation de l'équipe soignante, cosigné par le directeur de l'établissement. Il aide à mieux comprendre le fonctionnement de l'établissement et permet d'évaluer le profil des résidents, la qualité des soins ainsi que l'organisation médicale de la structure. Il dresse un état des lieux de la prise en charge en traçant notamment l'évolution de l'état de dépendance et de santé des résidents. Les données sont transmises à la CNSA via [SIDOBA](https://www.cnsa.fr/informations-thematiques/systeme-dinformation-et-numerique/sidoba).
 
@@ -128,7 +127,7 @@ Ce cas d'usage propose de constituer le RAMA à partir des données des dossiers
 
 **Contenu du Rapport :**
 
-Le RAMA et son contenu sont encadrés par des textes juridiques présentés dans la partie [définitions et cadre juridique](#rapport-dactivité-médicale-annuelle-rama).
+Le RAMA et son contenu sont encadrés par des textes juridiques présentés dans la partie [définitions et cadre juridique](#rapport-annuel-dactivité-médicale-rama).
 Le modèle du rapport est ainsi fixé par l'arrêté du 6 février 2026, il s'organise autour de grandes rubriques métier. Pour chacune, le DUI de l'EHPAD détient tout ou partie des informations nécessaires, à partir des dossiers des résidents.
 
 - **Population en hébergement permanent** : caractéristiques des résidents accueillis (âge, durée de séjour, mesures de protection, personne de confiance, directives anticipées) et leur niveau de dépendance.
@@ -138,9 +137,15 @@ Le modèle du rapport est ainsi fixé par l'arrêté du 6 février 2026, il s'or
 - **Prévention du risque infectieux** : organisation et actions de prévention (vaccinations, suivi des épisodes épidémiques).
 - **Gestion des médicaments** : circuit du médicament (identitovigilance, suivi des prescriptions).
 
-Le RAMA offre ainsi une vision plus médicale du séjour du résident que les cas d'usage précédents. C'est pourquoi ce cas d'usage introduit une nouvelle catégorie de données dans le contenu du DUI : les **Soins**. 
+Le RAMA offre ainsi une vision plus médicale du séjour du résident que les cas d'usage précédents. C'est pourquoi ce cas d'usage introduit une nouvelle catégorie de données dans le contenu du DUI : les **Soins**.
+
+Le RAMA contient également des rubriques propres aux données de l'établissement, elles ne sont pas issues du DUI et ne seront pas traitées dans le présent guide.
 
 **Modélisation du cas d'usage :**
+
+<p style="background-color: #ffcccc; border:1px solid grey; padding: 5px; max-width: 790px;">
+Ce schéma décrit le fonctionnement actuel de la collecte de données, il pourra évoluer par la suite.
+</p>
 
 <figure style="text-align:center;">
 {%include sfe_cas_usage_RAMA.svg%}
@@ -162,16 +167,16 @@ Un EHPAD (établissement d’hébergement pour personnes âgées dépendantes) e
 * Il relève de la catégorie des établissements accueillant des personnes âgées et leur apportant une assistance dans les actes quotidiens de la vie, des prestations de soins ou une aide à l’insertion sociale, mentionnée à l’article L. 312-1 du CASF. Les EHPAD sont les établissements visés aux I et II de l’article L. 313-12 du CASF. Leur organisation et leur fonctionnement sont encadrés par les articles D. 312-155-0 à D. 312-159-2.
 * Selon l’article D. 312-155-0, l’EHPAD héberge à temps complet ou partiel, à titre permanent ou temporaire, des personnes âgées. Pour assurer ses missions, il dispose d’une équipe pluridisciplinaire comprenant au moins un médecin coordonnateur et un infirmier coordonnateur.
 
-##### Médecin coordonateur
+##### Médecin coordonnateur
 
-Le médecin coordonateur est le médecin de l’EHPAD chargé de missions de coordination de la prise en charge. Sous la responsabilité et l’autorité administratives du directeur de l’établissement, il assure l’encadrement médical de l’équipe soignante.
+Le médecin coordonnateur est le médecin de l’EHPAD chargé de missions de coordination de la prise en charge. Sous la responsabilité et l’autorité administratives du directeur de l’établissement, il assure l’encadrement médical de l’équipe soignante.
 
 * Tout établissement hébergeant des personnes âgées dépendantes relevant du I de l’article L. 312-1 du CASF doit se doter d’un médecin coordonnateur (article D. 312-156). Celui-ci ne peut pas exercer la fonction de directeur de l’établissement. Ses missions sont énumérées à l’article D. 312-158 du CASF, qui prévoit notamment l’élaboration du RAMA avec le concours de l’équipe soignante.
 * La fonction est encadrée par le CASF, complété récemment par le décret n° 2025-897 du 4 septembre 2025.
 
 ##### Usager
 
-L'usager est une personne bénéficiant d'un accompagement médico-social, qu'il soit ou non accueilli dans une ESSMS.
+L'usager est une personne bénéficiant d'un accompagnement médico-social, qu'il soit ou non accueilli dans un ESSMS.
 
 *Cas d'usage RAMA :* L’usager est la personne âgée accueillie dans un EHPAD, que le RAMA désigne par le terme de « résident ». Elle bénéficie d’un accompagnement personnalisé par une équipe pluridisciplinaire (médecin coordonnateur, infirmiers, aides-soignants, psychologues), qui élabore un projet de soins adapté à son niveau de perte d’autonomie (évalué via la grille AGGIR).
 
@@ -194,7 +199,7 @@ La loi n° 2024-317 du 8 avril 2024 portant mesures pour bâtir la société du 
 
 ##### DUI
 
-Le DUI (Dossier Usager Informatisé) est un outil numérique qui centralise les informations administratives, médicales et sociales d'une personne accompagnée au sein d'un ESMS. Son déploiement se généralise dans le cadre du programme "ESMS Numérique" lancé en 2021 et piloté par la CNSA.
+Le DUI (Dossier Usager Informatisé) est un outil numérique qui centralise les informations administratives, médicales et sociales d'une personne accompagnée au sein d'un ESSMS. Son déploiement se généralise dans le cadre du programme "ESSMS Numérique" lancé en 2021 et piloté par la CNSA.
 
 Un logiciel DUI couvre l'ensemble du parcours de l'usager, de l'admission au suivi quotidien. 
 
@@ -212,7 +217,7 @@ La dépendance, ou perte d’autonomie, désigne la situation d’une personne q
 
 * PATHOS et PMP : PATHOS est un outil d’évaluation des soins médico-techniques requis pour prendre en charge les pathologies d’une population de personnes âgées. Il fonctionne par « coupe transversale », c’est-à-dire une photographie de la population à un moment donné. Il permet de calculer le PATHOS moyen pondéré (PMP), indicateur du niveau moyen de soins requis dans l’établissement. PATHOS n’évalue donc pas la dépendance, mais la charge en soins.
 
-##### Rapport d'Activité Médicale Annuelle (RAMA)
+##### Rapport annuel d'activité médicale (RAMA)
 
 Le contenu du RAMA ainsi que son traitement sont régis par différents textes juridiques :
 
