@@ -1,8 +1,7 @@
+{% include figure-caption.html %}
+
 Les groupes de processus « Transfert des données d'un logiciel DUI » et « Suivi des décisions d’orientation » comprennent les différents processus permettant à un logiciel DUI d’échanger de l’information pour suivre le parcours de vie d’un usager.
 
-
-<!-- object data="contexte_metier.svg"  style="width:100%" type="image/svg+xml"></object -->
-<!-- commande pour insérer un fichier plantuml dans un fichier .md -->
 <figure style="text-align:center;">
 {%include orga_contexte_metier_etude.svg%}
 <figcaption>Organisation du contexte métier</figcaption>

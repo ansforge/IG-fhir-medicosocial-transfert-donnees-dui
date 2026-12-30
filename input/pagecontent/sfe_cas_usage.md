@@ -13,7 +13,7 @@ Ces cas d’usage s’inscrivent dans le cadre du programme décliné en France,
 
 #### Cas d'usage SSIAD
 
-Il s'agit du transfert des données d’un logiciel DUI correspondant aux Services de soins infirmiers à domicile (SSIAD) vers un SI-tiers pour renforcer la connaissance et le pilotage de la branche médico-sociale grâce aux données financières, d'activités des ESMS, etc.
+Il s'agit du transfert des données d’un logiciel DUI correspondant aux Services de soins infirmiers à domicile (SSIAD) vers un SI-tiers pour renforcer la connaissance et le pilotage de la branche médico-sociale grâce aux données financières, d'activités des ESSMS, etc.
 
 La mise en œuvre de ce cas d'usage se matérialise par le transfert partiel de données portant sur l’activité des Services de soins infirmiers à domicile (SSIAD) destinés aux personnes âgées et aux personnes handicapées, vers le système d’information de la CNSA (<a href="https://www.cnsa.fr/informations-thematiques/systeme-dinformation-et-numerique/sidoba">SIDOBA</a> = système d’information de l’offre de la branche autonomie).
 
@@ -121,7 +121,7 @@ Monsieur Dupont est absent sur la journée pour sortie autorisée (A/A) ; la jou
 
 Ce cas d'usage traite du transfert des données d'un logiciel DUI correspondant aux Établissements d'hébergement pour personnes âgées dépendantes (EHPAD - consulter sa définition dans la partie [définitions et cadre juridique](#ehpad)) vers SIDOBA, afin de constituer le Rapport annuel d'activité médicale (RAMA) de l'établissement.
 
-Le RAMA est un rapport réalisé chaque année par le médecin coordonnateur (consulter sa définition dans la partie [définitions et cadre juridique](#médecin-coordonateur)) avec la participation de l'équipe soignante, cosigné par le directeur de l'établissement. Il aide à mieux comprendre le fonctionnement de l'établissement et permet d'évaluer le profil des résidents, la qualité des soins ainsi que l'organisation médicale de la structure. Il dresse un état des lieux de la prise en charge en traçant notamment l'évolution de l'état de dépendance et de santé des résidents. Les données sont transmises à la CNSA via [SIDOBA](https://www.cnsa.fr/informations-thematiques/systeme-dinformation-et-numerique/sidoba).
+Le RAMA est un rapport réalisé chaque année par le médecin coordonnateur (consulter sa définition dans la partie [définitions et cadre juridique](#médecin-coordonnateur)) avec la participation de l'équipe soignante, cosigné par le directeur de l'établissement. Il aide à mieux comprendre le fonctionnement de l'établissement et permet d'évaluer le profil des résidents, la qualité des soins ainsi que l'organisation médicale de la structure. Il dresse un état des lieux de la prise en charge en traçant notamment l'évolution de l'état de dépendance et de santé des résidents. Les données sont transmises à la CNSA via [SIDOBA](https://www.cnsa.fr/informations-thematiques/systeme-dinformation-et-numerique/sidoba).
 
 Ce cas d'usage propose de constituer le RAMA à partir des données des dossiers usagers présentes dans le DUI. Il permet de s'appuyer sur des données individuelles des résidents facilitant ensuite leur agrégation automatique par SIDOBA pour produire le rapport.
 
@@ -144,7 +144,7 @@ Le RAMA contient également des rubriques propres aux données de l'établisseme
 **Modélisation du cas d'usage :**
 
 <p style="background-color: #ffcccc; border:1px solid grey; padding: 5px; max-width: 790px;">
-Ce schéma décrit le fonctionnement actuel de la collecte de données, il pourra évoluer par la suite.
+Ce schéma décrit le fonctionnement envisagé pour la collecte de données, il pourra évoluer par la suite.
 </p>
 
 <figure style="text-align:center;">

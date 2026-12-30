@@ -42,7 +42,7 @@ Les logiciels DUI doivent permettre, entre autres :
 
 * de mieux construire et de suivre le projet personnalisé de la personne accompagnée,
 * d’éviter les ruptures de parcours en cas d’évolution des besoins, de changement d’établissement médico-social, de retour à domicile ou d’hospitalisation,
-* de faciliter et fiabiliser le recueil des données permettant la rédaction du Rapport d'Activité Médicale Annuel (RAMA) de l'établissement.
+* de faciliter et fiabiliser le recueil des données permettant la rédaction du Rapport Annuel d'Activité Médicale (RAMA) de l'établissement.
 
 Dans la continuité des travaux menés dans le cadre du programme ESMS numérique, la CNSA et l’ANS créent un nouveau volet « Transfert de données DUI ». L’objectif de ce volet est de définir la nature et le format des données transmises à un tiers depuis un logiciel DUI afin d’assurer le transfert de données des usagers.
 
