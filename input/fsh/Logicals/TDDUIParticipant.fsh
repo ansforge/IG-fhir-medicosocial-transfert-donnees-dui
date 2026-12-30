@@ -36,6 +36,6 @@ Description: "Le Participant est une personne morale ou physique prenant part à
 // Contraintes 
 
 Invariant: participant
-Description: "le participant est soit une structure en charge soit un professionnel."
+Description: "Le participant est soit une structure en charge soit un professionnel."
 Severity: #error
  

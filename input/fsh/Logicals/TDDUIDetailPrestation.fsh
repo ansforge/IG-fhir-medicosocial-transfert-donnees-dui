@@ -11,7 +11,7 @@ Description: "Détails de la prestation pour préciser l'orientation."
 * precisionOrientation 0..1 CodeableConcept "Précision de l'orientation à renseigner en fonction du type de droit." "Précision de l'orientation à renseigner en fonction du type de droit."
 * precisionOrientation from https://smt.esante.gouv.fr/fhir/ValueSet/jdv-j408-orientation-ms (preferred)
 * precisionOrientation ^mustSupport = true
-* precisionOrientation obeys precisionOrientation-1 and precisionOrientation-2 and precisionOrientation-3 and precisionOrientation-4 and precisionOrientation-5
+* precisionOrientation obeys precisionOrientation-1 and precisionOrientation-2 and precisionOrientation-3 and precisionOrientation-4 and precisionOrientation-5 and precisionOrientation-6
 
 * accueilSequentiel 0..1 boolean "Indique si l’unité accepte d’accueillir des personnes en situation de handicap de façon séquentielle, c'est à dire sur une partie de la semaine. false = L'unité n'accepte pas l'accueil séquentiel true = L'unité accepte l'accueil séquentiel" "Indique si l’unité accepte d’accueillir des personnes en situation de handicap de façon séquentielle, c'est à dire sur une partie de la semaine. false = L'unité n'accepte pas l'accueil séquentiel true = L'unité accepte l'accueil séquentiel"
 * accueilSequentiel ^mustSupport = true
@@ -62,23 +62,27 @@ Severity: #error
 // Élément precisionOrientation
 
 Invariant: precisionOrientation-1
-Description: "L'élément precisionOrientation est interdit si typeDroitPrestation = 13.1 ou 13.2. Pour les autres types de droits la valeur de cet attribut est un texte libre."
+Description: "L'élément precisionOrientation est interdit si typeDroitPrestation = 13.1 ou 13.2."
 Severity: #error
 
 Invariant: precisionOrientation-2
-Description: "Si typeDroitPrestation = 7.8 (SESSAD), seuls les codes 1 à 6 sont autorisés. Pour les autres types de droits la valeur de cet attribut est un texte libre."
+Description: "Si typeDroitPrestation = 7.8 (SESSAD), seuls les codes 1 à 6 sont autorisés."
 Severity: #error
 
 Invariant: precisionOrientation-3
-Description: "Si typeDroitPrestation = 7.9 (SAFEP), seuls les codes 7 et 8 sont autorisés. Pour les autres types de droits la valeur de cet attribut est un texte libre."
+Description: "Si typeDroitPrestation = 7.9 (SAFEP), seuls les codes 7 et 8 sont autorisés."
 Severity: #error
 
 Invariant: precisionOrientation-4
-Description: "Si typeDroitPrestation = 8.3 (SEGPA/EREA), seuls les codes 9 et 10 sont autorisés. Pour les autres types de droits la valeur de cet attribut est un texte libre."
+Description: "Si typeDroitPrestation = 8.3 (SEGPA/EREA), seuls les codes 9 et 10 sont autorisés."
 Severity: #error
 
 Invariant: precisionOrientation-5
-Description: "Si typeDroitPrestation = 8.6, seuls les codes UEA et UEM sont autorisés. Pour les autres types de droits la valeur de cet attribut est un texte libre."
+Description: "Si typeDroitPrestation = 8.6, seuls les codes UEA et UEM sont autorisés."
+Severity: #error
+
+Invariant: precisionOrientation-6
+Description: "Si typeDroitPrestation prend une valeur autre que 7.8, 7.9, 13.1, 13.2, 8.3 et 8.6, l'élément precisionOrientation est un texte libre."
 Severity: #error
 
 // Élément formation

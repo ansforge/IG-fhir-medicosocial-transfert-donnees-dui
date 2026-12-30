@@ -73,7 +73,7 @@ Description: "Creton est obligatoire si typeDroitPrestation est un code 7.xx (Or
 Severity: #error
 
 Invariant: typeDroitPrestation
-Description: "La règle métier entre les catégories et les types de droit et prestation est spécifiée dans la terminologie hierarchique [TRE-R420-DROIT-PRESTATION](https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r420-droit-prestation)"
+Description: "La règle métier entre les catégories et les types de droit et prestation est spécifiée dans la terminologie hierarchique TRE-R420-DROIT-PRESTATION (https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r420-droit-prestation)"
 Severity: #error
 
 Invariant: motifFinPAG-obligatoire

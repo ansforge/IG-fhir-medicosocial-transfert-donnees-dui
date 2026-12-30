@@ -6,7 +6,7 @@ Description: "Cette classe décrit le statut des ressources (Evenement, Evaluati
 * statut 1..1 Coding "Statut de la ressource impactée." "Statut de la ressource impactée."
 * statut from https://mos.esante.gouv.fr/NOS/JDV_J281-StatutsRessourcesMS/FHIR/JDV-J281-StatutsRessourcesMS (preferred)
 * statut ^mustSupport = true
-* statut obeys statut-evaluation and statut-evenement and statut-objectif and statut-projet-personnalise and statut-projet-vie
+* statut obeys statut-evaluation and statut-evenement and statut-objectif and statut-projet-personnalise and statut-projet-vie and statut-presence-absence
 
 * motifNonRealisation 0..1 Coding "Motif associé au statut de non-réalisation de l’évènement." "Motif associé au statut de non-réalisation de l’évènement."
 * motifNonRealisation from jdv-motif-non-realisation-evenement-cisis
@@ -50,10 +50,14 @@ Description: "Pour l'élément statut du projet personnalisé, seuls les codes E
 Severity: #error
 
 Invariant: statut-objectif
-Description: "Pour l'élément statut d'un objectif, seuls les codes ENPREPARATION, ACTIF, TERMINE, ANNULE sont autorisés."
+Description: "Pour l'élément statut d'un objectif, d'une action ou d'une prestation du Projet personnalisé, seuls les codes ENPREPARATION, ACTIF, TERMINE, ANNULE sont autorisés."
 Severity: #error
 
 
 Invariant: statut-projet-vie
-Description: "Pour l'élément statut du projet de vie, seuls les codes PLANIFIE, VALIDE, FACTURE sont autorisés."
+Description: "Pour l'élément statut du projet de vie, seuls les codes ENPREPARATION, ENCOURS, TERMINE sont autorisés."
+Severity: #error
+
+Invariant: statut-presence-absence
+Description: "Pour l'élément statut de la présence/absence, seuls les codes PLANIFIE, VALIDE, FACTURE sont autorisés."
 Severity: #error

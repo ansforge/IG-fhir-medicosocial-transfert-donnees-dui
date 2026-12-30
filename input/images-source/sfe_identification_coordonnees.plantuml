@@ -19,12 +19,9 @@ class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink {
     communeNaissance : Coding [0..1]
     departementNaissance : Coding [0..1]
     paysNaissance : Coding [0..1]
-    situationFamiliale : Coding [0..1]
-    compositionFoyer : Coding [0..*]
-    descriptionCompositionFoyer : string [0..1]
     paysNationalite : Coding [0..*]
     langueParlee : Coding [0..*]
-    dateDeces : dateTime [0..1]
+    dateDeces : date [0..1]
     causeMortalite : Coding [0..*]
     communeDeces : Coding [0..1]
     departementDeces : Coding [0..1]
@@ -34,6 +31,12 @@ class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink {
     directivesAnticipees : boolean [0..1]
     suiviProfessionnel : TDDUIMLProfessionnel [0..1]
 }
+
+class "[[StructureDefinition-TDDUIMLVieQuotidienne.html VieQuotidienne]]" as VieQuotidienne #LightPink {
+    situationVieQuotidienne : Coding [0..1]
+    compositionFoyer : Coding [0..*]
+    descriptionCompositionFoyer : string [0..1]
+    }
 
 class "[[StructureDefinition-TDDUIMLCourrier.html Courrier]]" as Courrier #seashell {
     typeCourrier : Coding [0..1]
@@ -62,6 +65,7 @@ class "[[StructureDefinition-TDDUIMLAdresse.html Adresse]]" as Adresse #seashell
     adresseReference : boolean [0..1]
 }
 
+Usager "1" -- "0..1" VieQuotidienne
 Usager "1" -- "*" Courrier
 Usager "1" -right- "*" Telecommunication
 Usager "1" -l- "*" Adresse

@@ -3,10 +3,8 @@ Id: TDDUIMLDetailEvaluation
 Title: "TDDUIMLDetailEvaluation"
 Description: """
 Informations relatives au détail de l'évaluation de la personne prise en charge. Cette classe permet de porter le détail structuré d'une grille d'évaluation sous forme de champs évalués associés à un résultat d'évaluation (premier niveau). Le détail de l’évaluation de ce champ peut être transmis à travers un deuxième niveau de détail sous la forme d'une deuxième itération de cette classe. 
-**Premier niveau de détail :**
-* Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\", un résultat d'évaluation.
-**Deuxième niveau de détail :**
-Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\" (premier niveau), un niveau additionnel de détail de l'évaluation de ce champ.
+**Premier niveau de détail :** Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\", un résultat d'évaluation.
+**Deuxième niveau de détail :** Ce niveau permet d'associer à un champ évalué de la classe \"DetailEvaluation\" (premier niveau), un niveau additionnel de détail de l'évaluation de ce champ.
 """ 
 
 * champsEvalue 1..1 Coding "Critère d'évaluation de la grille." "Critère d'évaluation de la grille." 

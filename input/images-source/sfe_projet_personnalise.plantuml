@@ -108,14 +108,14 @@ ProjetPersonnalise "*" -u- "1" Usager
 
 ProjetPersonnalise "1" -- "*" Besoin
 ProjetPersonnalise "1" -- "*" Objectif
-ProjetPersonnalise "1" -- "1" Action
+ProjetPersonnalise "1" -- "*" Action
 ProjetPersonnalise "1" -- "*" MoyenRessource
 ProjetPersonnalise "1" -- "*" PrestationProjetPersonnalise
 
 
 Besoin "*" -r- "*" Objectif
 Objectif "*" -r- "*" Action
-Action "*" -d- "*" MoyenRessource
+Action "0..1" -d- "*" MoyenRessource
 Action "0..1" -r- "*" PrestationProjetPersonnalise
 
 ProjetPersonnalise "1" -l- "*" Attente

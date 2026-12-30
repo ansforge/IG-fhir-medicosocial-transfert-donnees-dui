@@ -81,11 +81,7 @@ Synonyme = identifiantMDPH
 * personne.paysNaissance obeys paysNaissance
 
 * VieQuotidienne only TDDUIMLVieQuotidienne
-* VieQuotidienne.situationVieQuotidienne ^mustSupport = true
-
-* VieQuotidienne.compositionFoyer ^mustSupport = true
-
-* VieQuotidienne.descriptionCompositionFoyer ^mustSupport = true 
+* VieQuotidienne ^mustSupport = true
 
 * personne.paysNationalite ^definition = "Pays de nationalité actuelle ou rattachement de la nationalité à un espace de pays conventionné. Remarque : cardinalité à revoir. La cardinalité de cet élément est héritée du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."
 * personne.paysNationalite ^short = "Pays de nationalité actuelle ou rattachement de la nationalité à un espace de pays conventionné. Remarque : cardinalité à revoir. La cardinalité de cet élément est héritée du MOS mais ne correspond pas au besoin DUI. Sujet en cours d'analyse côté MOS. Voir problématiques connues."

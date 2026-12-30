@@ -35,12 +35,18 @@ class "[[StructureDefinition-TDDUIMLDecision.html Decision]]" as Decision #Light
 
 class "[[StructureDefinition-TDDUIMLDroitPrestation.html DroitPrestation]]" as DroitPrestation #LightGray
 
-class "[[StructureDefinition-TDDUIMLDemandeAdmission.html DemandeAdmission]]" as DemandeAdmission #LightGray
+class "[[StructureDefinition-TDDUIMLDemandeAdmission.html DemandeAdmission]]" as DemandeAdmission #Plum {
+    idDemandeAdmission : Identifier [1..1]
+    structureDemandeAdmission : TDDUIMLEntiteJuridique [1..1]
+    reponseDemandeAdmission : boolean [0..1]
+    avisMedecinCoordinateur : Coding [1..1]
+    }
 
 Sejour "0..1" -- "*" Evenement
-Sejour "*" -- "0..1" DroitPrestation
+Sejour "*" -left- "0..1" DroitPrestation
+DroitPrestation "0..1" -up- "1" Decision 
 Sejour "1" -- "0..1" SejourProvenance
-Decision "1" -- "0..1" DroitPrestation
+
 DemandeAdmission "0..1" -- "1" Sejour
 
 @enduml
