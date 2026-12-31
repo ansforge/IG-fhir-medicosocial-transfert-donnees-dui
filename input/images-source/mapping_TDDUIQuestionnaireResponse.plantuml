@@ -40,7 +40,7 @@ object "**TDDUIPractitioner**" as TDDUIPractitioner_source #fccde5 {
     Evaluateur
 }
 
-map "**Evaluation : TDDUIQuestionnaireResponse**" as Evaluation #d9d9d9 {
+map "**TDDUIMLEvaluation : TDDUIQuestionnaireResponse**" as Evaluation #d9d9d9 {
     Responsable => <&plus> TDDUIQRParticipant.extension:TDDUIResponsible
     Porteur => <&plus> TDDUIQRParticipant.extension:TDDUIHolder
     pieceJointeEvaluation => <&plus> TDDUIAttachment

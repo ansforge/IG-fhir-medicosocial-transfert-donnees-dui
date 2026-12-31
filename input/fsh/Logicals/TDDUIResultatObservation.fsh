@@ -1,0 +1,19 @@
+Logical: TDDUIMLResultatObservation
+Parent : https://interop.esante.gouv.fr/ig/mos/StructureDefinition/ResultatObservation
+Id: TDDUIMLResultatObservation
+Title: "TDDUIMLResultatObservation"
+Description: "Résultat d’une mesure médicale (résultat dexamen de laboratoire, signe vital…). Cet objet provient du MOS, il a été profilé pour ce volet."
+
+* type 1..1
+* type ^mustSupport = true
+* type ^short = "Type de la mesure médicale. Jeu(x) de valeur(s) associé(s) : en cours de construction."
+* type ^definition = "Type de la mesure médicale. Jeu(x) de valeur(s) associé(s) : en cours de construction."
+
+* valeur ^mustSupport = true
+* valeur ^short = "Valeur mesurée"
+* valeur ^definition = "Valeur mesurée"
+
+// liens entre classes 
+
+* observation 1..1 TDDUIMLObservation "Lien vers la classe Observation"
+* observation ^mustSupport = true

@@ -1,0 +1,16 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLVaccination.html Vaccination]]" as Vaccination #Lavender {
+    typeVaccination : Coding [1..1]
+    dateVaccination : dateTime [1..1]
+}
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+class "[[StructureDefinition-TDDUIMLEvenement.html Evenement]]" as Evenement #LightGrey
+
+Vaccination "*" -- "1" Usager
+Vaccination "0..*" -- "0..1" Evenement
+
+@enduml

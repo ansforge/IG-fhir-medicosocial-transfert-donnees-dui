@@ -1,101 +1,379 @@
+{% include svg-interactive-styles.html %}
+
 <p style="background-color: #ffcccc; border:1px solid grey; padding: 5px; max-width: 790px;">
 Ce mapping représente les données fonctionnelles trouvant leur équivalence dans l'actuelle version des spécifications techniques.
 </p>
 
 ### Mapping Usager
 
-<div>{%include mapping_TDDUIPatient.svg%}</div>
-<div>{%include mapping_TDDUIPatientINS.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIPatient.svg %}
+  </p>
+</div>
+
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIPatientINS.svg %}
+  </p>
+</div>
 
 ### Mapping DemandeOrientation
 
-<div>{%include mapping_TDDUIServiceRequestDemandeOrientation.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIServiceRequestDemandeOrientation.svg %}
+  </p>
+</div>
 
 ### Mapping DroitPrestation
 
-<div>{%include mapping_TDDUIBasicDroitDecision.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIBasicDroitDecision.svg %}
+  </p>
+</div>
 
 ### Mapping PeriodeScolaire
 
-<div>{%include mapping_TDDUIObservationPeriodeScolaire.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIObservationPeriodeScolaire.svg %}
+  </p>
+</div>
 
 ### Mapping ProjetVie
 
-<div>{%include mapping_TDDUIGoalProjetVie.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIGoalProjetVie.svg %}
+  </p>
+</div>
 
 ### Mapping Contact
-<div>{%include mapping_TDDUIRelatedPersonContact.svg%}</div>
+
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIRelatedPersonContact.svg %}
+  </p>
+</div>
 
 ### Mapping Entité Juridique
 
-<div>{%include mapping_TDDUIOrganization.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIOrganization.svg %}
+  </p>
+</div>
 
 ### Mapping Professionnel
 
-<div>{%include mapping_TDDUIPractitioner.svg%}</div>
-<div>{%include mapping_TDDUIPractitionerRole.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIPractitioner.svg %}
+  </p>
+</div>
+
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIPractitionerRole.svg %}
+  </p>
+</div>
 
 ### Mapping Sejour
 
-<div>{%include mapping_TDDUIEncounterSejour.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIEncounterSejour.svg %}
+  </p>
+</div>
 
 ### Mapping Evènement
 
-<div>{%include mapping_TDDUIEncounterEvenement.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIEncounterEvenement.svg %}
+  </p>
+</div>
 
 ### Mapping Présence Absence
 
-<div>{%include mapping_TDDUISlotPresenceAbsence.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUISlotPresenceAbsence.svg %}
+  </p>
+</div>
 
 ### Mapping Repas
 
-<div>{%include mapping_TDDUIObservationRepas.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIObservationRepas.svg %}
+  </p>
+</div>
 
 ### Mapping Transport
 
-<div>{%include mapping_TDDUITaskTransportProfessionnel.svg%}</div>
-<div>{%include mapping_TDDUITaskTransportUsager.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUITaskTransportProfessionnel.svg %}
+  </p>
+</div>
+
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUITaskTransportUsager.svg %}
+  </p>
+</div>
 
 ### Mapping Evaluation
 
-<div>{%include mapping_TDDUIQuestionnaireResponse.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIQuestionnaireResponse.svg %}
+  </p>
+</div>
 
 ### Vue globale du Projet Personnalisé
 
-<div>{%include mapping_TDDUIProjetPersonnalise.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIProjetPersonnalise.svg %}
+  </p>
+</div>
 
 #### Mapping Projet Personnalisé
 
-<div>{%include mapping_TDDUICarePlanProjetPerso.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUICarePlanProjetPerso.svg %}
+  </p>
+</div>
 
 ##### Mapping Accord
 
-<div>{%include mapping_TDDUIConsentAccord.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIConsentAccord.svg %}
+  </p>
+</div>
 
 #### Mapping Besoin
 
-<div>{%include mapping_TDDUIServiceRequestBesoin.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIServiceRequestBesoin.svg %}
+  </p>
+</div>
 
 #### Mapping Objectif
 
-<div>{%include mapping_TDDUIGoalObjectif.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIGoalObjectif.svg %}
+  </p>
+</div>
 
 #### Mapping MoyenRessource
 
-<div>{%include mapping_TDDUITaskMoyenRessource.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUITaskMoyenRessource.svg %}
+  </p>
+</div>
 
 #### Mapping Action
 
-<div>{%include mapping_TDDUITaskAction.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUITaskAction.svg %}
+  </p>
+</div>
 
 #### Mapping Prestation
 
-<div>{%include mapping_TDDUITaskPrestation.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUITaskPrestation.svg %}
+  </p>
+</div>
 
 #### Mapping Attente
 
-<div>{%include mapping_TDDUIGoalAttente.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUIGoalAttente.svg %}
+  </p>
+</div>
 
 #### Mapping Bilan
 
-<div>{%include mapping_TDDUITaskBilan.svg%}</div>
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    {% include mapping_TDDUITaskBilan.svg %}
+  </p>
+</div>
+
+{% include svg-interactive-script.html %}

@@ -1,0 +1,16 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLDeclarationEvenementIndesirable.html DeclarationEvenementIndesirable]]" as DeclarationEvenementIndesirable #Lavender {
+    typeEvenementIndesirable : Coding [1..1]
+    dateDeclarationEvenementIndesirable : dateTime [1..1]
+    qualificationEvenementIndesirable : Coding [0..1]
+    auteurDeclarationEvenementIndesirable : TDDUIMLProfessionnel [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+
+DeclarationEvenementIndesirable "*" -- "1" Usager
+
+@enduml

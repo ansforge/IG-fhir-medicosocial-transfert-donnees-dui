@@ -1,0 +1,21 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLObservation.html Observation]]" as Observation #Lavender {
+    categorie : CodeableConcept [0..1]
+    datePertinence : dateTime [1..1]
+    Professionnel : TDDUIMLProfessionnel [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLResultatObservation.html ResultatObservation]]" as ResultatObservation #Lavender {
+    type : CodeableConcept [1..1]
+    valeur : Quantity [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLUsager.html Usager]]" as Usager #LightPink
+
+Observation "*" -- "1" Usager
+Observation "1" -- "1..*" ResultatObservation
+
+@enduml

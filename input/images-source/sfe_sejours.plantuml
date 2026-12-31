@@ -1,0 +1,52 @@
+@startuml
+
+hide empty methods
+
+class "[[StructureDefinition-TDDUIMLSejour.html Sejour]]" as Sejour #Plum {
+    idSejour : Identifier [1..1]
+    numeroDossierAdministratifSejour : Identifier [0..1]
+    ESSMSAccueil : TDDUIMLEntiteJuridique [1..1]
+    SMTI : boolean [0..1]
+    dateAdmission : dateTime [0..1]
+    dateEntreePrevisionnelle : dateTime [0..1]
+    dateEntree : dateTime [0..1]
+    modaliteEntree : Coding [0..1]
+    libelleModeEntree : string [0..1]
+    dateSortiePrevisionnelle : dateTime [0..1]
+    dateSortie : dateTime [0..1]
+    modaliteSortie : Coding [0..1]
+    libelleModeSortie : string [0..1]
+    origineDemande : string [0..1]
+    modaliteAccueil : Coding [0..1]
+    commentaire : string [0..1]
+    provenanceDomicile : boolean [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLSejourProvenance.html SejourProvenance]]" as SejourProvenance #Plum {
+    typeProvenance : Coding [0..1]
+    numeroDossierESSMSProvenance : Identifier [0..1]
+    ESSMSProvenance : TDDUIMLEntiteJuridique [0..1]
+    dateEntreeESSMSProvenance : dateTime [0..1]
+}
+
+class "[[StructureDefinition-TDDUIMLEvenement.html Evenement]]" as Evenement #LightGray
+
+class "[[StructureDefinition-TDDUIMLDecision.html Decision]]" as Decision #LightGray
+
+class "[[StructureDefinition-TDDUIMLDroitPrestation.html DroitPrestation]]" as DroitPrestation #LightGray
+
+class "[[StructureDefinition-TDDUIMLDemandeAdmission.html DemandeAdmission]]" as DemandeAdmission #Plum {
+    idDemandeAdmission : Identifier [1..1]
+    structureDemandeAdmission : TDDUIMLEntiteJuridique [1..1]
+    reponseDemandeAdmission : boolean [0..1]
+    avisMedecinCoordinateur : Coding [1..1]
+    }
+
+Sejour "0..1" -- "*" Evenement
+Sejour "*" -left- "0..1" DroitPrestation
+DroitPrestation "0..1" -up- "1" Decision 
+Sejour "1" -- "0..1" SejourProvenance
+
+DemandeAdmission "0..1" -- "1" Sejour
+
+@enduml
